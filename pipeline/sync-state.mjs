@@ -40,14 +40,25 @@ function checkpoint(file) {
   return true;
 }
 
-function cloneState(work) {
+function branchExists() {
   try {
-    runVisible('git', ['clone', '--quiet', '--depth', '1', '--branch', BRANCH, remoteUrl(), work]);
-    return true;
+    return Boolean(run('git', ['ls-remote', '--heads', REMOTE, BRANCH]));
   } catch {
-    runVisible('git', ['init', '--quiet', '-b', BRANCH, work]);
     return false;
   }
+}
+
+function cloneState(work) {
+  if (!branchExists()) {
+    // Lần đầu tiên: repo tạm phải có remote thì bước push mới đẩy được lên nhánh `state`.
+    runVisible('git', ['init', '--quiet', '-b', BRANCH, work]);
+    runVisible('git', ['-C', work, 'remote', 'add', REMOTE, remoteUrl()]);
+    return false;
+  }
+  // Nhánh đã tồn tại mà clone vẫn lỗi (mạng chập chờn) thì để exception bắn ra ngoài:
+  // init repo mới rồi force-push sẽ đè mất cache của lượt trước.
+  runVisible('git', ['clone', '--quiet', '--depth', '1', '--branch', BRANCH, remoteUrl(), work]);
+  return true;
 }
 
 function gitIn(work, args) {
