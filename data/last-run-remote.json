@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T12:49:03.382Z",
+  "generatedAt": "2026-12-12T12:56:30.831Z",
   "nextUpdateAt": "2026-12-12T23:00:00.000Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "source": {
@@ -421,9 +421,9 @@
     ]
   },
   "lastRun": {
-    "id": "run_1797079650007",
-    "startedAt": "2026-12-12T12:47:30.007Z",
-    "finishedAt": "2026-12-12T12:49:03.249Z",
+    "id": "run_1797080094685",
+    "startedAt": "2026-12-12T12:54:54.685Z",
+    "finishedAt": "2026-12-12T12:56:30.668Z",
     "mode": "scan",
     "companiesSeen": 232,
     "postingsTotal": 4093,
