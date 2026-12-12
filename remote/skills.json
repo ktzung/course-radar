@@ -267,12 +267,12 @@
       "id": "aws",
       "label": "AWS",
       "group": "infra",
-      "count": 529,
+      "count": 531,
       "entryCount": 74,
       "levels": {
         "staff": 118,
         "senior": 183,
-        "lead": 11,
+        "lead": 13,
         "manager": 62,
         "intern": 1,
         "unknown": 41,
@@ -549,12 +549,12 @@
         {
           "title": "Manager, Site Reliability Engineer",
           "company": "Auth0",
-          "url": "https://okta.com/company/careers/job-listing?gh_jid=8432323"
+          "url": "https://okta.com/company/careers/job-listing?gh_jid=7247309"
         },
         {
           "title": "Manager, Site Reliability Engineer",
           "company": "Auth0",
-          "url": "https://okta.com/company/careers/job-listing?gh_jid=7247309"
+          "url": "https://okta.com/company/careers/job-listing?gh_jid=8432323"
         },
         {
           "title": "Principal Software Engineer, Cloud Tooling and Pipeline",
@@ -1105,12 +1105,12 @@
         {
           "title": "Senior Software Engineer, Fullstack (International Accelerator)",
           "company": "Affirm",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/8200178003"
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8200180003"
         },
         {
           "title": "Senior Software Engineer, Fullstack (International Accelerator)",
           "company": "Affirm",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/8200180003"
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8200178003"
         }
       ]
     },
@@ -1187,12 +1187,12 @@
         {
           "title": "Senior Software Engineer, Backend (Workload Safety)",
           "company": "Affirm",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/8017284003"
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8017286003"
         },
         {
           "title": "Senior Software Engineer, Backend (Workload Safety)",
           "company": "Affirm",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/8017286003"
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8017284003"
         }
       ]
     },
@@ -1589,12 +1589,12 @@
         {
           "title": "Engineering Manager",
           "company": "Auth0",
-          "url": "https://okta.com/company/careers/job-listing?gh_jid=8395428"
+          "url": "https://okta.com/company/careers/job-listing?gh_jid=8378013"
         },
         {
           "title": "Engineering Manager",
           "company": "Auth0",
-          "url": "https://okta.com/company/careers/job-listing?gh_jid=8378013"
+          "url": "https://okta.com/company/careers/job-listing?gh_jid=8395428"
         }
       ]
     },
@@ -1831,12 +1831,12 @@
         {
           "title": "Lead, Technical Account Management (SMB Merchants)",
           "company": "Affirm",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/7849657003"
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/7849659003"
         },
         {
           "title": "Lead, Technical Account Management (SMB Merchants)",
           "company": "Affirm",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/7849659003"
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/7849657003"
         },
         {
           "title": "Lead Go Software Engineer",
@@ -2011,7 +2011,7 @@
       "id": "figma",
       "label": "Figma",
       "group": "design",
-      "count": 55,
+      "count": 57,
       "entryCount": 12,
       "levels": {
         "manager": 9,
@@ -2021,10 +2021,10 @@
         "mid": 8,
         "director": 4,
         "unknown": 7,
-        "lead": 3
+        "lead": 5
       },
       "families": {
-        "design": 23,
+        "design": 25,
         "engineering": 12,
         "marketing": 9,
         "other": 5
@@ -2119,12 +2119,12 @@
         {
           "title": "Analytics Lead, Full Stack",
           "company": "Affirm",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/8011130003"
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8011132003"
         },
         {
           "title": "Analytics Lead, Full Stack",
           "company": "Affirm",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/8011132003"
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8011130003"
         }
       ]
     },
@@ -2164,7 +2164,7 @@
         {
           "title": "Senior Software Engineer, Backend (Batch Infra)",
           "company": "Affirm",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/7785812003"
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/7785814003"
         }
       ]
     },
@@ -2200,12 +2200,12 @@
         {
           "title": "Senior Software Engineer, Backend (Batch Infra)",
           "company": "Affirm",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/7785812003"
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/7785814003"
         },
         {
           "title": "Senior Software Engineer, Backend (Batch Infra)",
           "company": "Affirm",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/7785814003"
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/7785812003"
         }
       ]
     },
@@ -2475,7 +2475,7 @@
         {
           "title": "Manager, Machine Learning Engineering, Checkout",
           "company": "Affirm",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/8041423003"
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8013440003"
         }
       ]
     },
@@ -2616,12 +2616,12 @@
         {
           "title": "Staff Machine Learning Engineer (Credit International ML)",
           "company": "Affirm",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/8231491003"
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8045395003"
         },
         {
           "title": "Staff Machine Learning Engineer (Credit International ML)",
           "company": "Affirm",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/8045395003"
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8231488003"
         }
       ]
     },
@@ -4001,8 +4001,8 @@
     {
       "id": "design",
       "label": "Thiết kế",
-      "count": 88,
-      "companies": 27,
+      "count": 90,
+      "companies": 28,
       "levels": {
         "intern": 2,
         "junior": 11,
@@ -4010,7 +4010,7 @@
         "senior": 26,
         "staff": 9,
         "principal": 2,
-        "lead": 3,
+        "lead": 5,
         "manager": 11,
         "director": 9,
         "unknown": 10
@@ -4026,7 +4026,7 @@
           "id": "figma",
           "label": "Figma",
           "group": "design",
-          "count": 23
+          "count": 25
         },
         {
           "id": "english",
@@ -4912,8 +4912,8 @@
     {
       "id": "lead",
       "label": "Lead",
-      "count": 289,
-      "companies": 28,
+      "count": 291,
+      "companies": 29,
       "topSkills": [
         {
           "id": "english",
@@ -4961,7 +4961,7 @@
           "id": "aws",
           "label": "AWS",
           "group": "infra",
-          "count": 11
+          "count": 13
         },
         {
           "id": "a11y",
@@ -5313,7 +5313,7 @@
   "groups": [
     {
       "id": "infra",
-      "count": 4214,
+      "count": 4216,
       "skills": 11,
       "entry": 592
     },
@@ -5373,7 +5373,7 @@
     },
     {
       "id": "design",
-      "count": 55,
+      "count": 57,
       "skills": 1,
       "entry": 12
     }
