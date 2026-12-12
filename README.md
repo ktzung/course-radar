@@ -263,9 +263,13 @@ Workflow [`.github/workflows/daily.yml`](.github/workflows/daily.yml):
   chết phần còn lại. Bộ dữ liệu nào lỗi thì `web/public/` giữ nguyên bản tốt gần nhất (ngày quét ghi trong `meta.json`).
 - `data/remote-radar.db` nằm trong `.gitignore` — đó là kho làm việc của scanner (kèm mô tả tin), chỉ JSON xuất
   ra mới là thứ site cần.
+- `pipeline/sync-state.mjs push` tạo nhánh `state` ở lần chạy đầu (repo tạm phải được gắn remote rồi mới push);
+  nếu nhánh đã có mà clone lỗi thì script dừng, không force-push đè bản cache tốt. Kiểm bằng
+  `npm run state push` rồi `git ls-remote --heads origin state`.
 
 [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) tách riêng việc phát hành: chạy theo mỗi `push`
-vào `main` (và `workflow_dispatch`), chặn dataset rỗng, rồi gọi cùng script `npm run publish:pages`.
+vào `main` (và `workflow_dispatch`), chạy `npm test` (70 kiểm tra thuần offline, ~0,2s) để chặn mã hỏng, chặn
+dataset rỗng, rồi gọi cùng script `npm run publish:pages`.
 Repo không chứa `dist/`; nếu dữ liệu rỗng thì workflow dừng và bản đang live vẫn nguyên.
 
 ### Hai đường phát hành — cùng một cơ chế `gh-pages`
