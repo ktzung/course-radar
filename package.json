@@ -8,6 +8,7 @@
     "dev": "vite --config vite.config.ts",
     "build": "tsc -p web/tsconfig.json && vite build",
     "preview": "vite preview --config vite.config.ts",
+    "publish:pages": "node --disable-warning=ExperimentalWarning pipeline/publish-pages.mjs",
     "scan": "node --disable-warning=ExperimentalWarning pipeline/scan.mjs",
     "scan:urls": "node --disable-warning=ExperimentalWarning pipeline/scan.mjs --urls",
     "scan:remote": "node --disable-warning=ExperimentalWarning pipeline/scan-companies.mjs",

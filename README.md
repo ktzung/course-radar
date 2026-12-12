@@ -161,6 +161,16 @@ Workflow [`.github/workflows/weekly.yml`](.github/workflows/weekly.yml):
 vào `main` (và `workflow_dispatch`), chặn dataset rỗng, `npm run build`, upload `dist/` rồi phát hành GitHub Pages.
 Repo không chứa `dist/`; nếu dữ liệu rỗng thì workflow dừng và bản deploy trước vẫn nguyên.
 
+### Hai đường phát hành
+
+- `npm run publish:pages` ([`pipeline/publish-pages.mjs`](pipeline/publish-pages.mjs)): build `dist/`, kiểm tra
+  các tệp bắt buộc có mặt và không rỗng, rồi đẩy lên nhánh `gh-pages`. Pages đang đọc từ nhánh này, nên lệnh
+  chạy được ngay bằng token hiện có — dùng khi cần cập nhật giữa hai lượt quét CI. Không có thay đổi thì báo
+  thẳng, không tạo commit rỗng.
+- `.github/workflows/deploy.yml`: phát hành bằng Actions (build từ `main`, chặn dataset rỗng). Muốn bật cần
+  cấp scope `workflow` cho token (`gh auth refresh -s workflow`) — GitHub từ chối push mọi commit chứa
+  `.github/workflows/*` khi token thiếu scope này, kể cả qua API.
+
 Thiết lập một lần:
 
 1. Không cần chọn Source trong Settings — `actions/configure-pages` bật Pages ngay lần chạy đầu. Chỉ cần chạy
