@@ -394,6 +394,9 @@ async function main() {
   const runId = db.startRun(DRY ? 'dry' : 'scan', { source: source.from, requested: limited.length });
 
   console.log(`Nguồn ${source.from}: ${companies.length} công ty · quét ${limited.length}${DRY ? ' (dry-run)' : ''}`);
+  if (!cfg.contactEmail) {
+    console.warn('⚠ CONTACT_EMAIL trống — User-Agent không có địa chỉ liên hệ, một số site sẽ chặn. Đặt trong .env hoặc Actions vars.');
+  }
 
   const results = [];
   let done = 0;

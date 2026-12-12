@@ -39,6 +39,12 @@ export function envBool(key, fallback = false) {
   return /^(1|true|yes)$/i.test(value);
 }
 
+// robots.txt yêu cầu máy quét tự khai; bịa một địa chỉ liên hệ còn tệ hơn để trống.
+function buildUserAgent(contactEmail) {
+  const contact = contactEmail ? `; mailto:${contactEmail}` : '';
+  return `CSCourseRadar/1.0 (+https://github.com/ktzung/course-radar${contact})`;
+}
+
 export function config() {
   loadEnv();
   return {
@@ -66,9 +72,7 @@ export function config() {
     openaiKey: process.env.OPENAI_API_KEY || '',
     openaiBaseUrl: (process.env.OPENAI_BASE_URL || 'https://api.openai.com/v1').replace(/\/$/, ''),
     openaiModel: process.env.OPENAI_MODEL || 'gpt-4o-mini',
-    userAgent:
-      process.env.USER_AGENT ||
-      `CSCourseRadar/1.0 (+https://github.com/; mailto:${process.env.CONTACT_EMAIL || 'contact@example.org'})`,
+    userAgent: process.env.USER_AGENT || buildUserAgent(process.env.CONTACT_EMAIL || ''),
     demo: process.env.DEMO === '1',
   };
 }
