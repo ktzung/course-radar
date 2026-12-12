@@ -3,6 +3,7 @@ import type { Course, Dataset, Filters, Page, SortKey, ViewMode } from './types'
 import { EMPTY_FILTERS } from './types';
 import type { Theme } from './lib/data';
 import { aiReady, loadAiSettings, type AiSettings } from './lib/settings';
+import { loadStoreConfig, type StoreConfig } from './lib/store';
 import {
   applyTheme,
   loadBookmarks,
@@ -21,6 +22,7 @@ import { CoverageView } from './components/CoverageView';
 import { Footer } from './components/Footer';
 import { DetailDrawer } from './components/DetailDrawer';
 import { AiSettingsPanel } from './components/AiSettings';
+import { ContactForm } from './components/ContactForm';
 import { AlertIcon, ArrowRightIcon, RadarIcon, SparkIcon } from './components/Icons';
 
 const PAGE_TITLES: Record<Page, string> = {
@@ -44,6 +46,7 @@ export function App() {
   const [selected, setSelected] = useState<Course | null>(null);
   const [searchFocusToken, setSearchFocusToken] = useState(0);
   const [ai, setAi] = useState<AiSettings>(() => loadAiSettings());
+  const [store, setStore] = useState<StoreConfig>(() => loadStoreConfig());
   const [aiOpen, setAiOpen] = useState(false);
 
   useEffect(() => {
@@ -209,6 +212,8 @@ export function App() {
         )}
       </main>
 
+      {data && <ContactForm store={store} onOpenSettings={openAi} />}
+
       {data && <Footer meta={data.meta} onNavigate={navigate} onShowMethod={showMethod} />}
 
       {selected && data && (
@@ -218,13 +223,14 @@ export function App() {
           bookmarked={bookmarks.has(selected.id)}
           digests={data.digests}
           settings={ai}
+          store={store}
           onOpenSettings={openAi}
           onClose={closeDrawer}
           onToggleBookmark={toggleBookmark}
         />
       )}
 
-      <AiSettingsPanel open={aiOpen} onClose={closeAi} onChanged={setAi} />
+      <AiSettingsPanel open={aiOpen} onClose={closeAi} onChanged={setAi} onStoreChanged={setStore} />
     </div>
   );
 }

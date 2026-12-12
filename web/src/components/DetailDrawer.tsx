@@ -1,6 +1,7 @@
 import { useEffect, useRef } from 'react';
 import type { Course, DigestFile, Material, Topic } from '../types';
 import type { AiSettings } from '../lib/settings';
+import type { StoreConfig } from '../lib/store';
 import { isDemoCourse } from '../lib/data';
 import {
   formatDate,
@@ -11,6 +12,7 @@ import {
   termVi,
 } from '../lib/format';
 import { ConfidenceMeter, SeasonDot, StatusBadges, TopicTag } from './CourseBits';
+import { CommunityBlock } from './CommunityBlock';
 import { DigestBlock } from './DigestBlock';
 import {
   AlertIcon,
@@ -121,6 +123,7 @@ interface DetailDrawerProps {
   bookmarked: boolean;
   digests: DigestFile | null;
   settings: AiSettings;
+  store: StoreConfig;
   onOpenSettings: () => void;
   onClose: () => void;
   onToggleBookmark: (id: string) => void;
@@ -132,6 +135,7 @@ export function DetailDrawer({
   bookmarked,
   digests,
   settings,
+  store,
   onOpenSettings,
   onClose,
   onToggleBookmark,
@@ -318,6 +322,8 @@ export function DetailDrawer({
             settings={settings}
             onOpenSettings={onOpenSettings}
           />
+
+          <CommunityBlock course={course} demo={demo} store={store} onOpenSettings={onOpenSettings} />
 
           <section className="drawer-section">
             <h3>Giới thiệu</h3>

@@ -113,7 +113,7 @@ for (const view of [
 
   await page.locator('.digest-section button:has-text("Cấu hình AI")').click();
   await page.waitForSelector('.ai-modal', { timeout: 5000 });
-  check(`${label}: hộp cấu hình mở với ba trường`, (await page.locator('.ai-field input').count()) === 3);
+  check(`${label}: hộp cấu hình có ba trường AI và hai trường kho chung`, (await page.locator('.ai-field input').count()) === 5);
 
   await page.locator('.ai-field input').nth(0).fill(`${MOCK_URL}/`);
   await page.locator('.ai-field input').nth(1).fill('mock-tutor');

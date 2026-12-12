@@ -17,6 +17,7 @@
     "state": "node --disable-warning=ExperimentalWarning pipeline/sync-state.mjs",
     "qa:remote": "node --disable-warning=ExperimentalWarning pipeline/qa-remote-ui.mjs",
     "qa:ai": "node --disable-warning=ExperimentalWarning pipeline/qa-ai-ui.mjs",
+    "qa:community": "node --disable-warning=ExperimentalWarning pipeline/qa-community-ui.mjs",
     "export": "node --disable-warning=ExperimentalWarning pipeline/export-cli.mjs",
     "verify:resources": "node --disable-warning=ExperimentalWarning pipeline/verify-backfill.mjs",
     "import:video": "node --disable-warning=ExperimentalWarning pipeline/import-video-courses.mjs --fetch",

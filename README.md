@@ -146,6 +146,44 @@ Nghiệm thu bằng Chromium thật: chạy `npm run build && npm run preview`, 
 giả, không cần khoá), bấm qua 4 luồng — chưa cấu hình → lưu cấu hình → sinh & cache → bản của pipeline — ở
 1440px và 360px, đo tràn ngang và kiểm liên kết "đọc trước" nằm trong danh mục tài liệu.
 
+## Dữ liệu chung: lượt thích, bình luận, góp ý
+
+Site vẫn là trang tĩnh trên Pages. Phần ghi chép chung đi thẳng từ trình duyệt tới
+**Supabase PostgREST** (`web/src/lib/store.ts`), không có máy chủ trung gian của riêng ai và không nạp SDK —
+chỉ `fetch` với `apikey` + `Authorization: Bearer <anon key>`.
+
+Bật một lần:
+
+1. Tạo project Supabase, mở **SQL Editor**, dán và chạy [`supabase/shared.sql`](supabase/shared.sql).
+2. Lấy **Project URL** + **anon key** (Settings → API).
+3. Muốn khách đọc ghi được trên bản phát hành: khai `VITE_SUPABASE_URL`, `VITE_SUPABASE_ANON_KEY` khi build
+   (hai biến này nằm trong bundle công khai — **đừng** nhét service_role key vào đây). Muốn thử tại chỗ thì
+   nhập trong hộp **Cấu hình AI và dữ liệu chung**; giá trị chỉ sống trong `localStorage` máy đang dùng.
+
+Mọi ràng buộc nằm ở RLS chứ không ở trình duyệt: `contact_messages` chỉ cho `insert` (không ai đọc/ghi đè qua
+API công khai), bình luận bị chặn nếu quá 600 ký tự hoặc cùng một `visitor` gửi cách nhau dưới 60 giây,
+bảng `course_likes` **không** cho anon đọc thô — chỉ đọc view `course_like_counts`, vì đọc được từng dòng sẽ
+lộ ai đã thích môn nào. Anon key là khoá công khai theo thiết kế Supabase, không phải secret.
+
+Kiểm duyệt: bình luận **hiển thị ngay, không qua hàng đợi**, và giao diện gắn nhãn "chưa kiểm duyệt" cạnh tiêu đề
+Cộng đồng. Người đọc có nút **Báo cáo** (bảng `comment_reports`, chỉ ghi — không lộ danh tính người báo cáo với
+anon). Dọn rác bằng SQL trong dashboard:
+
+```sql
+select r.created_at, r.reason, c.course_id, c.body
+  from public.comment_reports r join public.course_comments c on c.id = r.comment_id
+ order by r.created_at desc limit 50;
+delete from public.course_comments where id = '<uuid-vi-pham>';  -- kéo theo báo cáo nhờ on delete cascade
+```
+
+`visitor` (`ccr:visitor`) là khoá ẩn danh tự sinh, không phải cookie theo dõi — nó chỉ để một người không
+thích/gửi trùng. Trạng thái "đã thích" của môn nào được nhớ ở máy người dùng (`ccr:likes`) chứ không đọc từ
+máy chủ. Form góp ý có bẫy bot (trường `company` ẩn khỏi màn hình, điền vào là bị từ chối trước khi gọi mạng).
+
+Nghiệm thu: `npm run qa:community "http://127.0.0.1:4173/?page=courses"` — script tự dựng
+`pipeline/mock-supabase.mjs` (giả PostgREST **và** RLS: thiếu apikey trả 403/401, gửi dồn bị chặn), bấm qua 6
+luồng ở 1440px và 360px, rồi đọc `/_state` để xác nhận bản ghi nằm trong kho thật thay vì chỉ tin nhãn trên màn hình.
+
 ## Trang việc làm remote đã kiểm chứng
 
 `remote.html` là trang thứ hai của site: danh mục 232 công ty remote-first lấy từ
@@ -259,6 +297,7 @@ npm test
 npm run build
 npm run qa:remote "http://127.0.0.1:4173/remote.html"   # dựng thật trang remote trong Chromium
 npm run qa:ai "http://127.0.0.1:4173/?page=courses"     # dựng thật drawer + hộp AI, có endpoint giả
+npm run qa:community "http://127.0.0.1:4173/?page=courses"  # thích/bình luận/báo cáo/góp ý với Supabase giả
 ```
 
 Tiêu chí nghiệm thu của một lượt quét (chi tiết trong prompt):
@@ -284,6 +323,7 @@ config/        danh sách trường, chủ đề, truy vấn
 prompts/       prompt càn quét và prompt trích xuất
 pipeline/      scan, export, import:video, seed demo, thư viện và test
 web/           React app + dữ liệu tĩnh public/data
+supabase/      shared.sql — bảng, grant và chính sách RLS cho dữ liệu chung
 data/          SQLite trạng thái, lượt chạy gần nhất
 .github/       workflow quét hằng ngày và deploy Pages
 ```

@@ -55,6 +55,39 @@ export function StarFilledIcon({ size = 18, className }: IconProps) {
   );
 }
 
+export function HeartIcon({ size = 18, className, strokeWidth = 1.7 }: IconProps) {
+  return (
+    <svg {...base(size)} className={className} strokeWidth={strokeWidth}>
+      <path d="M12 20.4C7.1 17.2 3.6 14.3 3.6 10.4A4.4 4.4 0 0 1 8 6c1.7 0 3.2.9 4 2.3A4.6 4.6 0 0 1 16 6a4.4 4.4 0 0 1 4.4 4.4c0 3.9-3.5 6.8-8.4 10z" />
+    </svg>
+  );
+}
+
+export function HeartFilledIcon({ size = 18, className }: IconProps) {
+  return (
+    <svg {...base(size)} className={className} fill="currentColor" stroke="currentColor" strokeWidth={1.7}>
+      <path d="M12 20.4C7.1 17.2 3.6 14.3 3.6 10.4A4.4 4.4 0 0 1 8 6c1.7 0 3.2.9 4 2.3A4.6 4.6 0 0 1 16 6a4.4 4.4 0 0 1 4.4 4.4c0 3.9-3.5 6.8-8.4 10z" />
+    </svg>
+  );
+}
+
+export function ChatIcon({ size = 18, className, strokeWidth = 1.7 }: IconProps) {
+  return (
+    <svg {...base(size)} className={className} strokeWidth={strokeWidth}>
+      <path d="M20.4 12.4c0 3.9-3.8 7-8.4 7-1 0-2-.1-2.9-.4L4.6 20.5l1.3-3.6C4.6 15.6 3.6 14 3.6 12.4c0-3.9 3.8-7 8.4-7s8.4 3.1 8.4 7z" />
+    </svg>
+  );
+}
+
+export function FlagIcon({ size = 18, className, strokeWidth = 1.7 }: IconProps) {
+  return (
+    <svg {...base(size)} className={className} strokeWidth={strokeWidth}>
+      <path d="M6 21V4" />
+      <path d="M6 4.6h9.6l-1.8 4 1.8 4H6" />
+    </svg>
+  );
+}
+
 export function SunIcon({ size = 18, className, strokeWidth = 1.7 }: IconProps) {
   return (
     <svg {...base(size)} className={className} strokeWidth={strokeWidth}>
@@ -272,6 +305,15 @@ export function GraduationIcon({ size = 18, className, strokeWidth = 1.7 }: Icon
     <svg {...base(size)} className={className} strokeWidth={strokeWidth}>
       <path d="m2.5 9 9.5-5 9.5 5-9.5 5z" />
       <path d="M6.5 11.2V16c0 1.4 2.5 2.6 5.5 2.6s5.5-1.2 5.5-2.6v-4.8M21.5 9v5" />
+    </svg>
+  );
+}
+
+export function SendIcon({ size = 18, className, strokeWidth = 1.7 }: IconProps) {
+  return (
+    <svg {...base(size)} className={className} strokeWidth={strokeWidth}>
+      <path d="M21 3 3 10.5l7 2.5 2.5 7z" />
+      <path d="M21 3 10 13.5" />
     </svg>
   );
 }

@@ -9,12 +9,23 @@ import {
   settingsProblem,
   type AiSettings,
 } from '../lib/settings';
+import {
+  EMPTY_STORE,
+  clearStoreConfig,
+  loadStoreConfig,
+  probeStore,
+  saveStoreConfig,
+  storeProblem,
+  storeReady,
+  type StoreConfig,
+} from '../lib/store';
 import { AlertIcon, CheckIcon, CloseIcon, ShieldIcon, SparkIcon } from './Icons';
 
 interface AiSettingsPanelProps {
   open: boolean;
   onClose: () => void;
   onChanged: (settings: AiSettings) => void;
+  onStoreChanged: (config: StoreConfig) => void;
 }
 
 const EXAMPLES = [
@@ -24,9 +35,11 @@ const EXAMPLES = [
   { label: 'Ollama cục bộ', base: 'http://127.0.0.1:11434/v1', model: 'qwen2.5:7b' },
 ];
 
-export function AiSettingsPanel({ open, onClose, onChanged }: AiSettingsPanelProps) {
+export function AiSettingsPanel({ open, onClose, onChanged, onStoreChanged }: AiSettingsPanelProps) {
   const [form, setForm] = useState<AiSettings>(() => loadAiSettings());
+  const [store, setStore] = useState<StoreConfig>(() => loadStoreConfig());
   const [showKey, setShowKey] = useState(false);
+  const [showStoreKey, setShowStoreKey] = useState(false);
   const [notice, setNotice] = useState<string | null>(null);
   const [cached, setCached] = useState(0);
   const firstFieldRef = useRef<HTMLInputElement>(null);
@@ -34,8 +47,10 @@ export function AiSettingsPanel({ open, onClose, onChanged }: AiSettingsPanelPro
   useEffect(() => {
     if (!open) return;
     setForm(loadAiSettings());
+    setStore(loadStoreConfig());
     setNotice(null);
     setShowKey(false);
+    setShowStoreKey(false);
     setCached(cachedDigestCount());
     const previous = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
@@ -96,6 +111,38 @@ export function AiSettingsPanel({ open, onClose, onChanged }: AiSettingsPanelPro
     setNotice(result.note);
   };
 
+  const patchStore = (part: Partial<StoreConfig>) => setStore((current) => ({ ...current, ...part }));
+  const storeIssue = storeProblem(store);
+
+  const submitStore = () => {
+    if (storeIssue) {
+      setNotice(storeIssue);
+      return;
+    }
+    const saved: StoreConfig = { url: store.url.trim().replace(/\/+$/, ''), anonKey: store.anonKey.trim() };
+    saveStoreConfig(saved);
+    setStore(saved);
+    onStoreChanged(saved);
+    setNotice('Đã lưu kho chung vào trình duyệt này. Anon key là khoá công khai theo thiết kế Supabase — quyền ghi do RLS quyết định.');
+  };
+
+  const eraseStore = () => {
+    clearStoreConfig();
+    setStore(EMPTY_STORE);
+    onStoreChanged(EMPTY_STORE);
+    setNotice('Đã xoá cấu hình Supabase khỏi trình duyệt này.');
+  };
+
+  const testStore = async () => {
+    if (storeIssue) {
+      setNotice(storeIssue);
+      return;
+    }
+    setNotice('Đang kiểm tra kho…');
+    const result = await probeStore(store);
+    setNotice(result.note);
+  };
+
   return (
     <div className="ai-modal-root">
       <div className="ai-modal-backdrop" onClick={onClose} />
@@ -103,9 +150,9 @@ export function AiSettingsPanel({ open, onClose, onChanged }: AiSettingsPanelPro
         <header className="ai-modal-head">
           <h2 id="ai-settings-title">
             <SparkIcon size={18} />
-            Cấu hình AI tóm tắt
+            Cấu hình AI và dữ liệu chung
           </h2>
-          <button type="button" className="icon-btn" onClick={onClose} aria-label="Đóng cấu hình AI">
+          <button type="button" className="icon-btn" onClick={onClose} aria-label="Đóng cấu hình">
             <CloseIcon size={18} />
           </button>
         </header>
@@ -195,6 +242,80 @@ export function AiSettingsPanel({ open, onClose, onChanged }: AiSettingsPanelPro
           <p className="ai-fine">
             {cached} bản tóm tắt đang cache trong trình duyệt này. Bản do pipeline tạo sẵn (nếu có) hiển thị mà không
             cần khoá.
+          </p>
+
+          <h3 className="ai-group">
+            Dữ liệu chung
+            <span className={`group-state${storeReady(store) ? ' is-on' : ''}`}>
+              {storeReady(store) ? 'Đang bật' : 'Chưa cấu hình'}
+            </span>
+          </h3>
+          <p className="ai-warning">
+            <ShieldIcon size={16} />
+            <span>
+              Lượt thích, bình luận và góp ý của mọi người đọc nằm trong một project Supabase thầy tự tạo. Quyền ghi do
+              chính sách RLS trên máy chủ quyết định, anon key chỉ là khoá công khai — chạy tệp{' '}
+              <code>supabase/shared.sql</code> trong SQL Editor trước rồi dán Project URL + anon key vào đây. Muốn khách
+              đọc ghi được trên bản phát hành, khai <code>VITE_SUPABASE_URL</code> và{' '}
+              <code>VITE_SUPABASE_ANON_KEY</code> khi build.
+            </span>
+          </p>
+
+          <label className="ai-field">
+            <span>Project URL</span>
+            <input
+              type="url"
+              value={store.url}
+              onChange={(event) => patchStore({ url: event.target.value })}
+              placeholder="https://abcdefgh.supabase.co"
+              autoComplete="off"
+              spellCheck={false}
+            />
+          </label>
+
+          <label className="ai-field">
+            <span>Anon key</span>
+            <div className="ai-key-row">
+              <input
+                type={showStoreKey ? 'text' : 'password'}
+                value={store.anonKey}
+                onChange={(event) => patchStore({ anonKey: event.target.value })}
+                placeholder="eyJhbGciOi…"
+                autoComplete="off"
+                spellCheck={false}
+              />
+              <button
+                type="button"
+                className="btn btn-ghost btn-sm"
+                onClick={() => setShowStoreKey((value) => !value)}
+              >
+                {showStoreKey ? 'Ẩn' : 'Hiện'}
+              </button>
+            </div>
+            {store.anonKey && !showStoreKey && <small>Đang lưu: {maskKey(store.anonKey)}</small>}
+          </label>
+
+          <div className="ai-actions">
+            <button type="button" className="btn btn-primary btn-sm" onClick={submitStore}>
+              <CheckIcon size={15} />
+              Lưu kho chung
+            </button>
+            <button
+              type="button"
+              className="btn btn-ghost btn-sm"
+              onClick={testStore}
+              disabled={!storeReady(store)}
+            >
+              Kiểm tra kho
+            </button>
+            <button type="button" className="btn btn-ghost btn-sm" onClick={eraseStore}>
+              <AlertIcon size={15} />
+              Xoá cấu hình kho
+            </button>
+          </div>
+          <p className="ai-fine">
+            Bình luận hiển thị ngay, không qua kiểm duyệt — người đọc có nút báo cáo, thầy dọn bằng{' '}
+            <code>delete from public.course_comments where id = …</code> trong SQL Editor.
           </p>
         </div>
       </div>
