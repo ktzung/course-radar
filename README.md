@@ -1,12 +1,12 @@
 # Course Radar
 
-Radar môn học CNTT/CS còn mới (trong 2 năm gần nhất, tính từ đầu năm hiện tại − 2) từ hơn 1.000 đại học hàng đầu, tự quét lại mỗi sáng Chủ nhật và xuất thành một site tĩnh có bảng, biểu đồ, bộ lọc, trang chi tiết kèm bằng chứng và tài nguyên đã kiểm tra.
+Radar môn học CNTT/CS còn mới (trong 2 năm gần nhất, tính từ đầu năm hiện tại − 2) từ hơn 1.000 đại học hàng đầu, tự quét lại mỗi sáng và xuất thành một site tĩnh có bảng, biểu đồ, bộ lọc, trang chi tiết kèm bằng chứng, danh mục giáo trình (PDF/PPTX) và tài nguyên đã kiểm tra liên kết.
 
 - **Pipeline**: Search API → lọc miền → robots.txt → tải trang công khai → trích xuất bằng luật + LLM (tuỳ chọn) → kiểm tra độ mới → SQLite → JSON/CSV.
 - **Web**: Vite + React 19 + TypeScript, không máy chủ, chạy được trên GitHub Pages.
-- **Tự động**: GitHub Actions quét lúc **06:00 Chủ nhật (Asia/Ho_Chi_Minh)**, commit dữ liệu và deploy.
+- **Tự động**: GitHub Actions quét lúc **05:00 Asia/Ho_Chi_Minh mỗi ngày**, commit dữ liệu và deploy.
 
-> Dữ liệu trong repo là **kết quả quét thật** (`meta.mode = live` cùng ngày quét trong `web/public/data/meta.json`). Khi workflow hàng tuần chạy trên GitHub, mỗi sáng Chủ nhật dữ liệu được quét lại, commit và tự deploy.
+> Dữ liệu trong repo là **kết quả quét thật** (`meta.mode = live` cùng ngày quét trong `web/public/data/meta.json`). Mỗi sáng, workflow trên GitHub quét lại phần thay đổi, commit và tự deploy.
 
 ## Bắt đầu nhanh
 
@@ -117,10 +117,34 @@ Prompt dùng độc lập được với ChatGPT/Claude/Gemini; pipeline trong r
 | `meta.json` | Tổng hợp, facet, lượt chạy gần nhất, thời điểm cập nhật kế tiếp, `mode` |
 | `coverage.json` | Độ phủ theo trường/chủ đề |
 | `courses.csv` | Bản CSV tiện tải về |
+| `digests.json` | Bản tóm tắt do mô hình tạo cho từng môn (tuỳ chọn — thiếu thì người đọc tự sinh trong trình duyệt) |
 
 `meta.mode` nhận `demo`, `live`, `mixed` hoặc `empty`. Giao diện khoá liên kết ngoài và hiện cảnh báo khi dữ liệu là demo.
 
 SQLite (`data/course-radar.db`) lưu trạng thái giữa các tuần: `first_seen`, `last_seen`, `last_verified`, hash nội dung, sự kiện thay đổi, lịch sử lượt chạy, độ phủ và cache tìm kiếm. Tệp này **không commit** (nặng tới cỡ 16 MB và git không nén được nhị phân) — nó sống ở máy chạy scanner; môi trường CI quét lại trong phạm vi các trần `MAX_QUERIES_PER_RUN`/`MAX_PAGES_PER_RUN`, còn thứ được đưa lên repo là JSON xuất ra mà site đọc trực tiếp.
+
+## Tóm tắt môn học bằng AI
+
+Hai đường tạo bản tóm tắt, cùng một prompt (`pipeline/lib/digest-prompt.mjs` và bản sao trình duyệt
+`web/src/lib/digestPrompt.ts` — `pipeline/test/digest-prompt.test.mjs` so từng chuỗi, sửa một bên quên bên kia là test đỏ):
+
+- **CI tính trước** cho mọi môn: `npm run digest` (mặc định 40 môn/lượt, chỉ gọi lại môn có dữ liệu đổi —
+  hash của `digestInput` lưu trong `digests.json`). Cần `OPENAI_API_KEY` + `OPENAI_BASE_URL` + `OPENAI_MODEL`;
+  `MAX_DIGESTS_PER_RUN` và `DIGEST_DELAY_MS` chỉnh nhịp. Không có khoá thì bước tự bỏ qua.
+- **Người đọc tự sinh** ngay trong drawer: bấm **AI** trên header → khai base URL OpenAI-compatible, tên model,
+  khoá → lưu vào `localStorage` của chính trình duyệt. Site tĩnh không có máy chủ trung gian, nên khoá chỉ đi
+  từ máy người dùng tới endpoint họ tự điền. Bản sinh ra cache theo `course.id` (`ccr:ai-digests`), nút
+  **Xoá khoá + cache** thu hồi cả hai.
+
+Cổng chống bịa: `parseDigest` chỉ nhận JSON đúng schema, `summary` 60–1200 ký tự, và **mọi URL trong
+`readFirst` phải xuất hiện nguyên văn trong `course.materials`** của môn đó — liên kết lạ bị loại trước khi ra
+giao diện. Môn demo bị khoá không cho tóm tắt (dữ liệu giả thì tổng hợp cũng giả). Giao diện luôn ghi rõ
+"Do mô hình … tạo từ dữ liệu đã quét" kèm nút đối chiếu trang gốc.
+
+Nghiệm thu bằng Chromium thật: chạy `npm run build && npm run preview`, rồi
+`npm run qa:ai "http://127.0.0.1:4173/?page=courses"`. Script tự dựng `pipeline/mock-openai.mjs` (endpoint
+giả, không cần khoá), bấm qua 4 luồng — chưa cấu hình → lưu cấu hình → sinh & cache → bản của pipeline — ở
+1440px và 360px, đo tràn ngang và kiểm liên kết "đọc trước" nằm trong danh mục tài liệu.
 
 ## Trang việc làm remote đã kiểm chứng
 
@@ -144,14 +168,15 @@ vào `roles.json`, nên số liệu trên trang luôn khớp lần quét gần n
 hoặc trỏ `BROWSER_EXECUTABLE` tới bản có sẵn) và một bản build đang chạy: `npm run build && npm run preview`
 rồi `npm run qa:remote http://127.0.0.1:4173/remote.html`. Ảnh chụp nghiệm thu ghi vào `data/qa/` (không commit).
 
-## Tự động hoá hàng tuần
+## Tự động hoá hằng ngày
 
-Workflow [`.github/workflows/weekly.yml`](.github/workflows/weekly.yml):
+Workflow [`.github/workflows/daily.yml`](.github/workflows/daily.yml):
 
-- `cron: '0 23 * * 6'` = **06:00 Chủ nhật** giờ Việt Nam (UTC+7). GitHub có thể chạy trễ vài phút.
-- Job `scan`: quét môn học → `web/public/data/`, rồi quét 232 công ty remote → `web/public/remote/`; kiểm tra
-  cả hai bộ tệp xuất rồi commit `data/last-run.json`, `data/last-run-remote.json`, `web/public/data/`,
-  `web/public/remote/`. Database SQLite của hai scanner đều gitignore — repo chỉ mang JSON mà site đọc.
+- `cron: '0 22 * * *'` = **05:00 sáng** giờ Việt Nam (UTC+7). GitHub có thể chạy trễ vài phút.
+- Job `scan`: khôi phục cache từ nhánh `state` → quét môn học → `web/public/data/`, rồi quét 232 công ty remote →
+  `web/public/remote/`; kiểm tra cả hai bộ tệp xuất rồi commit `data/last-run.json`, `data/last-run-remote.json`,
+  `web/public/data/`, `web/public/remote/`. Database SQLite của hai scanner đều gitignore — repo chính chỉ mang
+  JSON mà site đọc; bản DB đẩy nhất quán được giữ trên nhánh `state` (một commit, force-push).
 - Cả hai bước quét chạy `continue-on-error`: thiếu khoá tìm kiếm hay một nhà cung cấp chặn bot không được kéo
   chết phần còn lại. Bộ dữ liệu nào lỗi thì `web/public/` giữ nguyên bản tốt gần nhất (ngày quét ghi trong `meta.json`).
 - `data/remote-radar.db` nằm trong `.gitignore` — đó là kho làm việc của scanner (kèm mô tả tin), chỉ JSON xuất
@@ -168,7 +193,7 @@ Cả hai đều build `dist/` ở máy/chạy nào gọi, kiểm các tệp bắ
 tạo commit rỗng.
 
 - `npm run publish:pages` ([`pipeline/publish-pages.mjs`](pipeline/publish-pages.mjs)): dùng ngay giữa hai lượt quét CI.
-- `.github/workflows/weekly.yml`: cuối job quét gọi luôn script này, vì commit do `GITHUB_TOKEN` đẩy lên `main`
+- `.github/workflows/daily.yml`: cuối job quét gọi luôn script này, vì commit do `GITHUB_TOKEN` đẩy lên `main`
   **không** kích hoạt workflow khác — nên bước phát hành phải nằm trong cùng lượt chạy.
 - `.github/workflows/deploy.yml`: cho mỗi push code vào `main` và cho `workflow_dispatch`.
 
@@ -182,11 +207,12 @@ Thiết lập một lần:
 
 1. Pages đã bật theo kiểu *Deploy from a branch* → `gh-pages` / `/ (root)`; không cần chọn lại Source. Chạy
    **Actions → Build và publish GitHub Pages → Run workflow** để kiểm tra chuỗi build + push.
-2. **Settings → Secrets and variables → Actions → Secrets**: thêm `SERPER_API_KEY` hoặc `TAVILY_API_KEY`; tuỳ chọn `OPENAI_API_KEY`.
-3. **Variables** (tuỳ chọn): `TOPICS_PER_RUN`, `MAX_QUERIES_PER_RUN`, `MAX_PAGES_PER_RUN`, `CONTACT_EMAIL`, `ATS_DELAY_MS`, `OPENAI_MODEL`, `OPENAI_BASE_URL`.
+2. **Settings → Secrets and variables → Actions → Secrets**: thêm `SERPER_API_KEY` hoặc `TAVILY_API_KEY`; thêm
+   `OPENAI_API_KEY` nếu muốn site có sẵn bản tóm tắt (không có thì người đọc tự cấu hình trong trình duyệt).
+3. **Variables** (tuỳ chọn): `TOPICS_PER_RUN`, `MAX_QUERIES_PER_RUN`, `MAX_PAGES_PER_RUN`, `CONTACT_EMAIL`, `ATS_DELAY_MS`, `OPENAI_MODEL`, `OPENAI_BASE_URL`, `MATERIAL_HOPS`, `MAX_DIGESTS_PER_RUN`, `DIGEST_DELAY_MS`.
    `CONTACT_EMAIL` nên có: scanner tự khai danh tính trong User-Agent, thiếu email thì chủ site có quyền chặn.
 4. Nếu bật bảo vệ nhánh `main`, phải cho phép `github-actions[bot]` push; nếu không, job commit sẽ thất bại.
-5. Chạy thử bằng **Actions → Cập nhật hàng tuần → Run workflow**.
+5. Chạy thử bằng **Actions → Cập nhật dữ liệu hằng ngày → Run workflow**.
 
 ### Hạn mức và chi phí
 
@@ -231,6 +257,8 @@ Các lớp chính trong `pipeline/lib/`:
 ```bash
 npm test
 npm run build
+npm run qa:remote "http://127.0.0.1:4173/remote.html"   # dựng thật trang remote trong Chromium
+npm run qa:ai "http://127.0.0.1:4173/?page=courses"     # dựng thật drawer + hộp AI, có endpoint giả
 ```
 
 Tiêu chí nghiệm thu của một lượt quét (chi tiết trong prompt):
@@ -257,5 +285,5 @@ prompts/       prompt càn quét và prompt trích xuất
 pipeline/      scan, export, import:video, seed demo, thư viện và test
 web/           React app + dữ liệu tĩnh public/data
 data/          SQLite trạng thái, lượt chạy gần nhất
-.github/       workflow quét và deploy hàng tuần
+.github/       workflow quét hằng ngày và deploy Pages
 ```

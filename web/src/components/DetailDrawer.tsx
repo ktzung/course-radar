@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react';
-import type { Course, Material, Topic } from '../types';
+import type { Course, DigestFile, Material, Topic } from '../types';
+import type { AiSettings } from '../lib/settings';
 import { isDemoCourse } from '../lib/data';
 import {
   formatDate,
@@ -10,6 +11,7 @@ import {
   termVi,
 } from '../lib/format';
 import { ConfidenceMeter, SeasonDot, StatusBadges, TopicTag } from './CourseBits';
+import { DigestBlock } from './DigestBlock';
 import {
   AlertIcon,
   ArrowUpRightIcon,
@@ -86,6 +88,14 @@ function resourceLocation(value: string): string {
   }
 }
 
+function hostOf(value: string): string {
+  try {
+    return new URL(value).hostname.replace(/^www\./, '');
+  } catch {
+    return value;
+  }
+}
+
 function buildResources(course: Course, syllabusUrl: string | null): Material[] {
   const resources: Material[] = [];
   const seen = new Set<string>();
@@ -109,11 +119,23 @@ interface DetailDrawerProps {
   course: Course;
   topics: Map<string, Topic>;
   bookmarked: boolean;
+  digests: DigestFile | null;
+  settings: AiSettings;
+  onOpenSettings: () => void;
   onClose: () => void;
   onToggleBookmark: (id: string) => void;
 }
 
-export function DetailDrawer({ course, topics, bookmarked, onClose, onToggleBookmark }: DetailDrawerProps) {
+export function DetailDrawer({
+  course,
+  topics,
+  bookmarked,
+  digests,
+  settings,
+  onOpenSettings,
+  onClose,
+  onToggleBookmark,
+}: DetailDrawerProps) {
   const closeRef = useRef<HTMLButtonElement>(null);
   const drawerRef = useRef<HTMLElement>(null);
   const demo = isDemoCourse(course);
@@ -124,6 +146,8 @@ export function DetailDrawer({ course, topics, bookmarked, onClose, onToggleBook
     closeRef.current?.focus();
 
     const onKeyDown = (event: KeyboardEvent) => {
+      // Hộp cấu hình AI phủ trên drawer — để nó nhận phím Escape trước, đóng cả hai cùng lúc là hỏng.
+      if (document.querySelector('.ai-modal-root')) return;
       if (event.key === 'Escape') {
         event.preventDefault();
         onClose();
@@ -252,6 +276,11 @@ export function DetailDrawer({ course, topics, bookmarked, onClose, onToggleBook
                           target="_blank"
                           rel="noopener noreferrer"
                         >
+                          {resource.format && (
+                            <span className="fmt-badge" title={`Định dạng ${resource.format.toUpperCase()}`}>
+                              {resource.format.toUpperCase()}
+                            </span>
+                          )}
                           {resource.label}
                           <ArrowUpRightIcon size={13} />
                         </a>
@@ -259,6 +288,11 @@ export function DetailDrawer({ course, topics, bookmarked, onClose, onToggleBook
                       <span className="resource-url" title={resource.url}>
                         {resourceLocation(resource.url)}
                       </span>
+                      {resource.via && !demo && (
+                        <span className="resource-via" title={resource.via}>
+                          từ trang {hostOf(resource.via)}
+                        </span>
+                      )}
                       {!demo && resource.verified && (
                         <span className="resource-verified" title="Liên kết đã được kiểm tra, tải hoặc xem được">
                           <CheckIcon size={11} />
@@ -276,6 +310,14 @@ export function DetailDrawer({ course, topics, bookmarked, onClose, onToggleBook
               </p>
             )}
           </section>
+
+          <DigestBlock
+            course={course}
+            demo={demo}
+            digests={digests}
+            settings={settings}
+            onOpenSettings={onOpenSettings}
+          />
 
           <section className="drawer-section">
             <h3>Giới thiệu</h3>

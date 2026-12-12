@@ -206,6 +206,81 @@ const GENERIC_PATH_RE = /\/(?:about|news|events?|calendar|manuals?|handbooks?|ti
 const EXTERNAL_RESOURCE_HOSTS = /(^|\.)(docs\.google\.com|drive\.google\.com|dropbox\.com|github\.com|gitlab\.com|youtube\.com|youtu\.be|vimeo\.com|panopto\.com|echo360\.org|mediaspace\.|kaltura\.com|notion\.site|canvas\.instructure\.com|blackboard\.com|gradescope\.com|piazza\.com)$/i;
 const SPECIFIC_RESOURCE_LABEL_RE = /syllab|schedule|timetable|course\s*plan|weekly\s*plan|lecture\s*notes?|course\s*notes?|class\s*notes?|slides?|assignments?|homework|problem\s*sets?|\bpsets?\b|readings?|textbook|lab\s*(?:manual|notes)|projects?/i;
 
+const FILE_EXT_RE = /\.(pdf|pptx?|docx?|xlsx?|zip|ipynb|txt|md|rtf|odt|ods)(?:[?#]|$)/i;
+
+/** Định dạng tệp của một URL tuyệt đối; null nếu là trang HTML. */
+export function fileFormat(url) {
+  const match = FILE_EXT_RE.exec(String(url || ''));
+  return match ? match[1].toLowerCase() : null;
+}
+
+function labelFromFile(url) {
+  let name = '';
+  try {
+    name = decodeURIComponent(new URL(url).pathname.split('/').filter(Boolean).pop() || '');
+  } catch {
+    return '';
+  }
+  return name.replace(FILE_EXT_RE, '').replace(/[_\-.]+/g, ' ').replace(/\s+/g, ' ').trim();
+}
+
+/** Trang con dễ chứa giáo trình: /lectures, /notes, trang cá nhân giảng viên có dấu ~. */
+const HOP_PATH_RE = /\/(?:lecture|lectures|notes?|materials?|resources?|slides?|handouts?|topics?|lessons?|readings?|weeks?|units?|content|files?|syllabus|schedule|assignments?|projects?)(?:\/|$|[?#])/i;
+const HOP_TEXT_RE = /lecture\s*(?:notes?|slides?)|course\s*materials?|reading\s*list|syllabus|schedule|assignments?|problem\s*sets?|tu\s*li[eệ]u|b[ả]i\s*gi[ả]ng/gi;
+
+export function findMaterialHops(html, baseUrl, { limit = 2, alreadySeen = new Set() } = {}) {
+  let $;
+  try {
+    $ = cheerio.load(html);
+  } catch {
+    return [];
+  }
+  let base;
+  try {
+    base = new URL(baseUrl);
+  } catch {
+    return [];
+  }
+  const scored = [];
+  $('a[href]').each((_, element) => {
+    const href = $(element).attr('href');
+    const text = cleanText($(element).text());
+    if (!href || /^(?:javascript:|#|mailto:)/i.test(href)) return;
+    const absolute = normalizeUrl(href, baseUrl);
+    if (!absolute) return;
+    if (FILE_EXT_RE.test(absolute) || DIRECT_FILE_RE.test(absolute)) return;
+    let target;
+    try {
+      target = new URL(absolute);
+    } catch {
+      return;
+    }
+    if (target.hostname !== base.hostname) return;
+    if (GENERIC_PATH_RE.test(target.pathname)) return;
+    if (alreadySeen.has(target.href.replace(/[?#].*$/, ''))) return;
+
+    let score = 0;
+    if (HOP_PATH_RE.test(target.pathname)) score += 3;
+    const keywordHits = (text.match(HOP_TEXT_RE) || []).length;
+    score += Math.min(keywordHits, 3);
+    if (/\/~[\w.-]+\/?$/.test(target.pathname)) score += 2;
+    if (text && text.length <= 60) score += 1;
+    if (target.pathname === '/' || target.pathname.split('/').filter(Boolean).length === 0) score -= 4;
+    if (score < 3) return;
+    scored.push({ url: target.href.replace(/[#?].*$/, ''), score });
+  });
+
+  const best = new Map();
+  for (const hop of scored) {
+    const current = best.get(hop.url);
+    if (current === undefined || hop.score > current) best.set(hop.url, hop.score);
+  }
+  return [...best.entries()]
+    .sort((a, b) => b[1] - a[1] || a[0].length - b[0].length)
+    .slice(0, limit)
+    .map(([url]) => url);
+}
+
 const PROGRAM_TITLE_RE = /\b(dipl[oô]me|course\s+week|summer\s+school|winter\s+school|graduate\s+school|semester\s+\d{4}|\d{4}\s*\/\s*\d{2,4})\b/i;
 const OVERVIEW_PATH_RE = /\/(?:overview|teaching|courses|programs?|programmes?|curriculum)\/?$|\/(?:spring|summer|fall|autumn|winter)[-_]?semester[-_]?\d{4}\/?$/i;
 
@@ -245,7 +320,7 @@ function isLikelyCourseMaterial({ text, url, baseUrl, code, type }) {
   return type === 'syllabus' && SPECIFIC_RESOURCE_LABEL_RE.test(text);
 }
 
-function extractMaterials($, baseUrl, code = null) {
+function extractMaterials($, baseUrl, code = null, limit = 40) {
   const materials = [];
   const seen = new Set();
   const content = $('body').clone();
@@ -253,17 +328,39 @@ function extractMaterials($, baseUrl, code = null) {
 
   content.find('a[href]').each((_, element) => {
     const href = content.find(element).attr('href');
-    const text = cleanText(content.find(element).text());
-    if (!href || !text || text.length > 90) return;
+    let text = cleanText(content.find(element).text());
+    if (!href) return;
     const absolute = normalizeUrl(href, baseUrl);
     if (!absolute || seen.has(absolute)) return;
-    const type = classifyMaterial(text, absolute);
+    // Liên kết trần kiểu <a href="lec03.pdf"> không có anchor text — lấy tên tệp làm nhãn.
+    const fromFile = !text && FILE_EXT_RE.test(absolute) ? labelFromFile(absolute) : '';
+    if (!text && !fromFile) return;
+    if (text && text.length > 90 && !FILE_EXT_RE.test(absolute)) return;
+    const label = text || fromFile;
+    const type = classifyMaterial(label, absolute);
     if (!type) return;
-    if (!isLikelyCourseMaterial({ text, url: absolute, baseUrl, code, type })) return;
+    if (!isLikelyCourseMaterial({ text: label, url: absolute, baseUrl, code, type })) return;
     seen.add(absolute);
-    materials.push({ type, label: truncate(text, 70), url: absolute });
+    materials.push({ type, format: fileFormat(absolute), label: truncate(label, 70), url: absolute });
   });
-  return materials.slice(0, 12);
+
+  const rank = (item) => (item.format ? 0 : item.type === 'syllabus' ? 1 : item.type === 'schedule' ? 2 : 3);
+  return materials
+    .map((item, index) => ({ item, index }))
+    .sort((a, b) => rank(a.item) - rank(b.item) || a.index - b.index)
+    .slice(0, limit)
+    .map((entry) => entry.item);
+}
+
+/** Trích tài liệu từ một HTML bất kỳ (trang môn học hoặc trang con chứa giáo trình). */
+export function materialsFrom(html, baseUrl, code = null, limit = 40) {
+  let $;
+  try {
+    $ = cheerio.load(html);
+  } catch {
+    return [];
+  }
+  return extractMaterials($, baseUrl, code, limit);
 }
 
 function extractDescription($) {

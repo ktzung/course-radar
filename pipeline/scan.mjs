@@ -5,7 +5,7 @@ import { openDb } from './lib/db.mjs';
 import { searchWeb, resolveProvider } from './lib/search.mjs';
 import { fetchPage } from './lib/http.mjs';
 import { robotsFor } from './lib/robots.mjs';
-import { extractCourse, looksLikeProgramPage } from './lib/extract.mjs';
+import { extractCourse, findMaterialHops, looksLikeProgramPage, materialsFrom } from './lib/extract.mjs';
 import { enrichWithLLM, llmEnabled } from './lib/llm.mjs';
 import { verifyMaterials } from './lib/resources.mjs';
 import { exportAll } from './lib/export.mjs';
@@ -421,6 +421,31 @@ async function processCandidate(candidate, universitiesByDomain) {
   course.region = university.region;
   course.needsReview = course.confidence < 0.75;
 
+  // Trang môn học thường chỉ ghi "Lecture notes →"; giáo trình thật nằm ở trang con cùng host.
+  if (cfg.materialHops > 0) {
+    const known = new Set((course.materials || []).map((item) => normalizeUrl(item.url)).filter(Boolean));
+    known.add(canonical);
+    known.add(finalUrl);
+    for (const hopUrl of findMaterialHops(page.html, page.finalUrl, { limit: cfg.materialHops, alreadySeen: known })) {
+      const hopRobots = await robotsFor(hopUrl, {
+        userAgent: cfg.userAgent,
+        delayMs: cfg.requestDelayMs,
+        timeoutMs: cfg.timeoutMs,
+      });
+      if (!hopRobots.allowed) continue;
+      const hop = await fetchPage(hopUrl, { userAgent: cfg.userAgent, timeoutMs: cfg.timeoutMs });
+      stats.pages += 1;
+      if (!hop.ok) continue;
+      for (const material of materialsFrom(hop.html, hop.finalUrl, course.courseCode)) {
+        const key = normalizeUrl(material.url);
+        if (!key || known.has(key)) continue;
+        known.add(key);
+        course.materials.push({ ...material, via: hop.finalUrl });
+      }
+      if (course.materials.length >= 60) break;
+    }
+  }
+
   if (cfg.verifyResources) {
     const candidates = [
       ...(course.syllabusUrl ? [{ type: 'syllabus', label: 'Đề cương môn học', url: course.syllabusUrl }] : []),
@@ -712,15 +737,32 @@ async function main() {
   }
 
   db.finishRun(runId, summary);
-  const meta = args['no-export']
-    ? { totals: { courses: db.countCourses() } }
-    : exportAll(db, {
-        mode,
-        windowDays: cfg.windowDays,
-        minTermYear: cfg.minTermYear,
-        now: new Date(),
-        runSummary: summary,
-      });
+  // Một lượt quét hỏng (hết credit, mất mạng, DB tạm rỗng) không được xoá dữ liệu của site đang live.
+  const previousCourses = (() => {
+    const file = path.join(ROOT, 'web/public/data/courses.json');
+    try {
+      return JSON.parse(fs.readFileSync(file, 'utf8')).length;
+    } catch {
+      return 0;
+    }
+  })();
+  const freshCount = db.countCourses();
+  let meta;
+  let keptPrevious = false;
+  if (args['no-export']) {
+    meta = { totals: { courses: freshCount } };
+  } else if (!freshCount && previousCourses) {
+    meta = { totals: { courses: previousCourses } };
+    keptPrevious = true;
+  } else {
+    meta = exportAll(db, {
+      mode,
+      windowDays: cfg.windowDays,
+      minTermYear: cfg.minTermYear,
+      now: new Date(),
+      runSummary: summary,
+    });
+  }
 
   log(
     `Kết quả: ${summary.queries} truy vấn · ${summary.pages} trang · ${summary.accepted} nhận (${summary.newCourses} mới, ${summary.updatedCourses} cập nhật) · ${summary.rejected} loại · ${summary.llmCalls} lượt LLM · ${summary.resourcesVerified}/${summary.resourcesChecked} tài nguyên đạt · ${summary.errors} lỗi`,
@@ -728,7 +770,11 @@ async function main() {
   if (Object.keys(summary.reasons).length) {
     log(`Lý do loại: ${Object.entries(summary.reasons).map(([reason, count]) => `${reason}=${count}`).join(', ')}`);
   }
-  log(`Đã xuất ${meta.totals.courses} môn → web/public/data`);
+  log(
+    keptPrevious
+      ? `Không môn nào đạt — giữ nguyên ${meta.totals.courses} môn đã xuất trước, không ghi đè web/public/data`
+      : `Đã xuất ${meta.totals.courses} môn → web/public/data`,
+  );
 
   db.close();
 }

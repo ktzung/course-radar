@@ -22,8 +22,8 @@ export function Footer({ meta, onNavigate, onShowMethod }: FooterProps) {
           <div>
             <strong>Course Radar</strong>
             <p>
-              Radar môn học CNTT/CS công khai từ các đại học hàng đầu. Tự cập nhật mỗi sáng Chủ nhật, 06:00 giờ
-              Việt Nam.
+              Radar môn học CNTT/CS công khai từ các đại học hàng đầu. Tự cập nhật mỗi sáng, 05:00 giờ
+              Việt Nam, kèm danh mục giáo trình PDF/bài giảng đã kiểm tra liên kết.
             </p>
           </div>
         </div>

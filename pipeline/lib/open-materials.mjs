@@ -1,0 +1,124 @@
+// Hàm thuần cho kho tài liệu mở (MIT OCW…). Tách khỏi network để pipeline/test đo được chất lượng khớp.
+const OCW_COURSE_RE = /https?:\/\/ocw\.mit\.edu\/courses\/([^/"#?]+)\/?/gi;
+const TERM_RE = /^(winter|spring|summer|fall|autumn)$/i;
+const STOP = new Set(['introduction','to','of','and','the','a','an','for','in','on','with']);
+const SMALL = new Set(['of','and','the','a','an','for','in','on','with','to','at','by']);
+
+export function parseSitemapIndex(xml) {
+  const seen = new Set();
+  const urls = [];
+  for (const match of String(xml ?? '').matchAll(OCW_COURSE_RE)) {
+    const slug = match[1];
+    const url = `https://ocw.mit.edu/courses/${slug}/`;
+    if (seen.has(slug)) continue;
+    seen.add(slug);
+    urls.push(url);
+  }
+  return urls;
+}
+
+function toTitle(words) {
+  return words
+    .map((word, index) =>
+      !index || !SMALL.has(word) ? word.charAt(0).toUpperCase() + word.slice(1) : word,
+    )
+    .join(' ');
+}
+
+export function parseOcwSlug(url) {
+  const slug = decodeURIComponent(String(url ?? '').replace(/\/+$/, '').split('/').pop() || '').toLowerCase();
+  if (!slug) return null;
+  const parts = slug.split('-');
+  const numeric = [];
+  let index = 0;
+  while (index < parts.length && /^[a-z]?\d+[a-z]?$/.test(parts[index])) {
+    numeric.push(parts[index].toUpperCase());
+    index += 1;
+  }
+  const tail = parts.slice(-2);
+  const year = /^\d{4}$/.test(tail[1] ?? '') ? Number(tail[1]) : null;
+  const term = year && TERM_RE.test(tail[0] ?? '') ? tail[0].toLowerCase() : null;
+  const titleParts = parts.slice(index, term ? parts.length - 2 : parts.length);
+  const title = toTitle(titleParts.join(' ').replace(/\s+/g, ' ').trim().split(' '));
+  if (!title || title.length < 6) return null;
+
+  return {
+    slug,
+    url: `https://ocw.mit.edu/courses/${slug}/`,
+    code: numeric.length ? `${numeric[0]}.${numeric.slice(1).join('')}` : null,
+    title,
+    term,
+    year,
+  };
+}
+
+// MIT đánh số theo khoa: 6.x là EECS. Lọc theo mã để tránh "security" khớp môn kinh tế học.
+export function filterDepartments(entries, prefixes = ['6']) {
+  const list = (prefixes ?? ['6']).map(String);
+  return (entries ?? []).filter((entry) => {
+    if (!entry.code) return false;
+    const dept = entry.code.split('.')[0];
+    return list.some((prefix) => dept === prefix || dept.startsWith(`${prefix}j`) || dept.startsWith(`${prefix}a`));
+  });
+}
+
+export function normalizeTitle(value) {
+  return String(value ?? '')
+    .toLowerCase()
+    .replace(/[^a-z0-9 ]+/g, ' ')
+    .split(/\s+/)
+    .filter((word) => word && !STOP.has(word));
+}
+
+export function titleSimilarity(a, b) {
+  const left = new Set(normalizeTitle(a));
+  const right = new Set(normalizeTitle(b));
+  if (!left.size || !right.size) return 0;
+  let shared = 0;
+  for (const word of left) if (right.has(word)) shared += 1;
+  return shared / Math.min(left.size, right.size);
+}
+
+export function topicsOf(title, topics) {
+  const haystack = ` ${normalizeTitle(title).join(' ')} `;
+  const hits = [];
+  for (const topic of topics ?? []) {
+    for (const keyword of topic.keywords ?? []) {
+      const needle = ` ${normalizeTitle(keyword).join(' ')} `;
+      if (needle.length > 2 && haystack.includes(needle)) {
+        hits.push({ id: topic.id, label: topic.label, color: topic.color });
+        break;
+      }
+    }
+  }
+  return hits;
+}
+
+// OCW lặp lại một môn theo nhiều học kỳ — giữ bản mới nhất cho mỗi mã.
+export function newestPerCode(entries) {
+  const best = new Map();
+  for (const entry of entries ?? []) {
+    const key = entry.code || entry.slug;
+    const current = best.get(key);
+    if (!current || (entry.year ?? 0) > (current.year ?? 0)) best.set(key, entry);
+  }
+  return [...best.values()];
+}
+
+export function rankForRadar(entries, radarCourses, { minScore = 0.6 } = {}) {
+  const withTopics = (entries ?? []).map((entry) => {
+    let matched = null;
+    let score = 0;
+    for (const course of radarCourses ?? []) {
+      const codeHit = Boolean(entry.code && course.courseCode && entry.code.replace(/\s/g, '') === String(course.courseCode).replace(/\s/g, ''));
+      const titleHit = titleSimilarity(entry.title, course.title);
+      const candidate = codeHit ? Math.max(0.9, titleHit) : titleHit;
+      if (candidate > score) {
+        score = candidate;
+        matched = course;
+      }
+    }
+    return { ...entry, matchedCourseId: score >= minScore ? matched?.id ?? null : null, matchScore: Number(score.toFixed(2)) };
+  });
+  return withTopics.sort((a, b) => (b.year ?? 0) - (a.year ?? 0) || b.matchScore - a.matchScore);
+}

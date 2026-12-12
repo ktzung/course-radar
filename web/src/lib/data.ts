@@ -2,6 +2,7 @@ import type {
   Course,
   CoverageRow,
   Dataset,
+  DigestFile,
   Filters,
   Meta,
   Page,
@@ -22,14 +23,25 @@ async function fetchJson<T>(name: string): Promise<T> {
   return (await response.json()) as T;
 }
 
+// digests.json chỉ có khi pipeline đã chạy bước tóm tắt — thiếu thì site vẫn chạy bình thường.
+async function fetchOptional<T>(name: string): Promise<T | null> {
+  try {
+    const response = await fetch(`${DATA_BASE}${name}`, { cache: 'no-cache' });
+    return response.ok ? ((await response.json()) as T) : null;
+  } catch {
+    return null;
+  }
+}
+
 export async function loadDataset(): Promise<Dataset> {
-  const [courses, topics, meta, coverage] = await Promise.all([
+  const [courses, topics, meta, coverage, digests] = await Promise.all([
     fetchJson<Course[]>('courses.json'),
     fetchJson<Topic[]>('topics.json'),
     fetchJson<Meta>('meta.json'),
     fetchJson<CoverageRow[]>('coverage.json'),
+    fetchOptional<DigestFile>('digests.json'),
   ]);
-  return { courses, topics, meta, coverage };
+  return { courses, topics, meta, coverage, digests };
 }
 
 export function topicMapOf(topics: Topic[]): Map<string, Topic> {

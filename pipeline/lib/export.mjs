@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT, csvEscape, nowIso, writeJson } from './util.mjs';
-import { nextSundayMorning, termEnd, termLabel } from './dates.mjs';
+import { nextDailyRun, termEnd, termLabel } from './dates.mjs';
 
 const OUTPUT_DIR = path.join(ROOT, 'web/public/data');
 const EXPORT_DIR = path.join(ROOT, 'data/export');
@@ -94,7 +94,7 @@ export function exportAll(db, { mode = 'live', windowDays = 730, now = new Date(
 
   const meta = {
     generatedAt: nowIso(now),
-    nextUpdateAt: nextSundayMorning(now).toISOString(),
+    nextUpdateAt: nextDailyRun(now).toISOString(),
     timezone: 'Asia/Ho_Chi_Minh',
     windowDays,
     minTermYear,
@@ -106,6 +106,20 @@ export function exportAll(db, { mode = 'live', windowDays = 730, now = new Date(
       newThisWeek: active.filter((course) => course.isNew).length,
       withSyllabus: active.filter((course) => course.syllabusUrl).length,
       withMaterials: active.filter((course) => (course.materials || []).length).length,
+      materials: active.reduce((total, course) => total + (course.materials || []).length, 0),
+      fileMaterials: active.reduce(
+        (total, course) => total + (course.materials || []).filter((item) => item.format).length,
+        0,
+      ),
+      pdfMaterials: active.reduce(
+        (total, course) => total + (course.materials || []).filter((item) => item.format === 'pdf').length,
+        0,
+      ),
+      slideMaterials: active.reduce(
+        (total, course) =>
+          total + (course.materials || []).filter((item) => item.format === 'pptx' || item.format === 'ppt').length,
+        0,
+      ),
       withVerifiedResources: active.filter((course) => (course.materials || []).some((item) => item.verified)).length,
       verifiedResources: active.reduce(
         (total, course) => total + (course.materials || []).filter((item) => item.verified).length,

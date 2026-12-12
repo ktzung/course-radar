@@ -2,6 +2,7 @@ import { useCallback, useEffect, useMemo, useState } from 'react';
 import type { Course, Dataset, Filters, Page, SortKey, ViewMode } from './types';
 import { EMPTY_FILTERS } from './types';
 import type { Theme } from './lib/data';
+import { aiReady, loadAiSettings, type AiSettings } from './lib/settings';
 import {
   applyTheme,
   loadBookmarks,
@@ -19,6 +20,7 @@ import { CoursesView } from './components/CoursesView';
 import { CoverageView } from './components/CoverageView';
 import { Footer } from './components/Footer';
 import { DetailDrawer } from './components/DetailDrawer';
+import { AiSettingsPanel } from './components/AiSettings';
 import { AlertIcon, ArrowRightIcon, RadarIcon, SparkIcon } from './components/Icons';
 
 const PAGE_TITLES: Record<Page, string> = {
@@ -41,6 +43,8 @@ export function App() {
   const [bookmarks, setBookmarks] = useState<Set<string>>(() => loadBookmarks());
   const [selected, setSelected] = useState<Course | null>(null);
   const [searchFocusToken, setSearchFocusToken] = useState(0);
+  const [ai, setAi] = useState<AiSettings>(() => loadAiSettings());
+  const [aiOpen, setAiOpen] = useState(false);
 
   useEffect(() => {
     let cancelled = false;
@@ -129,6 +133,8 @@ export function App() {
   }, []);
 
   const closeDrawer = useCallback(() => setSelected(null), []);
+  const openAi = useCallback(() => setAiOpen(true), []);
+  const closeAi = useCallback(() => setAiOpen(false), []);
 
   const demo = data?.meta.mode === 'demo' || data?.meta.mode === 'mixed';
 
@@ -143,6 +149,8 @@ export function App() {
         onNavigate={navigate}
         meta={data?.meta ?? null}
         theme={theme}
+        aiOn={aiReady(ai)}
+        onOpenAi={openAi}
         onToggleTheme={() => setTheme((value) => (value === 'dark' ? 'light' : 'dark'))}
       />
 
@@ -208,10 +216,15 @@ export function App() {
           course={selected}
           topics={topicIndex}
           bookmarked={bookmarks.has(selected.id)}
+          digests={data.digests}
+          settings={ai}
+          onOpenSettings={openAi}
           onClose={closeDrawer}
           onToggleBookmark={toggleBookmark}
         />
       )}
+
+      <AiSettingsPanel open={aiOpen} onClose={closeAi} onChanged={setAi} />
     </div>
   );
 }

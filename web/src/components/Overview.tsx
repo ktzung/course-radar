@@ -58,7 +58,7 @@ export function Overview({
           <div className="hero-copy">
             <span className="eyebrow">
               <span className="pulse-dot" aria-hidden />
-              Cập nhật mỗi sáng Chủ nhật · 06:00 ICT
+              Cập nhật mỗi sáng 05:00 ICT · quét lại hằng ngày
             </span>
             <h1>
               Các môn học <span className="accent-word">CNTT</span> mới nhất từ những{' '}

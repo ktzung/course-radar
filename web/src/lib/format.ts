@@ -61,17 +61,17 @@ export function countdownParts(iso: string | null | undefined): { label: string;
   const minutes = Math.floor((diff % 3600000) / 60000);
   if (days > 0) {
     return {
-      label: `Còn ${days} ngày ${hours} giờ tới lượt quét Chủ nhật`,
+      label: `Còn ${days} ngày ${hours} giờ tới lượt quét kế tiếp`,
       short: `${days} ngày ${hours} giờ`,
     };
   }
   if (hours > 0) {
     return {
-      label: `Còn ${hours} giờ ${minutes} phút tới lượt quét Chủ nhật`,
+      label: `Còn ${hours} giờ ${minutes} phút tới lượt quét kế tiếp`,
       short: `${hours} giờ ${minutes} phút`,
     };
   }
-  return { label: `Còn ${minutes} phút tới lượt quét Chủ nhật`, short: `${minutes} phút` };
+  return { label: `Còn ${minutes} phút tới lượt quét kế tiếp`, short: `${minutes} phút` };
 }
 
 export const SEASON_VI: Record<string, string> = {

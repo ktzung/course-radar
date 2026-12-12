@@ -1,7 +1,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT, csvEscape, nowIso, writeJson } from './util.mjs';
-import { nextSundayMorning } from './dates.mjs';
+import { nextDailyRun } from './dates.mjs';
 import { openCompanyDb } from './company-db.mjs';
 import { FAMILY_LABELS, LEVEL_LABELS, SKILLS } from './roles.mjs';
 
@@ -240,7 +240,7 @@ export function exportRemote(db, { outDir = OUT_DIR, now = new Date() } = {}) {
 
   const meta = {
     generatedAt: nowIso(now),
-    nextUpdateAt: nextSundayMorning(now).toISOString(),
+    nextUpdateAt: nextDailyRun(now).toISOString(),
     timezone: 'Asia/Ho_Chi_Minh',
     source: {
       name: 'awesome-remote-job',

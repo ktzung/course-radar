@@ -195,13 +195,10 @@ export function isRecentTerm(term, now = new Date(), windowDays = 730, futureDay
   return evaluateRecency({ term, now, windowDays, futureDays, minTermYear }).recent;
 }
 
-export function nextSundayMorning(now = new Date()) {
-  const targetHourUtc = 23;
+export function nextDailyRun(now = new Date()) {
+  const targetHourUtc = 22;
   const candidate = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate(), targetHourUtc, 0, 0));
-  const day = candidate.getUTCDay();
-  let delta = (6 - day + 7) % 7;
-  if (delta === 0 && candidate <= now) delta = 7;
-  candidate.setUTCDate(candidate.getUTCDate() + delta);
+  if (candidate <= now) candidate.setUTCDate(candidate.getUTCDate() + 1);
   return candidate;
 }
 

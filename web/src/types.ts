@@ -10,6 +10,10 @@ export interface Material {
   type: string;
   label: string;
   url: string;
+  /** Định dạng tệp suy ra từ URL: pdf, pptx, zip… — null nếu là trang HTML. */
+  format?: string | null;
+  /** Trang trung gian tìm thấy liên kết này (mục lục bài giảng), nếu có. */
+  via?: string | null;
   verified?: boolean;
   httpStatus?: number | null;
   contentType?: string | null;
@@ -103,6 +107,11 @@ export interface Totals {
   newThisWeek: number;
   withSyllabus: number;
   withMaterials: number;
+  /** Tổng số liên kết tài nguyên; chỉ có từ các bản xuất biết bóc tệp. */
+  materials?: number;
+  fileMaterials?: number;
+  pdfMaterials?: number;
+  slideMaterials?: number;
   withVerifiedResources: number;
   verifiedResources: number;
   upcoming: number;
@@ -145,11 +154,28 @@ export interface CoverageRow {
   topicsScanned: number;
 }
 
+export interface DigestEntry {
+  summary: string;
+  readFirst: { url: string; why: string }[];
+  gaps: string[];
+  hash?: string;
+  generatedAt?: string;
+}
+
+/** Bản xuất pipeline/digest-courses.mjs — tóm tắt do máy tạo, tính trước cho toàn bộ môn. */
+export interface DigestFile {
+  generatedAt: string;
+  model: string;
+  count: number;
+  digests: Record<string, DigestEntry>;
+}
+
 export interface Dataset {
   courses: Course[];
   topics: Topic[];
   meta: Meta;
   coverage: CoverageRow[];
+  digests: DigestFile | null;
 }
 
 export type Page = 'overview' | 'courses' | 'coverage';

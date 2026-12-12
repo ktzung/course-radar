@@ -2,13 +2,15 @@ import { useEffect, useState } from 'react';
 import type { Meta, Page } from '../types';
 import type { Theme } from '../lib/data';
 import { countdownParts, formatDateTime, formatNumber } from '../lib/format';
-import { ClockIcon, MoonIcon, RadarIcon, SunIcon } from './Icons';
+import { ClockIcon, MoonIcon, RadarIcon, SparkIcon, SunIcon } from './Icons';
 
 interface HeaderProps {
   page: Page;
   onNavigate: (page: Page) => void;
   meta: Meta | null;
   theme: Theme;
+  aiOn: boolean;
+  onOpenAi: () => void;
   onToggleTheme: () => void;
 }
 
@@ -29,13 +31,13 @@ function NextUpdate({ meta }: { meta: Meta }) {
     <span className="update-pill" title={`${label} · ${formatDateTime(meta.nextUpdateAt)}`}>
       <span className="pulse-dot" aria-hidden />
       <ClockIcon size={14} />
-      <span className="update-pill-label">Chủ nhật</span>
+      <span className="update-pill-label">Hằng ngày</span>
       <span className="update-pill-time">{short}</span>
     </span>
   );
 }
 
-export function Header({ page, onNavigate, meta, theme, onToggleTheme }: HeaderProps) {
+export function Header({ page, onNavigate, meta, theme, aiOn, onOpenAi, onToggleTheme }: HeaderProps) {
   return (
     <header className="site-header">
       <div className="wrap header-inner">
@@ -68,6 +70,16 @@ export function Header({ page, onNavigate, meta, theme, onToggleTheme }: HeaderP
 
         <div className="header-actions">
           <a className="btn btn-ghost btn-sm" href="remote.html">Việc remote</a>
+          <button
+            type="button"
+            className={`btn btn-ghost btn-sm ai-trigger${aiOn ? ' is-on' : ''}`}
+            onClick={onOpenAi}
+            title={aiOn ? 'AI tóm tắt đã cấu hình trên trình duyệt này' : 'Khai endpoint AI để tóm tắt môn học ngay trong trình duyệt'}
+          >
+            <SparkIcon size={15} />
+            <span className="ai-label">AI</span>
+            <span className={`ai-dot${aiOn ? ' is-ready' : ''}`} aria-hidden />
+          </button>
           {meta && <NextUpdate meta={meta} />}
           <button
             type="button"

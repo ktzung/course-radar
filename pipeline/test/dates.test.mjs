@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   evaluateRecency,
-  nextSundayMorning,
+  nextDailyRun,
   parseTermFromUrl,
   parseTerms,
   pickTerm,
@@ -119,12 +119,8 @@ test('search terms cover every term in the two-year window', () => {
   }
 });
 
-test('next weekly run is Sunday 06:00 ICT (Saturday 23:00 UTC)', () => {
-  const saturdayMorningUtc = new Date('2026-10-24T03:00:00Z');
-  const next = nextSundayMorning(saturdayMorningUtc);
-  assert.equal(next.toISOString(), '2026-10-24T23:00:00.000Z');
-
-  const afterRun = new Date('2026-10-25T00:30:00Z');
-  const following = nextSundayMorning(afterRun);
-  assert.equal(following.toISOString(), '2026-10-31T23:00:00.000Z');
+test('next daily run is 05:00 ICT = 22:00 UTC', () => {
+  assert.equal(nextDailyRun(new Date('2026-10-24T03:00:00Z')).toISOString(), '2026-10-24T22:00:00.000Z');
+  assert.equal(nextDailyRun(new Date('2026-10-24T22:00:00.000Z')).toISOString(), '2026-10-25T22:00:00.000Z');
+  assert.equal(nextDailyRun(new Date('2026-10-24T22:30:00Z')).toISOString(), '2026-10-25T22:00:00.000Z');
 });
