@@ -1,12 +1,16 @@
 import { sleep } from './util.mjs';
 
 const HTML_TYPES = /(text\/html|application\/xhtml\+xml|text\/plain)/i;
+// Sitemap của kho mở là application/xml — vẫn là tài liệu công khai, chỉ khác kiểu nội dung.
+export const XML_TYPES = /(application\/xml|text\/xml)/i;
 
 export async function fetchPage(url, {
   userAgent = 'CSCourseRadar/1.0',
   timeoutMs = 15000,
   maxBytes = 3_000_000,
   retries = 1,
+  contentTypes = HTML_TYPES,
+  accept,
 } = {}) {
   let lastError = null;
 
@@ -20,7 +24,7 @@ export async function fetchPage(url, {
         signal: controller.signal,
         headers: {
           'user-agent': userAgent,
-          accept: 'text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.1',
+          accept: accept || 'text/html,application/xhtml+xml,text/plain;q=0.9,*/*;q=0.1',
           'accept-language': 'en-US,en;q=0.9,vi;q=0.7',
         },
       });
@@ -43,7 +47,7 @@ export async function fetchPage(url, {
         return { ok: false, status: response.status, reason: `http-${response.status}`, finalUrl };
       }
 
-      if (!HTML_TYPES.test(contentType)) {
+      if (!contentTypes.test(contentType)) {
         return { ok: false, status: response.status, reason: 'non-html', contentType, finalUrl, lastModified };
       }
 

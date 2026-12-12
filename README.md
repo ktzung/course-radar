@@ -184,6 +184,50 @@ Nghiệm thu: `npm run qa:community "http://127.0.0.1:4173/?page=courses"` — s
 `pipeline/mock-supabase.mjs` (giả PostgREST **và** RLS: thiếu apikey trả 403/401, gửi dồn bị chặn), bấm qua 6
 luồng ở 1440px và 360px, rồi đọc `/_state` để xác nhận bản ghi nằm trong kho thật thay vì chỉ tin nhãn trên màn hình.
 
+## Thư viện giáo trình mở (MIT OCW)
+
+Tab **Giáo trình mở** liệt kê tệp tải trực tiếp của các môn MIT OpenCourseWare thuộc khoa 6 — Điện – Khoa học
+máy tính — để người học đọc trước giáo trình thay vì chỉ thấy tên môn. Bản quét 2026-12-12: 157/179 môn,
+3.321 tệp đang liệt kê trên 5.988 tệp tìm thấy (~2,2 GB). Định dạng gần như toàn bộ là PDF vì OCW phát hành
+slide bài giảng dưới dạng PDF; pipeline vẫn nhận PPTX/DOCX/EPUB khi trường công bố.
+
+```bash
+npm run scan:open                    # quét 12 môn/lượt theo danh mục còn thiếu
+npm run scan:open -- --all           # đi hết danh mục (~180 môn, chạy một lần tại máy)
+npm run scan:open -- --course=6.006  # quét lại đúng một môn
+npm run scan:open -- --limit=5 --expand=2 --verify=30 --dry
+```
+
+Cách lấy dữ liệu, theo đúng thứ tự rẻ nhất về số request:
+
+1. `https://ocw.mit.edu/sitemap.xml` → danh sách môn → giữ môn có mã khoa `6` (gộp bản mới nhất theo mã).
+2. Trang `/download` của từng môn — danh mục tệp chính thức nhà trường công bố, kèm nhãn người đọc
+   ("Lecture 5: Linear Sorting"), kích thước và mục chứa (`Lecture Notes`, `Problem Sets`, `Exams`…).
+   Mỗi mục chỉ hiện tối đa 10 tệp, nên bước 3 mở thêm trang `/resources/<mục>/` ("See all") cho
+   tối đa `--expand` mục có tệp tài liệu.
+3. Chỉ thị mục **đã quét** nằm trong `open_courses`/`open_files` của `data/course-radar.db`; vì thế
+   lượt hằng ngày chỉ lấy phần còn thiếu và bản thân sitemap.
+4. Mỗi lượt bounded ba tầng: `OPEN_MAX_COURSES_PER_RUN` môn (mặc định 12, nhịp CI đặt 8), ngừng khi vượt
+   `OPEN_TIME_BUDGET_MIN` phút (CI mặc định 12), và `OPEN_VERIFY_PER_RUN` tệp cần kiểm. Kinh nghiệm từ lượt
+   quét môn học: trần đầu tiên là trần số lượt tải trang web, trần thứ hai là trần thời gian của toàn bước
+   — thiếu một trong hai thì một chạy có thể chạm trần của Actions và mất phần commit. Môn chưa tới lượt giữ
+   nguyên bản đã lưu nên thư viện phủ dần mỗi ngày; quét nền toàn bộ thì dùng `--all` tại máy.
+
+Liên kết tệp được kiểm tra còn tải được bằng `HEAD`/`GET` một phần, dùng lại cache `resource_checks`
+(`RESOURCE_CACHE_DAYS`, mặc định 45 ngày) với ngân sách `--verify` tệp mỗi lượt — ưu tiên môn khớp radar
+và môn mới nhất. Tệp kiểm tra mà **không còn tải được thì loại khỏi danh sách**, chỉ đánh số trong
+`totals.dropped`; tệp chưa tới lượt kiểm thì ghi rõ "chưa kiểm tra", không gắn nhãn đã kiểm chứng.
+Toàn bộ đều là trang công khai, tôn trọng `robots.txt`, nhịp `REQUEST_DELAY_MS`, User-Agent có địa chỉ
+liên hệ; không vượt tường đăng nhập, không lần qua nội dung chỉ dành cho sinh viên.
+
+Giấy phép **CC BY-NC-SA 4.0**: học và trích dẫn được, dùng phi thương mại, phải ghi nguồn MIT OCW.
+
+Xuất ra `web/public/data/open-materials.json` (mỗi môn tối đa 24 tệp, phần còn lại trỏ về trang
+`/download` và bản `.zip` của môn). Nghiệm thu: `npm run build && npm run preview` rồi
+`npm run qa:library "http://127.0.0.1:4173/?page=library"` — bấm qua bộ lọc loại tệp, bộ lọc định dạng,
+"chỉ tệp đã kiểm chứng", hiện thêm tệp, nhãn mở drawer môn học, trạng thái thiếu dữ liệu, và đo tràn
+ngang ở 1440px/360px.
+
 ## Trang việc làm remote đã kiểm chứng
 
 `remote.html` là trang thứ hai của site: danh mục 232 công ty remote-first lấy từ

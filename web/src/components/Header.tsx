@@ -17,6 +17,7 @@ interface HeaderProps {
 const NAV: { id: Page; label: string }[] = [
   { id: 'overview', label: 'Tổng quan' },
   { id: 'courses', label: 'Môn học' },
+  { id: 'library', label: 'Giáo trình mở' },
   { id: 'coverage', label: 'Độ phủ' },
 ];
 

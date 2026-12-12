@@ -226,7 +226,7 @@ function parseList(value: string | null): string[] {
 }
 
 const SORTS: SortKey[] = ['recent', 'term', 'university', 'confidence', 'title'];
-const PAGES: Page[] = ['overview', 'courses', 'coverage'];
+const PAGES: Page[] = ['overview', 'courses', 'library', 'coverage'];
 
 export interface UrlState {
   page: Page;

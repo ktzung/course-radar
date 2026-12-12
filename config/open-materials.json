@@ -1,0 +1,23 @@
+{
+  "sources": [
+    {
+      "id": "mit-ocw",
+      "name": "MIT OpenCourseWare",
+      "home": "https://ocw.mit.edu/",
+      "license": "CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
+      "enabled": true,
+      "sitemapIndex": "https://ocw.mit.edu/sitemap.xml",
+      "departments": ["6"],
+      "sectionPriority": ["notes", "slides", "exercises", "exams", "readings", "projects", "solutions", "other"]
+    }
+  ],
+  "limits": {
+    "maxCoursesPerRun": 12,
+    "sectionsPerCourse": 3,
+    "verifyPerRun": 40,
+    "docsPerCourse": 24,
+    "refreshDays": 120
+  },
+  "notes": "MIT đánh số môn theo khoa: 6.x là Điện – Khoa học máy tính. Danh mục lấy từ sitemap chính thức, tệp lấy từ trang /download của từng môn — không lần qua trang đăng nhập."
+}

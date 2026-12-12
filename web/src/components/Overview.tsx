@@ -74,6 +74,10 @@ export function Overview({
                 Khám phá {formatNumber(totals.courses)} môn
                 <ArrowRightIcon size={17} />
               </button>
+              <button type="button" className="btn btn-ghost" onClick={() => onNavigate('library')}>
+                Giáo trình mở tải về được
+                <ArrowRightIcon size={17} />
+              </button>
               <a className="btn btn-ghost" href="#phuong-phap">
                 Cách hoạt động
               </a>

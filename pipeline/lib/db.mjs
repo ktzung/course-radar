@@ -146,6 +146,50 @@ CREATE TABLE IF NOT EXISTS coverage (
   accepted INTEGER DEFAULT 0,
   PRIMARY KEY (university_domain, topic_id)
 );
+
+CREATE TABLE IF NOT EXISTS open_courses (
+  source TEXT NOT NULL,
+  slug TEXT NOT NULL,
+  code TEXT,
+  title TEXT NOT NULL,
+  url TEXT NOT NULL,
+  term TEXT,
+  year INTEGER,
+  topics TEXT,
+  matched_course_id TEXT,
+  match_score REAL DEFAULT 0,
+  zip_url TEXT,
+  document_count INTEGER DEFAULT 0,
+  harvested_at TEXT,
+  expanded INTEGER DEFAULT 0,
+  first_seen TEXT NOT NULL,
+  last_seen TEXT NOT NULL,
+  updated_at TEXT NOT NULL,
+  PRIMARY KEY (source, slug)
+);
+
+CREATE INDEX IF NOT EXISTS idx_open_courses_harvest ON open_courses (source, harvested_at);
+
+CREATE TABLE IF NOT EXISTS open_files (
+  url TEXT PRIMARY KEY,
+  source TEXT NOT NULL,
+  slug TEXT NOT NULL,
+  title TEXT,
+  format TEXT,
+  kind TEXT,
+  section_key TEXT,
+  section_label TEXT,
+  resource_url TEXT,
+  size_bytes INTEGER,
+  verified INTEGER,
+  http_status INTEGER,
+  checked_at TEXT,
+  first_seen TEXT NOT NULL,
+  last_seen TEXT NOT NULL
+);
+
+CREATE INDEX IF NOT EXISTS idx_open_files_course ON open_files (source, slug);
+CREATE INDEX IF NOT EXISTS idx_open_files_check ON open_files (verified);
 `;
 
 let instance = null;
@@ -596,6 +640,168 @@ export function openDb(file = DB_FILE) {
 
     countCourses() {
       return Number(db.prepare('SELECT COUNT(*) c FROM courses WHERE status != ?').get('archived').c) || 0;
+    },
+
+    upsertOpenCourse(course, { now = new Date() } = {}) {
+      const stamp = now.toISOString();
+      const first = db
+        .prepare('SELECT first_seen FROM open_courses WHERE source = ? AND slug = ?')
+        .get(course.source, course.slug);
+      db.prepare(`
+        INSERT INTO open_courses (source, slug, code, title, url, term, year, topics, matched_course_id, match_score, first_seen, last_seen, updated_at)
+        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        ON CONFLICT(source, slug) DO UPDATE SET
+          code = excluded.code,
+          title = excluded.title,
+          url = excluded.url,
+          term = excluded.term,
+          year = excluded.year,
+          topics = excluded.topics,
+          matched_course_id = excluded.matched_course_id,
+          match_score = excluded.match_score,
+          last_seen = excluded.last_seen,
+          updated_at = excluded.updated_at
+      `).run(
+        course.source,
+        course.slug,
+        course.code || null,
+        course.title,
+        course.url,
+        course.term || null,
+        course.year || null,
+        JSON.stringify(course.topics || []),
+        course.matchedCourseId || null,
+        Number(course.matchScore) || 0,
+        first?.first_seen || stamp,
+        stamp,
+        stamp,
+      );
+    },
+
+    // Số liệu đợt quét tệp ghi tách riêng để lượt cập nhật danh mục không xoá mất kết quả cũ.
+    markOpenCourseHarvested({ source, slug, documentCount = 0, zipUrl = null, expanded = false, now = new Date() }) {
+      const stamp = now.toISOString();
+      db.prepare(`
+        UPDATE open_courses
+        SET document_count = ?, zip_url = ?, harvested_at = ?, expanded = ?, updated_at = ?
+        WHERE source = ? AND slug = ?
+      `).run(Number(documentCount) || 0, zipUrl, stamp, expanded ? 1 : 0, stamp, source, slug);
+    },
+
+    listOpenCourses(source) {
+      return db
+        .prepare('SELECT * FROM open_courses WHERE source = ? ORDER BY year DESC, code')
+        .all(source)
+        .map((row) => ({
+          source: row.source,
+          slug: row.slug,
+          code: row.code,
+          title: row.title,
+          url: row.url,
+          term: row.term,
+          year: row.year,
+          topics: safeJson(row.topics, []),
+          matchedCourseId: row.matched_course_id,
+          matchScore: Number(row.match_score) || 0,
+          zipUrl: row.zip_url,
+          documentCount: Number(row.document_count) || 0,
+          harvestedAt: row.harvested_at,
+          expanded: Boolean(row.expanded),
+          lastSeen: row.last_seen,
+        }));
+    },
+
+    syncOpenFiles(source, slug, files, { now = new Date() } = {}) {
+      const stamp = now.toISOString();
+      const keep = new Set((files || []).map((file) => file.url));
+      const remove = db.prepare('DELETE FROM open_files WHERE source = ? AND slug = ? AND url = ?');
+      for (const row of db.prepare('SELECT url FROM open_files WHERE source = ? AND slug = ?').all(source, slug)) {
+        if (!keep.has(row.url)) remove.run(source, slug, row.url);
+      }
+      // ON CONFLICT không đụng cột verified: kết quả kiểm tra từ lượt trước vẫn giữ cho tới hạn cache.
+      const write = db.prepare(`
+        INSERT INTO open_files (url, source, slug, title, format, kind, section_key, section_label, resource_url, size_bytes, first_seen, last_seen)
+        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+        ON CONFLICT(url) DO UPDATE SET
+          title = excluded.title,
+          format = excluded.format,
+          kind = excluded.kind,
+          section_key = excluded.section_key,
+          section_label = excluded.section_label,
+          resource_url = excluded.resource_url,
+          size_bytes = excluded.size_bytes,
+          last_seen = excluded.last_seen
+      `);
+      db.exec('BEGIN');
+      try {
+        for (const file of files || []) {
+          write.run(
+            file.url,
+            source,
+            slug,
+            file.title || null,
+            file.format || null,
+            file.kind || 'other',
+            file.sectionKey || null,
+            file.sectionLabel || null,
+            file.resourceUrl || null,
+            Number(file.sizeBytes) || null,
+            stamp,
+            stamp,
+          );
+        }
+        db.exec('COMMIT');
+      } catch (error) {
+        db.exec('ROLLBACK');
+        throw error;
+      }
+      return keep.size;
+    },
+
+    listOpenFiles(source) {
+      return db
+        .prepare('SELECT * FROM open_files WHERE source = ? ORDER BY slug, kind, title')
+        .all(source)
+        .map((row) => ({
+          url: row.url,
+          slug: row.slug,
+          title: row.title,
+          format: row.format,
+          kind: row.kind || 'other',
+          sectionKey: row.section_key,
+          sectionLabel: row.section_label,
+          resourceUrl: row.resource_url,
+          sizeBytes: row.size_bytes,
+          verified: row.verified == null ? null : Boolean(row.verified),
+          httpStatus: row.http_status,
+          checkedAt: row.checked_at,
+        }));
+    },
+
+    // Ưu tiên kiểm tra tệp giáo trình của môn khớp radar và môn mới nhất — ngân sách mỗi lượt có hạn.
+    pendingOpenFileChecks(source, limit = 40) {
+      return db
+        .prepare(`
+          SELECT f.url FROM open_files f
+          JOIN open_courses c ON c.source = f.source AND c.slug = f.slug
+          WHERE f.source = ? AND f.verified IS NULL
+            AND f.format IN ('pdf','ppt','pptx','doc','docx','epub')
+          ORDER BY c.match_score DESC, c.year DESC,
+            CASE f.kind WHEN 'slides' THEN 0 WHEN 'notes' THEN 1 WHEN 'exercises' THEN 2 WHEN 'exams' THEN 3 ELSE 4 END,
+            f.title
+          LIMIT ?
+        `)
+        .all(source, limit)
+        .map((row) => row.url);
+    },
+
+    setOpenFileCheck({ url, ok, status = null, now = new Date() }) {
+      db.prepare('UPDATE open_files SET verified = ?, http_status = ?, checked_at = ? WHERE url = ?').run(
+        ok ? 1 : 0,
+        Number(status) || null,
+        now.toISOString(),
+        url,
+      );
     },
 
     close() {

@@ -1,5 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
-import type { Course, Dataset, Filters, Page, SortKey, ViewMode } from './types';
+import type { Course, Dataset, Filters, OpenLibrary, Page, SortKey, ViewMode } from './types';
 import { EMPTY_FILTERS } from './types';
 import type { Theme } from './lib/data';
 import { aiReady, loadAiSettings, type AiSettings } from './lib/settings';
@@ -15,9 +15,11 @@ import {
   writeUrlState,
 } from './lib/data';
 import { formatNumber } from './lib/format';
+import { loadOpenLibrary } from './lib/library';
 import { Header } from './components/Header';
 import { Overview } from './components/Overview';
 import { CoursesView } from './components/CoursesView';
+import { LibraryView } from './components/LibraryView';
 import { CoverageView } from './components/CoverageView';
 import { Footer } from './components/Footer';
 import { DetailDrawer } from './components/DetailDrawer';
@@ -28,6 +30,7 @@ import { AlertIcon, ArrowRightIcon, RadarIcon, SparkIcon } from './components/Ic
 const PAGE_TITLES: Record<Page, string> = {
   overview: 'Course Radar — Môn học CNTT từ các đại học hàng đầu',
   courses: 'Thư viện môn học · Course Radar',
+  library: 'Giáo trình mở tải về được · Course Radar',
   coverage: 'Độ phủ dữ liệu · Course Radar',
 };
 
@@ -48,6 +51,27 @@ export function App() {
   const [ai, setAi] = useState<AiSettings>(() => loadAiSettings());
   const [store, setStore] = useState<StoreConfig>(() => loadStoreConfig());
   const [aiOpen, setAiOpen] = useState(false);
+  // Kho giáo trình mở chỉ cần thiết khi mở tab đó — tải riêng để trang đầu nhẹ như cũ.
+  const [library, setLibrary] = useState<OpenLibrary | null>(null);
+  const [libraryLoading, setLibraryLoading] = useState(false);
+
+  // Không được đưa libraryLoading vào danh sách phụ thuộc: đổi cờ này làm effect chạy lại,
+  // dọn dẹp lượt cũ giữa chừng, và lời gọi fetch bị cancelled đúng lúc nó vừa xong — tab kẹt trang tải.
+  useEffect(() => {
+    if (page !== 'library' || library) return;
+    let cancelled = false;
+    setLibraryLoading(true);
+    loadOpenLibrary()
+      .then((value) => {
+        if (!cancelled) setLibrary(value);
+      })
+      .finally(() => {
+        if (!cancelled) setLibraryLoading(false);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [page, library]);
 
   useEffect(() => {
     let cancelled = false;
@@ -205,6 +229,14 @@ export function App() {
             onSortChange={setSort}
             onViewChange={setView}
             onToggleBookmark={toggleBookmark}
+            onOpenCourse={setSelected}
+          />
+        ) : page === 'library' ? (
+          <LibraryView
+            library={library}
+            loading={libraryLoading}
+            topics={topicIndex}
+            radarCourses={data.courses}
             onOpenCourse={setSelected}
           />
         ) : (

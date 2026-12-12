@@ -4628,3 +4628,265 @@ html[data-theme='dark'] .filter-badge {
     justify-content: center;
   }
 }
+
+/* ---- Thư viện giáo trình mở (MIT OCW) ---- */
+.library-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+  margin-top: 22px;
+}
+
+.library-stat {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  display: grid;
+  gap: 2px;
+}
+
+.library-stat strong {
+  font-family: var(--font-display);
+  font-size: 1.7rem;
+  line-height: 1.1;
+  color: var(--accent-ink);
+}
+
+.library-stat span {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.library-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-top: 24px;
+}
+
+.library-toolbar .search-field {
+  flex: 1 1 320px;
+}
+
+.library-facets {
+  display: grid;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.library-list {
+  display: grid;
+  /* minmax(0, …): mặc định ô grid lấy min-content của thẻ làm trần, nên một thẻ có nhãn không xuống dòng
+     sẽ kéo cả cột rộng hơn màn hình khi đổi cỡ cửa sổ. */
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  margin-top: 18px;
+}
+
+.library-course {
+  display: grid;
+  gap: 12px;
+  padding: 18px 20px;
+}
+
+.library-course-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.library-course-head > div {
+  min-width: 0;
+}
+
+.library-course-head h2 {
+  margin: 0;
+  font-size: 1.06rem;
+  line-height: 1.35;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.library-code {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.02em;
+  background: var(--accent-soft);
+  color: var(--accent-ink);
+  border-radius: 999px;
+  padding: 3px 9px;
+}
+
+.library-course-meta {
+  margin: 4px 0 0;
+  font-size: 0.82rem;
+  color: var(--muted);
+}
+
+.library-match {
+  /* <button> có min-content = cả dòng chữ (không xuống dòng theo mặc định), đủ để đẩy thẻ rộng hơn
+     màn hình điện thoại khi tên trường dài. */
+  white-space: normal;
+  overflow-wrap: anywhere;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.library-files {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  border-top: 1px solid var(--line);
+}
+
+.library-file {
+  display: grid;
+  grid-template-columns: 52px minmax(0, 1fr) auto;
+  align-items: baseline;
+  gap: 10px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.file-badge {
+  font-family: var(--font-mono);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-align: center;
+  border-radius: 7px;
+  padding: 3px 0;
+  background: var(--surface-2);
+  border: 1px solid var(--line-strong);
+  color: var(--ink-soft);
+}
+
+.file-badge.is-pdf {
+  background: var(--danger-soft);
+  border-color: transparent;
+  color: var(--danger);
+}
+
+.file-badge.is-pptx {
+  background: var(--amber-soft);
+  border-color: transparent;
+  color: var(--amber);
+}
+
+.file-badge.is-docx {
+  background: var(--accent-soft);
+  border-color: transparent;
+  color: var(--accent-ink);
+}
+
+.library-file-title {
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 0.9rem;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.library-file-title:hover {
+  color: var(--accent-strong);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.library-file-meta {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.74rem;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.library-file-kind {
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  padding: 2px 8px;
+}
+
+.library-file-size {
+  font-family: var(--font-mono);
+}
+
+.library-file-ok {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--accent-strong);
+}
+
+.library-file-pending {
+  color: var(--muted);
+}
+
+.library-expand,
+.library-more {
+  justify-self: start;
+}
+
+.library-course-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  font-size: 0.8rem;
+}
+
+.library-course-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: var(--accent-ink);
+  text-decoration: none;
+}
+
+.library-course-links a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.library-note {
+  margin-top: 26px;
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.library-note a {
+  color: var(--accent-ink);
+}
+
+@media (max-width: 720px) {
+  .library-course {
+    padding: 15px 14px;
+  }
+
+  .library-course-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .library-file {
+    grid-template-columns: 46px minmax(0, 1fr);
+  }
+
+  .library-file-meta {
+    grid-column: 2;
+    flex-wrap: wrap;
+    white-space: normal;
+  }
+}

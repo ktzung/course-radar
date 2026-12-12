@@ -170,6 +170,63 @@ export interface DigestFile {
   digests: Record<string, DigestEntry>;
 }
 
+/** Bản quét kho mở (MIT OCW) — giáo trình công bố công khai, tải trực tiếp không cần đăng nhập. */
+export interface OpenDocument {
+  title: string;
+  url: string;
+  format: string;
+  kind: OpenDocKind;
+  kindLabel: string;
+  sectionLabel: string | null;
+  sizeBytes: number | null;
+  resourceUrl: string | null;
+  /** null = chưa kiểm tra lượt này; true/false = kết quả HEAD/GET thật. */
+  verified: boolean | null;
+  httpStatus: number | null;
+  checkedAt: string | null;
+}
+
+export type OpenDocKind = 'slides' | 'notes' | 'exercises' | 'solutions' | 'exams' | 'readings' | 'projects' | 'other';
+
+export interface OpenCourse {
+  slug: string;
+  code: string | null;
+  title: string;
+  url: string;
+  downloadUrl: string;
+  zipUrl: string | null;
+  term: string | null;
+  year: number | null;
+  topics: string[];
+  matchedCourseId: string | null;
+  matchScore: number;
+  counts: Partial<Record<OpenDocKind, number>>;
+  totalDocuments: number;
+  truncated: boolean;
+  verifiedCount: number;
+  checkedCount: number;
+  documents: OpenDocument[];
+}
+
+export interface OpenLibrary {
+  generatedAt: string;
+  source: { id: string; name: string; home: string; license: string; licenseUrl: string; departments: string[] };
+  policy: { crawl: string; moderation: string; kindLabels: Record<string, string> };
+  totals: {
+    catalog: number;
+    harvested: number;
+    documents: number;
+    available: number;
+    pdf: number;
+    slides: number;
+    bytes: number;
+    verified: number;
+    dropped: number;
+    kinds: Record<string, number>;
+  };
+  courses: OpenCourse[];
+}
+
 export interface Dataset {
   courses: Course[];
   topics: Topic[];
@@ -178,9 +235,10 @@ export interface Dataset {
   digests: DigestFile | null;
 }
 
-export type Page = 'overview' | 'courses' | 'coverage';
+export type Page = 'overview' | 'courses' | 'library' | 'coverage';
 export type ViewMode = 'table' | 'cards';
 export type SortKey = 'recent' | 'term' | 'university' | 'confidence' | 'title';
+export type LibrarySort = 'size' | 'year' | 'title';
 
 export interface Filters {
   q: string;

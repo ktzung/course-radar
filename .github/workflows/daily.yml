@@ -117,6 +117,26 @@ jobs:
             if (!roles.length || !meta.totals.verifiedHiring) console.error('Dữ liệu remote rỗng — giữ bản đang có, không commit.');
           "
 
+      # Không cần khoá API: kho mở công bố tệp trên trang public của trường. Mỗi lượt chỉ quét một phần
+      # danh mục (trần trong config/open-materials.json + trần giờ ở bước script) để không dồn request
+      # vào MIT trong một chạy; môn chưa tới lượt giữ nguyên bản đã lưu nên thư viện phủ dần mỗi ngày.
+      - name: Quét giáo trình mở MIT OCW
+        continue-on-error: true
+        timeout-minutes: 25
+        env:
+          OPEN_MAX_COURSES_PER_RUN: ${{ vars.OPEN_MAX_COURSES_PER_RUN || 8 }}
+          OPEN_VERIFY_PER_RUN: ${{ vars.OPEN_VERIFY_PER_RUN || 40 }}
+          OPEN_TIME_BUDGET_MIN: ${{ vars.OPEN_TIME_BUDGET_MIN || 12 }}
+        run: |
+          npm run scan:open
+          test -s web/public/data/open-materials.json
+          node --input-type=module -e "
+            import fs from 'node:fs';
+            const data = JSON.parse(fs.readFileSync('web/public/data/open-materials.json', 'utf8'));
+            console.log('openCourses=' + data.totals.harvested + '/' + data.totals.catalog + ' documents=' + data.totals.documents + ' pdf=' + data.totals.pdf + ' slides=' + data.totals.slides + ' verified=' + data.totals.verified);
+            if (!data.courses.length) console.error('Thư viện giáo trình rỗng — giữ bản đang có, không commit.');
+          "
+
       - name: Lưu trạng thái và dữ liệu
         run: |
           git config user.name "github-actions[bot]"

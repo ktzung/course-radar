@@ -32,6 +32,10 @@ jobs:
       - name: Cài phụ thuộc
         run: npm ci
 
+      # 70 kiểm tra chỉ parse dữ liệu đã lưu, chạy ~0,2 giây — chặn bản build từ mã hỏng trước khi publish.
+      - name: Kiểm tra logic trích xuất
+        run: npm test
+
       - name: Chặn phát hành dữ liệu rỗng
         run: |
           node --input-type=module -e "
