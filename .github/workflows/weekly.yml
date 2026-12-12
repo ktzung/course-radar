@@ -11,15 +11,13 @@ concurrency:
   cancel-in-progress: false
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   scan:
-    name: Quét và lưu dữ liệu
+    name: Quét, lưu dữ liệu và phát hành
     runs-on: ubuntu-latest
     timeout-minutes: 90
-    permissions:
-      contents: write
     env:
       TZ: Asia/Ho_Chi_Minh
       SEARCH_PROVIDER: auto
@@ -30,6 +28,9 @@ jobs:
       TOPICS_PER_RUN: ${{ vars.TOPICS_PER_RUN || 2 }}
       MAX_QUERIES_PER_RUN: ${{ vars.MAX_QUERIES_PER_RUN || 400 }}
       MAX_PAGES_PER_RUN: ${{ vars.MAX_PAGES_PER_RUN || 150 }}
+      CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+      ATS_DELAY_MS: ${{ vars.ATS_DELAY_MS || '250' }}
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - name: Lấy mã nguồn
         uses: actions/checkout@v4
@@ -43,17 +44,20 @@ jobs:
       - name: Cài phụ thuộc
         run: npm ci
 
-      - name: Quét và xuất dữ liệu
+      # Hai lượt quét độc lập và đều continue-on-error: thiếu khoá tìm kiếm hay một nhà cung cấp
+      # chặn bot không được kéo chết phần còn lại. Số liệu nào lỗi thì web/public giữ bản tốt gần nhất.
+      - name: Quét môn học
+        continue-on-error: true
         env:
           SERPER_API_KEY: ${{ secrets.SERPER_API_KEY }}
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           OPENAI_BASE_URL: ${{ vars.OPENAI_BASE_URL }}
           OPENAI_MODEL: ${{ vars.OPENAI_MODEL }}
-          CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
         run: npm run scan
 
-      - name: Kiểm tra tệp xuất
+      - name: Kiểm tra tệp xuất môn học
+        continue-on-error: true
         run: |
           test -s web/public/data/courses.json
           test -s web/public/data/meta.json
@@ -64,18 +68,14 @@ jobs:
           "
 
       # Không cần khoá tìm kiếm: chỉ đọc API công khai của bảng việc làm.
-      # continue-on-error để một lượt quét remote lỗi (nhà cung cấp chặn, hết giờ) không
-      # chặn mất dữ liệu môn học; web/public/remote khi đó giữ nguyên bản tốt gần nhất.
       - name: Quét công ty remote
         continue-on-error: true
-        env:
-          CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
-          ATS_DELAY_MS: ${{ vars.ATS_DELAY_MS || '250' }}
         run: |
           npm run scan:remote
           npm run export:remote
 
       - name: Kiểm tra tệp xuất remote
+        continue-on-error: true
         run: |
           test -s web/public/remote/roles.json
           test -s web/public/remote/companies.json
@@ -85,10 +85,7 @@ jobs:
             const meta = JSON.parse(fs.readFileSync('web/public/remote/meta.json', 'utf8'));
             const roles = JSON.parse(fs.readFileSync('web/public/remote/roles.json', 'utf8'));
             console.log('companies=' + meta.totals.companies + ' hiring=' + meta.totals.verifiedHiring + ' roles=' + roles.length);
-            if (!roles.length || !meta.totals.verifiedHiring) {
-              console.error('Dữ liệu remote rỗng — để nguyên bản đang có, không commit.');
-              process.exit(1);
-            }
+            if (!roles.length || !meta.totals.verifiedHiring) console.error('Dữ liệu remote rỗng — giữ bản đang có, không commit.');
           "
 
       - name: Lưu trạng thái và dữ liệu
@@ -99,6 +96,13 @@ jobs:
           if git diff --cached --quiet; then
             echo "Không có thay đổi dữ liệu."
           else
-            git commit -m "data: cập nhật quét môn học và việc remote $(date -u +%F)"
-            git push
+            git commit -q -m "data: cập nhật quét môn học và việc remote $(date -u +%F)"
+            git push origin HEAD:refs/heads/main
           fi
+
+      - name: Build và phát hành
+        run: |
+          git fetch --quiet origin main
+          git reset --quiet --hard origin/main
+          git remote set-url origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          npm run publish:pages

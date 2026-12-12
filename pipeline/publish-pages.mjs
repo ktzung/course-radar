@@ -22,6 +22,29 @@ function run(cmd, args) {
   execFileSync(cmd, args, { cwd: ROOT, stdio: 'inherit' });
 }
 
+// Thư mục tạm là repo sạch nên không thừa kế user.name/email; trong Actions cũng chưa ai cấu hình.
+function commitEnv() {
+  const configured = (key) => {
+    try {
+      return Boolean(git(['config', key]));
+    } catch {
+      return false;
+    }
+  };
+  if (configured('user.name') && configured('user.email')) return process.env;
+  const name = process.env.GITHUB_ACTIONS === 'true' ? 'github-actions[bot]' : 'Course Radar publish';
+  const email = process.env.GITHUB_ACTIONS === 'true'
+    ? '41898282+github-actions[bot]@users.noreply.github.com'
+    : 'course-radar@users.noreply.github.com';
+  return {
+    ...process.env,
+    GIT_AUTHOR_NAME: name,
+    GIT_AUTHOR_EMAIL: email,
+    GIT_COMMITTER_NAME: name,
+    GIT_COMMITTER_EMAIL: email,
+  };
+}
+
 run('npm', ['run', 'build']);
 
 const url = git(['remote', 'get-url', REMOTE]);
@@ -57,7 +80,7 @@ try {
     console.log(`Nhánh ${BRANCH} đã khớp bản build — không có gì để push.`);
   } else {
     const files = dirty.split('\n').length;
-    gitIn(work, ['commit', '-q', '-m', `site: cập nhật Course Radar + việc remote ${new Date().toISOString()}`]);
+    gitIn(work, ['commit', '-q', '-m', `site: cập nhật Course Radar + việc remote ${new Date().toISOString()}`], { env: commitEnv() });
     run('git', ['-C', work, 'push', '-q', REMOTE, `HEAD:refs/heads/${BRANCH}`]);
     console.log(`Đã đẩy ${files} tệp lên ${BRANCH} (${url}). Pages sẽ rebuild trong ~30–60 s.`);
   }
