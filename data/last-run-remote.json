@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T11:53:29.790Z",
+  "generatedAt": "2026-12-12T12:49:03.382Z",
   "nextUpdateAt": "2026-12-12T23:00:00.000Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "source": {
@@ -12,13 +12,13 @@
     "companies": 232,
     "verifiedHiring": 73,
     "noRoles": 6,
-    "unverifiable": 150,
-    "deadOrRenamed": 3,
-    "roles": 4091,
+    "unverifiable": 151,
+    "deadOrRenamed": 2,
+    "roles": 4093,
     "rolesWithSalary": 444,
     "rolesOpenToVn": 236,
     "entryRoles": 717,
-    "boardsResolved": 86
+    "boardsResolved": 85
   },
   "facets": {
     "levels": [
@@ -60,7 +60,7 @@
       {
         "id": "lead",
         "label": "Lead",
-        "count": 289
+        "count": 291
       },
       {
         "id": "manager",
@@ -137,7 +137,7 @@
       {
         "id": "design",
         "label": "Thiết kế",
-        "count": 88
+        "count": 90
       },
       {
         "id": "people",
@@ -196,7 +196,7 @@
         "id": "aws",
         "label": "AWS",
         "group": "infra",
-        "count": 529
+        "count": 531
       },
       {
         "id": "kubernetes",
@@ -408,7 +408,7 @@
       },
       {
         "id": "lever",
-        "count": 17
+        "count": 16
       },
       {
         "id": "workable",
@@ -421,15 +421,15 @@
     ]
   },
   "lastRun": {
-    "id": "run_1797076271111",
-    "startedAt": "2026-12-12T11:51:11.111Z",
-    "finishedAt": "2026-12-12T11:53:23.536Z",
+    "id": "run_1797079650007",
+    "startedAt": "2026-12-12T12:47:30.007Z",
+    "finishedAt": "2026-12-12T12:49:03.249Z",
     "mode": "scan",
     "companiesSeen": 232,
-    "postingsTotal": 4092,
-    "postingsNew": 534,
-    "postingsGone": 534,
-    "errors": 150
+    "postingsTotal": 4093,
+    "postingsNew": 4093,
+    "postingsGone": 0,
+    "errors": 151
   },
   "caveats": [
     "Danh sách công ty lấy từ awesome-remote-job (CC0). Trạng thái tuyển dụng lấy từ API công khai của bảng việc làm, kiểm tra tự động.",
