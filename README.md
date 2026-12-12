@@ -152,31 +152,39 @@ Workflow [`.github/workflows/weekly.yml`](.github/workflows/weekly.yml):
 - Job `scan`: quét môn học → `web/public/data/`, rồi quét 232 công ty remote → `web/public/remote/`; kiểm tra
   cả hai bộ tệp xuất rồi commit `data/course-radar.db`, `data/last-run.json`, `data/last-run-remote.json`,
   `web/public/data/`, `web/public/remote/`.
-- Bước quét remote chạy `continue-on-error`: một lượt bảng việc làm chặn bot hay hết giờ không được kéo theo
-  phần dữ liệu môn học; khi đó `web/public/remote/` giữ nguyên bản tốt gần nhất (ngày quét ghi trong `meta.json`).
+- Cả hai bước quét chạy `continue-on-error`: thiếu khoá tìm kiếm hay một nhà cung cấp chặn bot không được kéo
+  chết phần còn lại. Bộ dữ liệu nào lỗi thì `web/public/` giữ nguyên bản tốt gần nhất (ngày quét ghi trong `meta.json`).
 - `data/remote-radar.db` nằm trong `.gitignore` — đó là kho làm việc của scanner (kèm mô tả tin), chỉ JSON xuất
   ra mới là thứ site cần.
 
 [`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) tách riêng việc phát hành: chạy theo mỗi `push`
-vào `main` (và `workflow_dispatch`), chặn dataset rỗng, `npm run build`, upload `dist/` rồi phát hành GitHub Pages.
-Repo không chứa `dist/`; nếu dữ liệu rỗng thì workflow dừng và bản deploy trước vẫn nguyên.
+vào `main` (và `workflow_dispatch`), chặn dataset rỗng, rồi gọi cùng script `npm run publish:pages`.
+Repo không chứa `dist/`; nếu dữ liệu rỗng thì workflow dừng và bản đang live vẫn nguyên.
 
-### Hai đường phát hành
+### Hai đường phát hành — cùng một cơ chế `gh-pages`
 
-- `npm run publish:pages` ([`pipeline/publish-pages.mjs`](pipeline/publish-pages.mjs)): build `dist/`, kiểm tra
-  các tệp bắt buộc có mặt và không rỗng, rồi đẩy lên nhánh `gh-pages`. Pages đang đọc từ nhánh này, nên lệnh
-  chạy được ngay bằng token hiện có — dùng khi cần cập nhật giữa hai lượt quét CI. Không có thay đổi thì báo
-  thẳng, không tạo commit rỗng.
-- `.github/workflows/deploy.yml`: phát hành bằng Actions (build từ `main`, chặn dataset rỗng). Muốn bật cần
-  cấp scope `workflow` cho token (`gh auth refresh -s workflow`) — GitHub từ chối push mọi commit chứa
-  `.github/workflows/*` khi token thiếu scope này, kể cả qua API.
+Cả hai đều build `dist/` ở máy/chạy nào gọi, kiểm các tệp bắt buộc có mặt và không rỗng, rồi đẩy nguyên `dist/`
+(kèm `.nojekyll`) lên nhánh **`gh-pages`**; Pages đọc trực tiếp nhánh đó. Không có thay đổi thì báo thẳng, không
+tạo commit rỗng.
+
+- `npm run publish:pages` ([`pipeline/publish-pages.mjs`](pipeline/publish-pages.mjs)): dùng ngay giữa hai lượt quét CI.
+- `.github/workflows/weekly.yml`: cuối job quét gọi luôn script này, vì commit do `GITHUB_TOKEN` đẩy lên `main`
+  **không** kích hoạt workflow khác — nên bước phát hành phải nằm trong cùng lượt chạy.
+- `.github/workflows/deploy.yml`: cho mỗi push code vào `main` và cho `workflow_dispatch`.
+
+Lý do không dùng `actions/deploy-pages`: môi trường `github-pages` do GitHub tự tạo mang luật *chỉ nhánh được phép
+mới deploy được*, và nhánh `main` không nằm trong danh sách đó; thêm nhánh qua REST
+(`PUT/POST .../environments/github-pages/deployment-branches`) trả 404 với token current. Nếu sau này thầy bật
+`main` trong **Settings → Environments → github-pages → Deployment branches**, có thể chuyển sang
+`configure-pages` + `upload-pages-artifact` + `deploy-pages` mà không đổi gì ở phần quét.
 
 Thiết lập một lần:
 
-1. Không cần chọn Source trong Settings — `actions/configure-pages` bật Pages ngay lần chạy đầu. Chỉ cần chạy
-   **Actions → Build và publish GitHub Pages → Run workflow** một lần sau khi push repo.
+1. Pages đã bật theo kiểu *Deploy from a branch* → `gh-pages` / `/ (root)`; không cần chọn lại Source. Chạy
+   **Actions → Build và publish GitHub Pages → Run workflow** để kiểm tra chuỗi build + push.
 2. **Settings → Secrets and variables → Actions → Secrets**: thêm `SERPER_API_KEY` hoặc `TAVILY_API_KEY`; tuỳ chọn `OPENAI_API_KEY`.
-3. **Variables** (tuỳ chọn): `TOPICS_PER_RUN`, `MAX_QUERIES_PER_RUN`, `MAX_PAGES_PER_RUN`, `CONTACT_EMAIL`, `OPENAI_MODEL`, `OPENAI_BASE_URL`.
+3. **Variables** (tuỳ chọn): `TOPICS_PER_RUN`, `MAX_QUERIES_PER_RUN`, `MAX_PAGES_PER_RUN`, `CONTACT_EMAIL`, `ATS_DELAY_MS`, `OPENAI_MODEL`, `OPENAI_BASE_URL`.
+   `CONTACT_EMAIL` nên có: scanner tự khai danh tính trong User-Agent, thiếu email thì chủ site có quyền chặn.
 4. Nếu bật bảo vệ nhánh `main`, phải cho phép `github-actions[bot]` push; nếu không, job commit sẽ thất bại.
 5. Chạy thử bằng **Actions → Cập nhật hàng tuần → Run workflow**.
 
