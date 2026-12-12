@@ -1,0 +1,34 @@
+{
+  "name": "cs-course-radar",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Radar môn học CNTT đang mở từ các đại học hàng đầu, tự cập nhật hàng tuần.",
+  "scripts": {
+    "dev": "vite --config vite.config.ts",
+    "build": "tsc -p web/tsconfig.json && vite build",
+    "preview": "vite preview --config vite.config.ts",
+    "scan": "node --disable-warning=ExperimentalWarning pipeline/scan.mjs",
+    "scan:urls": "node --disable-warning=ExperimentalWarning pipeline/scan.mjs --urls",
+    "scan:remote": "node --disable-warning=ExperimentalWarning pipeline/scan-companies.mjs",
+    "export:remote": "node --disable-warning=ExperimentalWarning pipeline/export-companies.mjs",
+    "qa:remote": "node --disable-warning=ExperimentalWarning pipeline/qa-remote-ui.mjs",
+    "export": "node --disable-warning=ExperimentalWarning pipeline/export-cli.mjs",
+    "verify:resources": "node --disable-warning=ExperimentalWarning pipeline/verify-backfill.mjs",
+    "import:video": "node --disable-warning=ExperimentalWarning pipeline/import-video-courses.mjs --fetch",
+    "seed:demo": "node --disable-warning=ExperimentalWarning pipeline/seed-demo.mjs",
+    "test": "node --disable-warning=ExperimentalWarning --test pipeline/test/*.test.mjs"
+  },
+  "dependencies": {
+    "cheerio": "^1.1.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "typescript": "^5.8.3",
+    "vite": "^7.0.0"
+  }
+}

@@ -1,0 +1,397 @@
+{
+  "generatedAt": "2026-11-13T12:10:23.674Z",
+  "nextUpdateAt": "2026-11-14T23:00:00.000Z",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "windowDays": 730,
+  "minTermYear": 2024,
+  "mode": "live",
+  "totals": {
+    "courses": 134,
+    "universities": 34,
+    "countries": 10,
+    "newThisWeek": 117,
+    "withSyllabus": 5,
+    "withMaterials": 134,
+    "withVerifiedResources": 17,
+    "verifiedResources": 56,
+    "upcoming": 5,
+    "needsReview": 5,
+    "scannedUniversities": 326,
+    "configuredUniversities": 1030
+  },
+  "facets": {
+    "byTopic": [
+      {
+        "id": "ml",
+        "label": "Học máy",
+        "color": "#7c3aed",
+        "count": 44
+      },
+      {
+        "id": "deep-learning",
+        "label": "Học sâu",
+        "color": "#7c3aed",
+        "count": 43
+      },
+      {
+        "id": "nlp",
+        "label": "Xử lý ngôn ngữ tự nhiên",
+        "color": "#7c3aed",
+        "count": 25
+      },
+      {
+        "id": "algorithms",
+        "label": "Thuật toán",
+        "color": "#0d9488",
+        "count": 14
+      },
+      {
+        "id": "data-structures",
+        "label": "Cấu trúc dữ liệu",
+        "color": "#0d9488",
+        "count": 12
+      },
+      {
+        "id": "robotics",
+        "label": "Robot & hệ tự hành",
+        "color": "#be123c",
+        "count": 11
+      },
+      {
+        "id": "os",
+        "label": "Hệ điều hành",
+        "color": "#2563eb",
+        "count": 7
+      },
+      {
+        "id": "vision",
+        "label": "Thị giác máy tính",
+        "color": "#7c3aed",
+        "count": 7
+      },
+      {
+        "id": "ai",
+        "label": "Trí tuệ nhân tạo",
+        "color": "#7c3aed",
+        "count": 7
+      },
+      {
+        "id": "security",
+        "label": "An ninh mạng",
+        "color": "#2563eb",
+        "count": 2
+      },
+      {
+        "id": "software-engineering",
+        "label": "Kỹ nghệ phần mềm",
+        "color": "#0f766e",
+        "count": 2
+      },
+      {
+        "id": "architecture",
+        "label": "Kiến trúc máy tính",
+        "color": "#2563eb",
+        "count": 2
+      },
+      {
+        "id": "data-science",
+        "label": "Khoa học dữ liệu",
+        "color": "#7c3aed",
+        "count": 2
+      },
+      {
+        "id": "databases",
+        "label": "Cơ sở dữ liệu",
+        "color": "#2563eb",
+        "count": 1
+      },
+      {
+        "id": "networks",
+        "label": "Mạng máy tính",
+        "color": "#2563eb",
+        "count": 1
+      },
+      {
+        "id": "distributed",
+        "label": "Hệ phân tán",
+        "color": "#2563eb",
+        "count": 1
+      },
+      {
+        "id": "embedded",
+        "label": "Hệ nhúng & IoT",
+        "color": "#be123c",
+        "count": 1
+      },
+      {
+        "id": "graphics",
+        "label": "Đồ hoạ máy tính",
+        "color": "#be123c",
+        "count": 1
+      },
+      {
+        "id": "compilers",
+        "label": "Trình biên dịch",
+        "color": "#2563eb",
+        "count": 1
+      },
+      {
+        "id": "ir",
+        "label": "Truy xuất thông tin",
+        "color": "#7c3aed",
+        "count": 1
+      }
+    ],
+    "byRegion": [
+      {
+        "label": "Americas",
+        "count": 86
+      },
+      {
+        "label": "Europe",
+        "count": 12
+      },
+      {
+        "label": "Oceania",
+        "count": 6
+      },
+      {
+        "label": "Asia",
+        "count": 1
+      }
+    ],
+    "byCountry": [
+      {
+        "label": "United States",
+        "count": 74
+      },
+      {
+        "label": "Canada",
+        "count": 11
+      },
+      {
+        "label": "Australia",
+        "count": 6
+      },
+      {
+        "label": "Sweden",
+        "count": 5
+      },
+      {
+        "label": "United Kingdom",
+        "count": 4
+      },
+      {
+        "label": "Switzerland",
+        "count": 1
+      },
+      {
+        "label": "India",
+        "count": 1
+      },
+      {
+        "label": "Germany",
+        "count": 1
+      },
+      {
+        "label": "Brazil",
+        "count": 1
+      },
+      {
+        "label": "Czechia",
+        "count": 1
+      }
+    ],
+    "byBand": [
+      {
+        "label": "CSRankings",
+        "count": 43
+      },
+      {
+        "label": "51-100",
+        "count": 22
+      },
+      {
+        "label": "1-10",
+        "count": 18
+      },
+      {
+        "label": "11-25",
+        "count": 17
+      },
+      {
+        "label": "26-50",
+        "count": 14
+      },
+      {
+        "label": "101-200",
+        "count": 12
+      },
+      {
+        "label": "501-600",
+        "count": 4
+      },
+      {
+        "label": "201-300",
+        "count": 4
+      }
+    ],
+    "byLevel": [
+      {
+        "label": "unknown",
+        "count": 118
+      },
+      {
+        "label": "graduate",
+        "count": 8
+      },
+      {
+        "label": "intro",
+        "count": 5
+      },
+      {
+        "label": "core",
+        "count": 2
+      },
+      {
+        "label": "advanced",
+        "count": 1
+      }
+    ],
+    "byTerm": [
+      {
+        "label": "Spring 2024",
+        "count": 24
+      },
+      {
+        "label": "Fall 2025",
+        "count": 19
+      },
+      {
+        "label": "Spring 2025",
+        "count": 13
+      },
+      {
+        "label": "Năm học 2025",
+        "count": 13
+      },
+      {
+        "label": "Spring 2026",
+        "count": 12
+      },
+      {
+        "label": "Năm học 2024",
+        "count": 10
+      },
+      {
+        "label": "Fall 2024",
+        "count": 10
+      },
+      {
+        "label": "Winter 2024",
+        "count": 7
+      },
+      {
+        "label": "Spring 2027",
+        "count": 5
+      },
+      {
+        "label": "Winter 2026",
+        "count": 4
+      },
+      {
+        "label": "Winter 2025",
+        "count": 3
+      },
+      {
+        "label": "Năm học 2026",
+        "count": 2
+      },
+      {
+        "label": "Summer 2025",
+        "count": 1
+      },
+      {
+        "label": "Fall 2026",
+        "count": 1
+      }
+    ],
+    "bySource": [
+      {
+        "label": "video",
+        "count": 117
+      },
+      {
+        "label": "live",
+        "count": 17
+      }
+    ],
+    "timeline": [
+      {
+        "week": "2026-08-24",
+        "count": 0
+      },
+      {
+        "week": "2026-08-31",
+        "count": 0
+      },
+      {
+        "week": "2026-09-07",
+        "count": 0
+      },
+      {
+        "week": "2026-09-14",
+        "count": 0
+      },
+      {
+        "week": "2026-09-21",
+        "count": 0
+      },
+      {
+        "week": "2026-09-28",
+        "count": 0
+      },
+      {
+        "week": "2026-10-05",
+        "count": 0
+      },
+      {
+        "week": "2026-10-12",
+        "count": 0
+      },
+      {
+        "week": "2026-10-19",
+        "count": 17
+      },
+      {
+        "week": "2026-10-26",
+        "count": 0
+      },
+      {
+        "week": "2026-11-02",
+        "count": 115
+      },
+      {
+        "week": "2026-11-09",
+        "count": 2
+      }
+    ]
+  },
+  "lastRun": {
+    "id": "run_20261113121023",
+    "startedAt": "2026-11-13T12:10:23.644Z",
+    "finishedAt": "2026-11-13T12:10:23.674Z",
+    "mode": "video",
+    "queries": 0,
+    "pages": 0,
+    "accepted": 117,
+    "rejected": 0,
+    "llmCalls": 0,
+    "errors": 0
+  },
+  "coverage": {
+    "scanned": 326,
+    "configured": 1030,
+    "withCourses": 34
+  }
+}

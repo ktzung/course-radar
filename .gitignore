@@ -1,0 +1,18 @@
+node_modules/
+dist/
+.env
+.env.local
+.DS_Store
+*.log
+data/tmp/
+data/http-cache/
+data/export/
+data/qa/
+# Kho làm việc của scanner remote: nặng (mô tả tin), tái tạo được bằng `npm run scan:remote`.
+data/remote-radar.db
+.commandcode/
+data/cs-video-courses/
+data/demo.db-wal
+data/demo.db-shm
+data/*.db-wal
+data/*.db-shm

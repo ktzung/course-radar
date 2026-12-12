@@ -1,0 +1,243 @@
+# Course Radar
+
+Radar môn học CNTT/CS còn mới (trong 2 năm gần nhất, tính từ đầu năm hiện tại − 2) từ hơn 1.000 đại học hàng đầu, tự quét lại mỗi sáng Chủ nhật và xuất thành một site tĩnh có bảng, biểu đồ, bộ lọc, trang chi tiết kèm bằng chứng và tài nguyên đã kiểm tra.
+
+- **Pipeline**: Search API → lọc miền → robots.txt → tải trang công khai → trích xuất bằng luật + LLM (tuỳ chọn) → kiểm tra độ mới → SQLite → JSON/CSV.
+- **Web**: Vite + React 19 + TypeScript, không máy chủ, chạy được trên GitHub Pages.
+- **Tự động**: GitHub Actions quét lúc **06:00 Chủ nhật (Asia/Ho_Chi_Minh)**, commit dữ liệu và deploy.
+
+> Dữ liệu trong repo là **kết quả quét thật** (`meta.mode = live` cùng ngày quét trong `web/public/data/meta.json`). Khi workflow hàng tuần chạy trên GitHub, mỗi sáng Chủ nhật dữ liệu được quét lại, commit và tự deploy.
+
+## Bắt đầu nhanh
+
+Yêu cầu: Node.js 24 trở lên (dùng `node:sqlite` có sẵn).
+
+```bash
+npm install
+npm run seed:demo     # tạo dữ liệu minh hoạ + xuất vào web/public/data
+npm run dev           # http://127.0.0.1:5173
+```
+
+Build và xem bản tĩnh:
+
+```bash
+npm run build         # tsc + vite → dist/
+npm run preview       # http://127.0.0.1:4173
+npm test              # unit test cho dates/extract/resources
+```
+
+## Quét dữ liệu thật
+
+1. Sao chép cấu hình mẫu và điền ít nhất một khoá tìm kiếm:
+
+   ```bash
+   cp .env.example .env
+   # SERPER_API_KEY=...   hoặc   TAVILY_API_KEY=...
+   ```
+
+   `SEARCH_PROVIDER=auto` ưu tiên Serper, sau đó Tavily. `OPENAI_API_KEY` là tuỳ chọn: chỉ dùng cho các trang có độ tin cậy thấp và bị giới hạn bởi `MAX_LLM_CALLS`. Đặt `VERIFY_RESOURCES=0` để tắt kiểm chứng tài nguyên (mặc định bật).
+
+2. Chạy thử vài truy vấn trước khi quét toàn bộ:
+
+   ```bash
+   npm run scan -- --dry
+   npm run scan -- --topic=web,security --limit=10 --max-pages=20
+   ```
+
+3. Quét theo lịch tuần (luân phiên chủ đề, có cache tìm kiếm):
+
+   ```bash
+   npm run scan
+   ```
+
+   Kết quả được xuất ngay vào `web/public/data/` và `data/last-run.json`. Database trạng thái nằm ở `data/course-radar.db`.
+
+4. Xuất lại mà không quét (ví dụ sau khi sửa code export):
+
+   ```bash
+   npm run export
+   ```
+
+### Quét từ danh sách URL
+
+Dùng khi bạn đã có URL cụ thể và muốn bỏ qua bước tìm kiếm:
+
+```bash
+# data/seed-urls.txt, mỗi dòng: URL | domain-trong-config
+npm run scan:urls
+npm run scan:urls -- --max-pages=10
+```
+
+### Nhập từ danh mục khóa học video
+
+Nguồn bổ sung: danh mục khóa học video miễn phí **Developer-Y/cs-video-courses**. Pipeline riêng `import:video` đọc `README.md` của repo đó (clone tự động vào `data/cs-video-courses/` nếu chưa có), chỉ giữ môn **CNTT/CS trong cửa sổ 2 năm** (giữ nguyên chuẩn `MIN_TERM_YEAR`), ánh xạ chủ đề theo `config/topics.json`, và ghi thẳng vào SQLite + xuất site — không cào trang, không cần search API:
+
+```bash
+npm run import:video            # clone (nếu chưa có) + nhập + xuất
+npm run import:video -- --db=data/other.db   # dùng database khác
+# VIDEO_SRC=…/README.md để trỏ tới file đã có sẵn thay vì clone
+```
+
+- Môn không ghi năm hoặc có năm ngoài cửa sổ sẽ bị loại (đúng triết lý "môn còn mới").
+- Khóa không gán được tên trường cụ thể được gắn cho trường đại diện **Open Video Courses** (`opencourse.video`) trong `config/universities.json`; nguồn ghi nhận là `source: 'video'`.
+- Không phải mọi mục trong danh mục đều là môn "mới": nhiều khóa đã ra mắt nhiều năm nên bị lọc. Số lượng chấp nhận phản ánh đúng cửa sổ thời gian của radar.
+
+### Các tham số hữu ích
+
+| Tham số | Ý nghĩa |
+| --- | --- |
+| `--topic=web,security` | Chỉ quét các chủ đề này (id trong `config/topics.json`) |
+| `--region=Asia` | Giới hạn theo khu vực |
+| `--university=mit.edu,cmu.edu` | Giới hạn theo miền |
+| `--limit=20` | Chỉ lấy 20 trường đầu danh sách |
+| `--max-queries=100` | Giới hạn số truy vấn tìm kiếm |
+| `--max-pages=40` | Giới hạn số trang sẽ tải |
+| `--no-llm` | Tắt hoàn toàn lớp LLM cho lượt chạy |
+| `--refresh` | Bỏ qua cache "đã xem gần đây", tải lại trang |
+| `--db=data/other.db` | Dùng database khác |
+| `--dry` | In truy vấn, không gọi tìm kiếm/tải trang |
+
+Tham số dạng `--key=value` (không phải `--key value`).
+
+## Prompt càn quét
+
+- [`prompts/course-sweep.md`](prompts/course-sweep.md) — prompt điều phối cho một agent/chat có công cụ tìm kiếm: định nghĩa môn hợp lệ, 5 lượt quét, ngân sách truy vấn, quy tắc chấp nhận/loại, schema JSONL, quy trình so sánh tuần và tiêu chí nghiệm thu.
+- [`prompts/extract-course.md`](prompts/extract-course.md) — system prompt trích xuất một trang thành JSON nghiêm ngặt, kèm phòng chống prompt injection (nội dung trang chỉ là dữ liệu, không phải chỉ dẫn).
+
+Prompt dùng độc lập được với ChatGPT/Claude/Gemini; pipeline trong repo hiện thực hoá cùng quy tắc bằng code.
+
+## Dữ liệu
+
+`web/public/data/` (nguồn của site):
+
+| Tệp | Nội dung |
+| --- | --- |
+| `courses.json` | Môn học đã chuẩn hoá, kèm `evidence`, `confidence`, `isNew`, `isEnded` |
+| `topics.json` | Danh mục chủ đề và màu hiển thị |
+| `meta.json` | Tổng hợp, facet, lượt chạy gần nhất, thời điểm cập nhật kế tiếp, `mode` |
+| `coverage.json` | Độ phủ theo trường/chủ đề |
+| `courses.csv` | Bản CSV tiện tải về |
+
+`meta.mode` nhận `demo`, `live`, `mixed` hoặc `empty`. Giao diện khoá liên kết ngoài và hiện cảnh báo khi dữ liệu là demo.
+
+SQLite (`data/course-radar.db`) lưu trạng thái giữa các tuần: `first_seen`, `last_seen`, `last_verified`, hash nội dung, sự kiện thay đổi, lịch sử lượt chạy, độ phủ và cache tìm kiếm. **Cần giữ tệp này** để phát hiện môn mới và tránh quét lại vô ích.
+
+## Trang việc làm remote đã kiểm chứng
+
+`remote.html` là trang thứ hai của site: danh mục 232 công ty remote-first lấy từ
+[lukasz-madon/awesome-remote-job](https://github.com/lukasz-madon/awesome-remote-job) (CC0),
+nhưng trạng thái tuyển dụng không copy theo danh sách — máy tự đọc API công khai của bảng việc làm
+(Greenhouse, Lever, Ashby, Workable, Breezy) rồi ghi lại bằng chứng cho từng công ty.
+
+```bash
+npm run scan:remote     # quét 232 công ty → data/remote-radar.db
+npm run export:remote   # xuất web/public/remote/*.json + data/export/remote-*.csv
+npm run qa:remote       # dựng thật trang trong Chromium: 4 tab, bộ lọc, CSV, tràn ngang 1440px/360px
+```
+
+Mỗi công ty chỉ mang một trong bốn nhãn, không suy đoán thêm: `hiring` (bảng trả về tin),
+`no_roles` (bảng đọc được nhưng đang trống), `unverifiable` (không đọc được bảng, kèm lý do),
+`dead_or_renamed` (trang tuyển dụng chết hoặc đổi chủ). Bộ xuất chỉ đưa tin của công ty `hiring`
+vào `roles.json`, nên số liệu trên trang luôn khớp lần quét gần nhất.
+
+`qa:remote` dựng trang thật trong Chromium nên cần browser cục bộ (`npx playwright install chromium-headless-shell`,
+hoặc trỏ `BROWSER_EXECUTABLE` tới bản có sẵn) và một bản build đang chạy: `npm run build && npm run preview`
+rồi `npm run qa:remote http://127.0.0.1:4173/remote.html`. Ảnh chụp nghiệm thu ghi vào `data/qa/` (không commit).
+
+## Tự động hoá hàng tuần
+
+Workflow [`.github/workflows/weekly.yml`](.github/workflows/weekly.yml):
+
+- `cron: '0 23 * * 6'` = **06:00 Chủ nhật** giờ Việt Nam (UTC+7). GitHub có thể chạy trễ vài phút.
+- Job `scan`: quét môn học → `web/public/data/`, rồi quét 232 công ty remote → `web/public/remote/`; kiểm tra
+  cả hai bộ tệp xuất rồi commit `data/course-radar.db`, `data/last-run.json`, `data/last-run-remote.json`,
+  `web/public/data/`, `web/public/remote/`.
+- Bước quét remote chạy `continue-on-error`: một lượt bảng việc làm chặn bot hay hết giờ không được kéo theo
+  phần dữ liệu môn học; khi đó `web/public/remote/` giữ nguyên bản tốt gần nhất (ngày quét ghi trong `meta.json`).
+- `data/remote-radar.db` nằm trong `.gitignore` — đó là kho làm việc của scanner (kèm mô tả tin), chỉ JSON xuất
+  ra mới là thứ site cần.
+
+[`.github/workflows/deploy.yml`](.github/workflows/deploy.yml) tách riêng việc phát hành: chạy theo mỗi `push`
+vào `main` (và `workflow_dispatch`), chặn dataset rỗng, `npm run build`, upload `dist/` rồi phát hành GitHub Pages.
+Repo không chứa `dist/`; nếu dữ liệu rỗng thì workflow dừng và bản deploy trước vẫn nguyên.
+
+Thiết lập một lần:
+
+1. Không cần chọn Source trong Settings — `actions/configure-pages` bật Pages ngay lần chạy đầu. Chỉ cần chạy
+   **Actions → Build và publish GitHub Pages → Run workflow** một lần sau khi push repo.
+2. **Settings → Secrets and variables → Actions → Secrets**: thêm `SERPER_API_KEY` hoặc `TAVILY_API_KEY`; tuỳ chọn `OPENAI_API_KEY`.
+3. **Variables** (tuỳ chọn): `TOPICS_PER_RUN`, `MAX_QUERIES_PER_RUN`, `MAX_PAGES_PER_RUN`, `CONTACT_EMAIL`, `OPENAI_MODEL`, `OPENAI_BASE_URL`.
+4. Nếu bật bảo vệ nhánh `main`, phải cho phép `github-actions[bot]` push; nếu không, job commit sẽ thất bại.
+5. Chạy thử bằng **Actions → Cập nhật hàng tuần → Run workflow**.
+
+### Hạn mức và chi phí
+
+Mặc định mỗi tuần: 1.029 trường × 2 chủ đề ≈ 2.058 truy vấn, nhưng trần `MAX_QUERIES_PER_RUN=400` nên mỗi vòng chỉ phủ một phần danh sách (ưu tiên trường lâu chưa quét và nhóm QS cao). Serper tặng khoảng 2.500 credit (dùng một lần), Tavily khoảng 1.000 credit/tháng. Vì vậy:
+
+- Giảm `TOPICS_PER_RUN=1`, tăng dần `MAX_QUERIES_PER_RUN` theo hạn mức, hoặc dùng `--region`/`--university` để tiết kiệm.
+- Cache tìm kiếm 21 ngày và `REFETCH_AFTER_DAYS=14` giúp tránh lặp lại.
+- LLM chỉ gọi tối đa `MAX_LLM_CALLS` lần mỗi lượt, cho các trang dưới ngưỡng tin cậy.
+- Kiểm chứng tài nguyên có cache 45 ngày (`RESOURCE_CACHE_DAYS`), nên các vòng sau gần như không tốn thêm yêu cầu.
+
+## Kiến trúc
+
+```
+config/universities.json ─┐
+config/topics.json ───────┤
+                          ▼
+Search API (Serper/Tavily) ──► lọc domain/URL ──► robots.txt ──► tải trang
+                                                                   │
+                                          trích xuất luật + LLM ◄──┘
+                                                   │
+                                        kiểm tra độ mới/học kỳ
+                                                   │
+                                             SQLite (trạng thái)
+                                                   │
+                              web/public/data/*.json,*.csv ──► React static site
+                                                   │
+                                          GitHub Actions ──► GitHub Pages
+```
+
+Các lớp chính trong `pipeline/lib/`:
+
+- `search.mjs` — Serper/Tavily, cache, ngân sách.
+- `robots.mjs`, `http.mjs` — robots.txt, delay theo host, phát hiện login wall/chuyển hướng.
+- `extract.mjs` — nhận diện trang môn học, mã môn, học kỳ, đề cương, bằng chứng.
+- `llm.mjs` — JSON schema + few-shot, chỉ dùng khi cần.
+- `dates.mjs` — cửa sổ 2 năm (từ tháng 1 của năm hiện tại − 2, cộng 180 ngày tương lai), chuẩn hoá học kỳ.
+- `resources.mjs` — kiểm tra HEAD/GET, phát hiện soft-404, cache kết quả trong SQLite; môn không có tài nguyên tải/xem được sẽ bị loại.
+- `db.mjs`, `export.mjs` — lưu vết thay đổi và xuất dữ liệu tĩnh.
+
+## Kiểm thử và tiêu chí chất lượng
+
+```bash
+npm test
+npm run build
+```
+
+Tiêu chí nghiệm thu của một lượt quét (chi tiết trong prompt):
+
+- Độ chính xác ≥ 0,90; mọi môn có bằng chứng nguyên văn và liên kết gốc.
+- Không trùng URL chuẩn hoá; không vượt robots.txt; không lấy trang sau đăng nhập.
+- Độ mới đúng: chỉ nhận học kỳ từ tháng 1 của năm hiện tại − 2 (hoặc tương lai ≤ 180 ngày); trang không ghi học kỳ phải có ngày sửa đổi/Last-Modified sau mốc đó.
+- Tài nguyên thật: ít nhất một liên kết đề cương/bài giảng/bài tập/tài liệu trong trang môn phải trả về HTTP thành công và không phải trang soft-404; liên kết đã kiểm tra được đánh dấu trong drawer.
+
+## Tuân thủ và giới hạn
+
+- Chỉ đọc trang công khai, tôn trọng `robots.txt`, giãn cách yêu cầu và giới hạn miền thuộc danh sách cấu hình.
+- Chỉ lưu metadata, đoạn trích ngắn làm bằng chứng và URL gốc; không sao chép toàn văn trang.
+- Đặt `CONTACT_EMAIL` để User-Agent có liên hệ; kiểm tra điều khoản của từng trường và của nhà cung cấp search API trước khi dùng ở quy mô lớn.
+- Không phải mọi trường công bố lịch mở môn ở dạng dễ đọc; một số trang chỉ có PDF/JS. Khi không đủ bằng chứng, môn bị loại thay vì suy đoán.
+- Dữ liệu DEMO trong repo không đại diện cho trường nào và không dùng để trích dẫn.
+- Đây là công cụ khám phá, không thay thế catalogue chính thức của trường.
+
+## Cấu trúc thư mục
+
+```
+config/        danh sách trường, chủ đề, truy vấn
+prompts/       prompt càn quét và prompt trích xuất
+pipeline/      scan, export, import:video, seed demo, thư viện và test
+web/           React app + dữ liệu tĩnh public/data
+data/          SQLite trạng thái, lượt chạy gần nhất
+.github/       workflow quét và deploy hàng tuần
+```
