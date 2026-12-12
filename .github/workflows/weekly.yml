@@ -28,7 +28,7 @@ jobs:
       TOPICS_PER_RUN: ${{ vars.TOPICS_PER_RUN || 2 }}
       MAX_QUERIES_PER_RUN: ${{ vars.MAX_QUERIES_PER_RUN || 400 }}
       MAX_PAGES_PER_RUN: ${{ vars.MAX_PAGES_PER_RUN || 150 }}
-      CONTACT_EMAIL: ${{ vars.CONTACT_EMAIL }}
+      CONTACT_EMAIL: ${{ secrets.CONTACT_EMAIL || vars.CONTACT_EMAIL }}
       ATS_DELAY_MS: ${{ vars.ATS_DELAY_MS || '250' }}
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
@@ -92,7 +92,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/course-radar.db data/last-run.json web/public/data data/last-run-remote.json web/public/remote
+          # Chỉ commit JSON xuất ra: database SQLite 16 MB sẽ nhân lên mỗi tuần trong lịch sử repo.
+          git add data/last-run.json web/public/data data/last-run-remote.json web/public/remote
           if git diff --cached --quiet; then
             echo "Không có thay đổi dữ liệu."
           else

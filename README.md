@@ -120,7 +120,7 @@ Prompt dùng độc lập được với ChatGPT/Claude/Gemini; pipeline trong r
 
 `meta.mode` nhận `demo`, `live`, `mixed` hoặc `empty`. Giao diện khoá liên kết ngoài và hiện cảnh báo khi dữ liệu là demo.
 
-SQLite (`data/course-radar.db`) lưu trạng thái giữa các tuần: `first_seen`, `last_seen`, `last_verified`, hash nội dung, sự kiện thay đổi, lịch sử lượt chạy, độ phủ và cache tìm kiếm. **Cần giữ tệp này** để phát hiện môn mới và tránh quét lại vô ích.
+SQLite (`data/course-radar.db`) lưu trạng thái giữa các tuần: `first_seen`, `last_seen`, `last_verified`, hash nội dung, sự kiện thay đổi, lịch sử lượt chạy, độ phủ và cache tìm kiếm. Tệp này **không commit** (nặng tới cỡ 16 MB và git không nén được nhị phân) — nó sống ở máy chạy scanner; môi trường CI quét lại trong phạm vi các trần `MAX_QUERIES_PER_RUN`/`MAX_PAGES_PER_RUN`, còn thứ được đưa lên repo là JSON xuất ra mà site đọc trực tiếp.
 
 ## Trang việc làm remote đã kiểm chứng
 
@@ -150,8 +150,8 @@ Workflow [`.github/workflows/weekly.yml`](.github/workflows/weekly.yml):
 
 - `cron: '0 23 * * 6'` = **06:00 Chủ nhật** giờ Việt Nam (UTC+7). GitHub có thể chạy trễ vài phút.
 - Job `scan`: quét môn học → `web/public/data/`, rồi quét 232 công ty remote → `web/public/remote/`; kiểm tra
-  cả hai bộ tệp xuất rồi commit `data/course-radar.db`, `data/last-run.json`, `data/last-run-remote.json`,
-  `web/public/data/`, `web/public/remote/`.
+  cả hai bộ tệp xuất rồi commit `data/last-run.json`, `data/last-run-remote.json`, `web/public/data/`,
+  `web/public/remote/`. Database SQLite của hai scanner đều gitignore — repo chỉ mang JSON mà site đọc.
 - Cả hai bước quét chạy `continue-on-error`: thiếu khoá tìm kiếm hay một nhà cung cấp chặn bot không được kéo
   chết phần còn lại. Bộ dữ liệu nào lỗi thì `web/public/` giữ nguyên bản tốt gần nhất (ngày quét ghi trong `meta.json`).
 - `data/remote-radar.db` nằm trong `.gitignore` — đó là kho làm việc của scanner (kèm mô tả tin), chỉ JSON xuất

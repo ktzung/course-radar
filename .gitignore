@@ -10,6 +10,7 @@ data/export/
 data/qa/
 # Kho làm việc của scanner remote: nặng (mô tả tin), tái tạo được bằng `npm run scan:remote`.
 data/remote-radar.db
+data/course-radar.db
 .commandcode/
 data/cs-video-courses/
 data/demo.db-wal
