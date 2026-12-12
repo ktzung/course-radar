@@ -1,0 +1,700 @@
+[
+  {
+    "id": "security",
+    "label": "An ninh mạng",
+    "labelEn": "Security & Cryptography",
+    "group": "Hệ thống",
+    "color": "#2563eb",
+    "keywords": [
+      "computer security",
+      "cybersecurity",
+      "information security",
+      "cryptography",
+      "applied cryptography",
+      "secure systems",
+      "security"
+    ],
+    "queries": [
+      "computer security",
+      "cybersecurity",
+      "cryptography"
+    ],
+    "weight": 3
+  },
+  {
+    "id": "databases",
+    "label": "Cơ sở dữ liệu",
+    "labelEn": "Database Systems",
+    "group": "Hệ thống",
+    "color": "#2563eb",
+    "keywords": [
+      "database systems",
+      "database management",
+      "databases",
+      "database design",
+      "sql",
+      "query processing",
+      "data management"
+    ],
+    "queries": [
+      "database systems",
+      "database management systems",
+      "data management"
+    ],
+    "weight": 3
+  },
+  {
+    "id": "ml",
+    "label": "Học máy",
+    "labelEn": "Machine Learning",
+    "group": "AI & Dữ liệu",
+    "color": "#7c3aed",
+    "keywords": [
+      "machine learning",
+      "statistical learning",
+      "supervised learning",
+      "reinforcement learning",
+      "probabilistic machine learning"
+    ],
+    "queries": [
+      "machine learning",
+      "statistical machine learning"
+    ],
+    "weight": 3
+  },
+  {
+    "id": "ai",
+    "label": "Trí tuệ nhân tạo",
+    "labelEn": "Artificial Intelligence",
+    "group": "AI & Dữ liệu",
+    "color": "#7c3aed",
+    "keywords": [
+      "artificial intelligence",
+      "intelligent systems",
+      "knowledge representation",
+      "search and planning",
+      "ai"
+    ],
+    "queries": [
+      "artificial intelligence",
+      "introduction to AI"
+    ],
+    "weight": 3
+  },
+  {
+    "id": "web",
+    "label": "Web & Full-stack",
+    "labelEn": "Web & Full-stack",
+    "group": "Kỹ nghệ phần mềm",
+    "color": "#0f766e",
+    "keywords": [
+      "web programming",
+      "web development",
+      "web application",
+      "web applications",
+      "full-stack",
+      "full stack",
+      "front-end",
+      "frontend",
+      "back-end",
+      "backend",
+      "html css javascript",
+      "react",
+      "node.js",
+      "django",
+      "spring boot",
+      "web frameworks"
+    ],
+    "queries": [
+      "web programming",
+      "web application development",
+      "full stack web development"
+    ],
+    "weight": 3
+  },
+  {
+    "id": "cloud",
+    "label": "Cloud & DevOps",
+    "labelEn": "Cloud & DevOps",
+    "group": "Hệ thống",
+    "color": "#2563eb",
+    "keywords": [
+      "cloud computing",
+      "devops",
+      "kubernetes",
+      "containers",
+      "serverless",
+      "cloud native"
+    ],
+    "queries": [
+      "cloud computing",
+      "devops",
+      "cloud native applications"
+    ],
+    "weight": 2
+  },
+  {
+    "id": "data-structures",
+    "label": "Cấu trúc dữ liệu",
+    "labelEn": "Data Structures",
+    "group": "Nền tảng",
+    "color": "#0d9488",
+    "keywords": [
+      "data structures",
+      "data structure",
+      "abstract data types"
+    ],
+    "queries": [
+      "data structures",
+      "data structures and algorithms"
+    ],
+    "weight": 2
+  },
+  {
+    "id": "distributed",
+    "label": "Hệ phân tán",
+    "labelEn": "Distributed Systems",
+    "group": "Hệ thống",
+    "color": "#2563eb",
+    "keywords": [
+      "distributed systems",
+      "distributed computing",
+      "distributed algorithms",
+      "consensus",
+      "replicated systems"
+    ],
+    "queries": [
+      "distributed systems",
+      "distributed computing"
+    ],
+    "weight": 2
+  },
+  {
+    "id": "os",
+    "label": "Hệ điều hành",
+    "labelEn": "Operating Systems",
+    "group": "Hệ thống",
+    "color": "#2563eb",
+    "keywords": [
+      "operating systems",
+      "operating system",
+      "kernel",
+      "systems programming"
+    ],
+    "queries": [
+      "operating systems",
+      "operating system design"
+    ],
+    "weight": 2
+  },
+  {
+    "id": "federated-learning",
+    "label": "Học liên kết",
+    "labelEn": "Federated Learning",
+    "group": "AI & Dữ liệu",
+    "color": "#7c3aed",
+    "keywords": [
+      "federated learning",
+      "federated machine learning",
+      "federated optimization",
+      "privacy-preserving machine learning",
+      "distributed machine learning",
+      "federated analytics"
+    ],
+    "queries": [
+      "federated learning",
+      "federated machine learning",
+      "distributed machine learning",
+      "privacy-preserving machine learning"
+    ],
+    "weight": 2
+  },
+  {
+    "id": "deep-learning",
+    "label": "Học sâu",
+    "labelEn": "Deep Learning",
+    "group": "AI & Dữ liệu",
+    "color": "#7c3aed",
+    "keywords": [
+      "deep learning",
+      "neural networks",
+      "neural network",
+      "representation learning"
+    ],
+    "queries": [
+      "deep learning",
+      "neural networks"
+    ],
+    "weight": 2
+  },
+  {
+    "id": "data-science",
+    "label": "Khoa học dữ liệu",
+    "labelEn": "Data Science",
+    "group": "AI & Dữ liệu",
+    "color": "#7c3aed",
+    "keywords": [
+      "data science",
+      "data analytics",
+      "data mining",
+      "data analysis",
+      "applied data science"
+    ],
+    "queries": [
+      "data science",
+      "data mining"
+    ],
+    "weight": 2
+  },
+  {
+    "id": "software-engineering",
+    "label": "Kỹ nghệ phần mềm",
+    "labelEn": "Software Engineering",
+    "group": "Kỹ nghệ phần mềm",
+    "color": "#0f766e",
+    "keywords": [
+      "software engineering",
+      "software design",
+      "software architecture",
+      "agile",
+      "software process",
+      "requirements engineering"
+    ],
+    "queries": [
+      "software engineering",
+      "software design and architecture"
+    ],
+    "weight": 2
+  },
+  {
+    "id": "agentic-software-engineering",
+    "label": "Kỹ nghệ phần mềm với AI agent",
+    "labelEn": "Agentic Software Engineering",
+    "group": "Kỹ nghệ phần mềm",
+    "color": "#0f766e",
+    "keywords": [
+      "agentic software engineering",
+      "AI-native software development",
+      "AI-assisted software development",
+      "AI-driven software development",
+      "coding agents",
+      "coding agent",
+      "context engineering",
+      "agentic code review",
+      "software factory",
+      "spec-driven development",
+      "MCP server",
+      "model context protocol"
+    ],
+    "queries": [
+      "agentic software engineering",
+      "AI-native software development",
+      "coding agents course syllabus"
+    ],
+    "weight": 2
+  },
+  {
+    "id": "programming",
+    "label": "Lập trình căn bản",
+    "labelEn": "Intro Programming",
+    "group": "Nền tảng",
+    "color": "#0d9488",
+    "keywords": [
+      "introduction to programming",
+      "programming fundamentals",
+      "software construction",
+      "object-oriented programming",
+      "object oriented programming",
+      "programming methodology",
+      "computer science 1",
+      "cs1"
+    ],
+    "queries": [
+      "introduction to programming",
+      "software construction",
+      "object oriented programming"
+    ],
+    "weight": 2
+  },
+  {
+    "id": "networks",
+    "label": "Mạng máy tính",
+    "labelEn": "Computer Networks",
+    "group": "Hệ thống",
+    "color": "#2563eb",
+    "keywords": [
+      "computer networks",
+      "computer networking",
+      "networking",
+      "network protocols",
+      "internet architecture"
+    ],
+    "queries": [
+      "computer networks",
+      "computer networking"
+    ],
+    "weight": 2
+  },
+  {
+    "id": "algorithms",
+    "label": "Thuật toán",
+    "labelEn": "Algorithms",
+    "group": "Nền tảng",
+    "color": "#0d9488",
+    "keywords": [
+      "algorithms",
+      "algorithm design",
+      "algorithmic",
+      "advanced algorithms",
+      "algorithm analysis"
+    ],
+    "queries": [
+      "algorithms",
+      "algorithm design and analysis"
+    ],
+    "weight": 2
+  },
+  {
+    "id": "vision",
+    "label": "Thị giác máy tính",
+    "labelEn": "Computer Vision",
+    "group": "AI & Dữ liệu",
+    "color": "#7c3aed",
+    "keywords": [
+      "computer vision",
+      "image processing",
+      "visual recognition",
+      "image understanding"
+    ],
+    "queries": [
+      "computer vision",
+      "image processing"
+    ],
+    "weight": 2
+  },
+  {
+    "id": "nlp",
+    "label": "Xử lý ngôn ngữ tự nhiên",
+    "labelEn": "Natural Language Processing",
+    "group": "AI & Dữ liệu",
+    "color": "#7c3aed",
+    "keywords": [
+      "natural language processing",
+      "nlp",
+      "large language model",
+      "large language models",
+      "llm",
+      "computational linguistics",
+      "language models"
+    ],
+    "queries": [
+      "natural language processing",
+      "large language models"
+    ],
+    "weight": 2
+  },
+  {
+    "id": "big-data",
+    "label": "Dữ liệu lớn",
+    "labelEn": "Big Data Engineering",
+    "group": "Hệ thống",
+    "color": "#2563eb",
+    "keywords": [
+      "big data",
+      "data engineering",
+      "stream processing",
+      "distributed data processing",
+      "spark",
+      "data pipelines"
+    ],
+    "queries": [
+      "big data",
+      "data engineering"
+    ],
+    "weight": 1
+  },
+  {
+    "id": "embedded",
+    "label": "Hệ nhúng & IoT",
+    "labelEn": "Embedded Systems & IoT",
+    "group": "Mới nổi",
+    "color": "#be123c",
+    "keywords": [
+      "embedded systems",
+      "internet of things",
+      "iot",
+      "cyber-physical systems",
+      "real-time systems",
+      "embedded software"
+    ],
+    "queries": [
+      "embedded systems",
+      "internet of things"
+    ],
+    "weight": 1
+  },
+  {
+    "id": "architecture",
+    "label": "Kiến trúc máy tính",
+    "labelEn": "Computer Architecture",
+    "group": "Hệ thống",
+    "color": "#2563eb",
+    "keywords": [
+      "computer architecture",
+      "computer organization",
+      "digital systems",
+      "processor design",
+      "hardware design"
+    ],
+    "queries": [
+      "computer architecture",
+      "computer organization"
+    ],
+    "weight": 1
+  },
+  {
+    "id": "testing",
+    "label": "Kiểm thử phần mềm",
+    "labelEn": "Software Testing",
+    "group": "Kỹ nghệ phần mềm",
+    "color": "#0f766e",
+    "keywords": [
+      "software testing",
+      "software verification",
+      "program verification",
+      "software quality",
+      "test automation"
+    ],
+    "queries": [
+      "software testing",
+      "software verification"
+    ],
+    "weight": 1
+  },
+  {
+    "id": "theory",
+    "label": "Lý thuyết tính toán",
+    "labelEn": "Theory of Computation",
+    "group": "Lý thuyết",
+    "color": "#64748b",
+    "keywords": [
+      "theory of computation",
+      "automata",
+      "complexity theory",
+      "computability",
+      "theoretical computer science"
+    ],
+    "queries": [
+      "theory of computation",
+      "automata and complexity"
+    ],
+    "weight": 1
+  },
+  {
+    "id": "mobile",
+    "label": "Lập trình di động",
+    "labelEn": "Mobile Computing",
+    "group": "Kỹ nghệ phần mềm",
+    "color": "#0f766e",
+    "keywords": [
+      "mobile application development",
+      "mobile computing",
+      "android",
+      "ios development",
+      "mobile app"
+    ],
+    "queries": [
+      "mobile application development",
+      "mobile computing"
+    ],
+    "weight": 1
+  },
+  {
+    "id": "pl",
+    "label": "Ngôn ngữ lập trình",
+    "labelEn": "Programming Languages",
+    "group": "Nền tảng",
+    "color": "#0d9488",
+    "keywords": [
+      "programming languages",
+      "type systems",
+      "programming language semantics",
+      "formal semantics",
+      "functional programming"
+    ],
+    "queries": [
+      "programming languages",
+      "type systems"
+    ],
+    "weight": 1
+  },
+  {
+    "id": "game",
+    "label": "Phát triển game",
+    "labelEn": "Game Development",
+    "group": "Mới nổi",
+    "color": "#be123c",
+    "keywords": [
+      "game development",
+      "game design",
+      "computer games",
+      "game programming",
+      "game engine"
+    ],
+    "queries": [
+      "game development",
+      "game design and programming"
+    ],
+    "weight": 1
+  },
+  {
+    "id": "robotics",
+    "label": "Robot & hệ tự hành",
+    "labelEn": "Robotics",
+    "group": "Mới nổi",
+    "color": "#be123c",
+    "keywords": [
+      "robotics",
+      "autonomous systems",
+      "robot learning",
+      "mobile robots",
+      "control for robots"
+    ],
+    "queries": [
+      "robotics",
+      "autonomous systems"
+    ],
+    "weight": 1
+  },
+  {
+    "id": "discrete-math",
+    "label": "Toán rời rạc",
+    "labelEn": "Discrete Mathematics",
+    "group": "Lý thuyết",
+    "color": "#64748b",
+    "keywords": [
+      "discrete mathematics",
+      "discrete math",
+      "discrete structures",
+      "mathematics for computer science"
+    ],
+    "queries": [
+      "discrete mathematics for computer science"
+    ],
+    "weight": 1
+  },
+  {
+    "id": "ir",
+    "label": "Truy xuất thông tin",
+    "labelEn": "Information Retrieval",
+    "group": "AI & Dữ liệu",
+    "color": "#7c3aed",
+    "keywords": [
+      "information retrieval",
+      "search engines",
+      "recommender systems",
+      "web search",
+      "ranking"
+    ],
+    "queries": [
+      "information retrieval",
+      "search engines"
+    ],
+    "weight": 1
+  },
+  {
+    "id": "compilers",
+    "label": "Trình biên dịch",
+    "labelEn": "Compilers",
+    "group": "Hệ thống",
+    "color": "#2563eb",
+    "keywords": [
+      "compilers",
+      "compiler construction",
+      "compiler design",
+      "program analysis"
+    ],
+    "queries": [
+      "compiler construction",
+      "compilers"
+    ],
+    "weight": 1
+  },
+  {
+    "id": "quantum",
+    "label": "Tính toán lượng tử",
+    "labelEn": "Quantum Computing",
+    "group": "Mới nổi",
+    "color": "#be123c",
+    "keywords": [
+      "quantum computing",
+      "quantum information",
+      "quantum algorithms",
+      "quantum programming"
+    ],
+    "queries": [
+      "quantum computing",
+      "quantum information"
+    ],
+    "weight": 1
+  },
+  {
+    "id": "parallel",
+    "label": "Tính toán song song",
+    "labelEn": "Parallel Computing",
+    "group": "Hệ thống",
+    "color": "#2563eb",
+    "keywords": [
+      "parallel computing",
+      "parallel programming",
+      "high performance computing",
+      "gpu programming",
+      "concurrent programming"
+    ],
+    "queries": [
+      "parallel computing",
+      "high performance computing"
+    ],
+    "weight": 1
+  },
+  {
+    "id": "hci",
+    "label": "Tương tác người–máy",
+    "labelEn": "Human-Computer Interaction",
+    "group": "Kỹ nghệ phần mềm",
+    "color": "#0f766e",
+    "keywords": [
+      "human-computer interaction",
+      "human computer interaction",
+      "hci",
+      "user interface design",
+      "user experience",
+      "ux design",
+      "interaction design"
+    ],
+    "queries": [
+      "human-computer interaction",
+      "user interface design"
+    ],
+    "weight": 1
+  },
+  {
+    "id": "graphics",
+    "label": "Đồ hoạ máy tính",
+    "labelEn": "Computer Graphics",
+    "group": "Mới nổi",
+    "color": "#be123c",
+    "keywords": [
+      "computer graphics",
+      "rendering",
+      "ray tracing",
+      "visualization",
+      "computer animation"
+    ],
+    "queries": [
+      "computer graphics",
+      "rendering and visualization"
+    ],
+    "weight": 1
+  }
+]

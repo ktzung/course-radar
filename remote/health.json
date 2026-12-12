@@ -1,0 +1,1093 @@
+{
+  "hiring": 73,
+  "noRoles": 6,
+  "unverifiable": 150,
+  "deadOrRenamed": 3,
+  "unchecked": 0,
+  "deadOrRenamedList": [
+    {
+      "id": "at-t",
+      "name": "AT&T",
+      "careersUrl": "https://att.jobs",
+      "finalHost": "att.jobs",
+      "reason": "không mở được trang tuyển dụng: không kết nối được (DNS hoặc mạng)",
+      "status": 0
+    },
+    {
+      "id": "incsub",
+      "name": "Incsub",
+      "careersUrl": "https://incsub.com/careers",
+      "finalHost": "incsub.com",
+      "reason": "không mở được trang tuyển dụng: không kết nối được (DNS hoặc mạng)",
+      "status": 0
+    },
+    {
+      "id": "teamed-io",
+      "name": "Teamed.io",
+      "careersUrl": "https://teamed.io",
+      "finalHost": "teamed.io",
+      "reason": "không mở được trang tuyển dụng: không kết nối được (DNS hoặc mạng)",
+      "status": 0
+    }
+  ],
+  "noRolesList": [
+    {
+      "id": "aha",
+      "name": "Aha!",
+      "board": {
+        "provider": "greenhouse",
+        "slug": "aha",
+        "url": "https://boards.greenhouse.io/aha",
+        "detected": true
+      },
+      "reason": "bảng greenhouse/aha đang trống",
+      "lastSeen": "2026-12-12T11:51:11.107Z"
+    },
+    {
+      "id": "keepsafe",
+      "name": "Keepsafe",
+      "board": {
+        "provider": "lever",
+        "slug": "keepsafe",
+        "url": "https://jobs.lever.co/keepsafe",
+        "detected": true
+      },
+      "reason": "bảng lever/keepsafe đang trống",
+      "lastSeen": "2026-12-12T11:51:11.107Z"
+    },
+    {
+      "id": "mixmax",
+      "name": "Mixmax",
+      "board": {
+        "provider": "greenhouse",
+        "slug": "mixmax",
+        "url": "https://boards.greenhouse.io/mixmax",
+        "detected": true
+      },
+      "reason": "bảng greenhouse/mixmax đang trống",
+      "lastSeen": "2026-12-12T11:51:11.107Z"
+    },
+    {
+      "id": "signal",
+      "name": "Signal",
+      "board": {
+        "provider": "lever",
+        "slug": "signal",
+        "url": "https://jobs.lever.co/signal",
+        "detected": true
+      },
+      "reason": "bảng lever/signal đang trống",
+      "lastSeen": "2026-12-12T11:51:11.107Z"
+    },
+    {
+      "id": "stackexchange",
+      "name": "StackExchange",
+      "board": {
+        "provider": "greenhouse",
+        "slug": "stackexchange",
+        "url": "https://boards.greenhouse.io/stackexchange",
+        "detected": true
+      },
+      "reason": "bảng greenhouse/stackexchange đang trống",
+      "lastSeen": "2026-12-12T11:51:11.107Z"
+    },
+    {
+      "id": "tribe",
+      "name": "Tribe",
+      "board": {
+        "provider": "ashby",
+        "slug": "tribe-xyz",
+        "url": "https://jobs.ashbyhq.com/tribe-xyz",
+        "detected": true
+      },
+      "reason": "bảng ashby/tribe-xyz đang trống",
+      "lastSeen": "2026-12-12T11:51:11.107Z"
+    }
+  ],
+  "unverifiableList": [
+    {
+      "id": "10up",
+      "name": "10up",
+      "reason": "không đọc được bảng việc làm (greenhouse:10up·lỗi, lever:10up·lỗi, ashby:10up·lỗi)",
+      "notes": "đã thử: greenhouse:10up·lỗi, lever:10up·lỗi, ashby:10up·lỗi",
+      "status": 200,
+      "finalHost": "10up.com"
+    },
+    {
+      "id": "adeva",
+      "name": "Adeva",
+      "reason": "trang tuyển dụng lỗi: máy chủ từ chối (403)",
+      "notes": "đã thử: greenhouse:adevait·lỗi, lever:adevait·lỗi, ashby:adevait·lỗi, greenhouse:adeva·lỗi, lever:adeva·lỗi, ashby:adeva·lỗi",
+      "status": 403,
+      "finalHost": "toptal.com"
+    },
+    {
+      "id": "agentfire",
+      "name": "AgentFire",
+      "reason": "không đọc được bảng việc làm (greenhouse:agentfire·lỗi, lever:agentfire·lỗi, ashby:agentfire·lỗi)",
+      "notes": "đã thử: greenhouse:agentfire·lỗi, lever:agentfire·lỗi, ashby:agentfire·lỗi",
+      "status": 200,
+      "finalHost": "agentfire.com"
+    },
+    {
+      "id": "airtreks",
+      "name": "AirTreks",
+      "reason": "không đọc được bảng việc làm (greenhouse:airtreks·lỗi, lever:airtreks·lỗi, ashby:airtreks·lỗi, greenhouse:about·lỗi, lever:about·lỗi, ashby:about·lỗi)",
+      "notes": "đã thử: greenhouse:airtreks·lỗi, lever:airtreks·lỗi, ashby:airtreks·lỗi, greenhouse:about·lỗi, lever:about·lỗi, ashby:about·lỗi",
+      "status": 200,
+      "finalHost": "airtreks.com"
+    },
+    {
+      "id": "alley",
+      "name": "Alley",
+      "reason": "không đọc được bảng việc làm (greenhouse:alley·lỗi, lever:alley·lỗi, ashby:alley·lỗi)",
+      "notes": "đã thử: greenhouse:alley·lỗi, lever:alley·lỗi, ashby:alley·lỗi",
+      "status": 200,
+      "finalHost": "alley.com"
+    },
+    {
+      "id": "arkency",
+      "name": "Arkency",
+      "reason": "không đọc được bảng việc làm (greenhouse:arkency·lỗi, lever:arkency·lỗi, ashby:arkency·lỗi, greenhouse:join-our-team·lỗi, lever:join-our-team·lỗi, ashby:join-our-team·lỗi)",
+      "notes": "đã thử: greenhouse:arkency·lỗi, lever:arkency·lỗi, ashby:arkency·lỗi, greenhouse:join-our-team·lỗi, lever:join-our-team·lỗi, ashby:join-our-team·lỗi",
+      "status": 200,
+      "finalHost": "arkency.com"
+    },
+    {
+      "id": "aurity",
+      "name": "Aurity",
+      "reason": "không đọc được bảng việc làm (greenhouse:aurity·lỗi, lever:aurity·lỗi, ashby:aurity·lỗi)",
+      "notes": "đã thử: greenhouse:aurity·lỗi, lever:aurity·lỗi, ashby:aurity·lỗi",
+      "status": 200,
+      "finalHost": "aurity.co"
+    },
+    {
+      "id": "authentic-f-f",
+      "name": "Authentic F & F",
+      "reason": "không đọc được bảng việc làm (greenhouse:authenticff·lỗi, lever:authenticff·lỗi, ashby:authenticff·lỗi, greenhouse:authentic-f-f·lỗi, lever:authentic-f-f·lỗi, ashby:authentic-f-f·lỗi)",
+      "notes": "đã thử: greenhouse:authenticff·lỗi, lever:authenticff·lỗi, ashby:authenticff·lỗi, greenhouse:authentic-f-f·lỗi, lever:authentic-f-f·lỗi, ashby:authentic-f-f·lỗi",
+      "status": 200,
+      "finalHost": "authenticff.com"
+    },
+    {
+      "id": "automattic",
+      "name": "Automattic",
+      "reason": "không đọc được bảng việc làm (greenhouse:automattic·lỗi, lever:automattic·lỗi, ashby:automattic·lỗi, greenhouse:work-with-us·lỗi, lever:work-with-us·lỗi, ashby:work-with-us·lỗi)",
+      "notes": "đã thử: greenhouse:automattic·lỗi, lever:automattic·lỗi, ashby:automattic·lỗi, greenhouse:work-with-us·lỗi, lever:work-with-us·lỗi, ashby:work-with-us·lỗi",
+      "status": 200,
+      "finalHost": "automattic.com"
+    },
+    {
+      "id": "avallain",
+      "name": "Avallain",
+      "reason": "không đọc được bảng việc làm (greenhouse:avallain·lỗi, lever:avallain·lỗi, ashby:avallain·lỗi)",
+      "notes": "đã thử: greenhouse:avallain·lỗi, lever:avallain·lỗi, ashby:avallain·lỗi",
+      "status": 200,
+      "finalHost": "avallain.com"
+    },
+    {
+      "id": "avantstay",
+      "name": "AvantStay",
+      "reason": "dùng workable (chỉ có liên kết, API không đọc được)",
+      "notes": null,
+      "status": 200,
+      "finalHost": "apply.workable.com"
+    },
+    {
+      "id": "axelerant",
+      "name": "Axelerant",
+      "reason": "không đọc được bảng việc làm (greenhouse:axelerant·lỗi, lever:axelerant·lỗi, ashby:axelerant·lỗi)",
+      "notes": "đã thử: greenhouse:axelerant·lỗi, lever:axelerant·lỗi, ashby:axelerant·lỗi",
+      "status": 200,
+      "finalHost": "axelerant.com"
+    },
+    {
+      "id": "bandlab",
+      "name": "BandLab",
+      "reason": "không đọc được bảng việc làm (greenhouse:bandlab·lỗi, lever:bandlab·lỗi, ashby:bandlab·lỗi)",
+      "notes": "đã thử: greenhouse:bandlab·lỗi, lever:bandlab·lỗi, ashby:bandlab·lỗi",
+      "status": 200,
+      "finalHost": "bandlab.com"
+    },
+    {
+      "id": "baremetrics",
+      "name": "Baremetrics",
+      "reason": "không đọc được bảng việc làm (greenhouse:baremetrics·lỗi, lever:baremetrics·lỗi, ashby:baremetrics·lỗi, greenhouse:about·lỗi, lever:about·lỗi, ashby:about·lỗi)",
+      "notes": "đã thử: greenhouse:baremetrics·lỗi, lever:baremetrics·lỗi, ashby:baremetrics·lỗi, greenhouse:about·lỗi, lever:about·lỗi, ashby:about·lỗi",
+      "status": 200,
+      "finalHost": "baremetrics.com"
+    },
+    {
+      "id": "basecamp",
+      "name": "BaseCamp",
+      "reason": "không đọc được bảng việc làm (greenhouse:basecamp·lỗi, lever:basecamp·lỗi, ashby:basecamp·lỗi, greenhouse:about·lỗi, lever:about·lỗi, ashby:about·lỗi)",
+      "notes": "đã thử: greenhouse:basecamp·lỗi, lever:basecamp·lỗi, ashby:basecamp·lỗi, greenhouse:about·lỗi, lever:about·lỗi, ashby:about·lỗi",
+      "status": 200,
+      "finalHost": "basecamp.com"
+    },
+    {
+      "id": "bebanjo",
+      "name": "BeBanjo",
+      "reason": "không đọc được bảng việc làm (greenhouse:bebanjo·lỗi, lever:bebanjo·lỗi, ashby:bebanjo·lỗi)",
+      "notes": "đã thử: greenhouse:bebanjo·lỗi, lever:bebanjo·lỗi, ashby:bebanjo·lỗi",
+      "status": 200,
+      "finalHost": "bebanjo.com"
+    },
+    {
+      "id": "bilsteingroup",
+      "name": "Bilsteingroup",
+      "reason": "không đọc được bảng việc làm (greenhouse:bilsteingroup·lỗi, lever:bilsteingroup·lỗi, ashby:bilsteingroup·lỗi, greenhouse:en·lỗi, lever:en·lỗi, ashby:en·lỗi)",
+      "notes": "đã thử: greenhouse:bilsteingroup·lỗi, lever:bilsteingroup·lỗi, ashby:bilsteingroup·lỗi, greenhouse:en·lỗi, lever:en·lỗi, ashby:en·lỗi",
+      "status": 200,
+      "finalHost": "bilsteingroup.com"
+    },
+    {
+      "id": "bluespark-labs",
+      "name": "Bluespark Labs",
+      "reason": "không đọc được bảng việc làm (greenhouse:bluespark·lỗi, lever:bluespark·lỗi, ashby:bluespark·lỗi, greenhouse:bluespark-labs·lỗi, lever:bluespark-labs·lỗi, ashby:bluespark-labs·lỗi)",
+      "notes": "đã thử: greenhouse:bluespark·lỗi, lever:bluespark·lỗi, ashby:bluespark·lỗi, greenhouse:bluespark-labs·lỗi, lever:bluespark-labs·lỗi, ashby:bluespark-labs·lỗi",
+      "status": 200,
+      "finalHost": "bluespark.com"
+    },
+    {
+      "id": "bookingsync",
+      "name": "BookingSync",
+      "reason": "không đọc được bảng việc làm (greenhouse:smily·lỗi, lever:smily·lỗi, ashby:smily·lỗi, greenhouse:bookingsync·lỗi, lever:bookingsync·lỗi, ashby:bookingsync·lỗi)",
+      "notes": "đã thử: greenhouse:smily·lỗi, lever:smily·lỗi, ashby:smily·lỗi, greenhouse:bookingsync·lỗi, lever:bookingsync·lỗi, ashby:bookingsync·lỗi",
+      "status": 200,
+      "finalHost": "smily.com"
+    },
+    {
+      "id": "bugfender",
+      "name": "Bugfender",
+      "reason": "không đọc được bảng việc làm (greenhouse:bugfender·lỗi, lever:bugfender·lỗi, ashby:bugfender·lỗi)",
+      "notes": "đã thử: greenhouse:bugfender·lỗi, lever:bugfender·lỗi, ashby:bugfender·lỗi",
+      "status": 200,
+      "finalHost": "bugfender.com"
+    },
+    {
+      "id": "buttercloud",
+      "name": "ButterCloud",
+      "reason": "không đọc được bảng việc làm (greenhouse:buttercloud·lỗi, lever:buttercloud·lỗi, ashby:buttercloud·lỗi)",
+      "notes": "đã thử: greenhouse:buttercloud·lỗi, lever:buttercloud·lỗi, ashby:buttercloud·lỗi",
+      "status": 200,
+      "finalHost": "buttercloud.com"
+    },
+    {
+      "id": "cadasta",
+      "name": "Cadasta",
+      "reason": "không đọc được bảng việc làm (greenhouse:cadasta·lỗi, lever:cadasta·lỗi, ashby:cadasta·lỗi)",
+      "notes": "đã thử: greenhouse:cadasta·lỗi, lever:cadasta·lỗi, ashby:cadasta·lỗi",
+      "status": 200,
+      "finalHost": "cadasta.org"
+    },
+    {
+      "id": "chef",
+      "name": "Chef",
+      "reason": "không đọc được bảng việc làm (greenhouse:chef·lỗi, lever:chef·lỗi, ashby:chef·lỗi)",
+      "notes": "đã thử: greenhouse:chef·lỗi, lever:chef·lỗi, ashby:chef·lỗi",
+      "status": 200,
+      "finalHost": "chef.io"
+    },
+    {
+      "id": "ciao-bambino",
+      "name": "Ciao Bambino",
+      "reason": "không đọc được bảng việc làm (greenhouse:ciaobambino·lỗi, lever:ciaobambino·lỗi, ashby:ciaobambino·lỗi, greenhouse:ciao-bambino·lỗi, lever:ciao-bambino·lỗi, ashby:ciao-bambino·lỗi)",
+      "notes": "đã thử: greenhouse:ciaobambino·lỗi, lever:ciaobambino·lỗi, ashby:ciaobambino·lỗi, greenhouse:ciao-bambino·lỗi, lever:ciao-bambino·lỗi, ashby:ciao-bambino·lỗi",
+      "status": 200,
+      "finalHost": "ciaobambino.com"
+    },
+    {
+      "id": "circonus",
+      "name": "Circonus",
+      "reason": "không đọc được bảng việc làm (greenhouse:apica·lỗi, lever:apica·lỗi, ashby:apica·lỗi, greenhouse:circonus·lỗi, lever:circonus·lỗi, ashby:circonus·lỗi)",
+      "notes": "đã thử: greenhouse:apica·lỗi, lever:apica·lỗi, ashby:apica·lỗi, greenhouse:circonus·lỗi, lever:circonus·lỗi, ashby:circonus·lỗi",
+      "status": 200,
+      "finalHost": "apica.io"
+    },
+    {
+      "id": "clevertech",
+      "name": "Clevertech",
+      "reason": "không đọc được bảng việc làm (greenhouse:lumenalta·lỗi, lever:lumenalta·lỗi, ashby:lumenalta·lỗi, greenhouse:clevertech·lỗi, lever:clevertech·lỗi, ashby:clevertech·lỗi, greenhouse:remote-jobs·lỗi, lever:remote-jobs·lỗi, ashby:remote-jobs·lỗi)",
+      "notes": "đã thử: greenhouse:lumenalta·lỗi, lever:lumenalta·lỗi, ashby:lumenalta·lỗi, greenhouse:clevertech·lỗi, lever:clevertech·lỗi, ashby:clevertech·lỗi, greenhouse:remote-jobs·lỗi, lever:remote-jobs·lỗi, ashby:remote-jobs·lỗi",
+      "status": 200,
+      "finalHost": "lumenalta.com"
+    },
+    {
+      "id": "codeweavers",
+      "name": "CodeWeavers",
+      "reason": "không đọc được bảng việc làm (greenhouse:codeweavers·lỗi, lever:codeweavers·lỗi, ashby:codeweavers·lỗi, greenhouse:about·lỗi, lever:about·lỗi, ashby:about·lỗi)",
+      "notes": "đã thử: greenhouse:codeweavers·lỗi, lever:codeweavers·lỗi, ashby:codeweavers·lỗi, greenhouse:about·lỗi, lever:about·lỗi, ashby:about·lỗi",
+      "status": 200,
+      "finalHost": "codeweavers.com"
+    },
+    {
+      "id": "continu",
+      "name": "Continu",
+      "reason": "không đọc được bảng việc làm (greenhouse:continu·lỗi, lever:continu·lỗi, ashby:continu·lỗi)",
+      "notes": "đã thử: greenhouse:continu·lỗi, lever:continu·lỗi, ashby:continu·lỗi",
+      "status": 200,
+      "finalHost": "continu.com"
+    },
+    {
+      "id": "crosscan",
+      "name": "Crosscan",
+      "reason": "không đọc được bảng việc làm (greenhouse:crosscan·lỗi, lever:crosscan·lỗi, ashby:crosscan·lỗi)",
+      "notes": "đã thử: greenhouse:crosscan·lỗi, lever:crosscan·lỗi, ashby:crosscan·lỗi",
+      "status": 200,
+      "finalHost": "crosscan.com"
+    },
+    {
+      "id": "crossover",
+      "name": "Crossover",
+      "reason": "không đọc được bảng việc làm (greenhouse:app·lỗi, lever:app·lỗi, ashby:app·lỗi, greenhouse:crossover·lỗi, lever:crossover·lỗi, ashby:crossover·lỗi, greenhouse:marketplace·lỗi, lever:marketplace·lỗi, ashby:marketplace·lỗi, greenhouse:available-jobs·lỗi, lever:available-jobs·lỗi, ashby:available-jobs·lỗi)",
+      "notes": "đã thử: greenhouse:app·lỗi, lever:app·lỗi, ashby:app·lỗi, greenhouse:crossover·lỗi, lever:crossover·lỗi, ashby:crossover·lỗi, greenhouse:marketplace·lỗi, lever:marketplace·lỗi, ashby:marketplace·lỗi, greenhouse:available-jobs·lỗi, lever:available-jobs·lỗi, ashby:available-jobs·lỗi",
+      "status": 200,
+      "finalHost": "app.crossover.com"
+    },
+    {
+      "id": "dnsimple",
+      "name": "DNSimple",
+      "reason": "không đọc được bảng việc làm (greenhouse:dnsimple·lỗi, lever:dnsimple·lỗi, ashby:dnsimple·lỗi)",
+      "notes": "đã thử: greenhouse:dnsimple·lỗi, lever:dnsimple·lỗi, ashby:dnsimple·lỗi",
+      "status": 200,
+      "finalHost": "dnsimple.com"
+    },
+    {
+      "id": "datacose",
+      "name": "DataCose",
+      "reason": "không đọc được bảng việc làm (greenhouse:datacose·lỗi, lever:datacose·lỗi, ashby:datacose·lỗi)",
+      "notes": "đã thử: greenhouse:datacose·lỗi, lever:datacose·lỗi, ashby:datacose·lỗi",
+      "status": 200,
+      "finalHost": "datacose.com"
+    },
+    {
+      "id": "datastax",
+      "name": "DataStax",
+      "reason": "trang gốc nay trỏ tới ibm.com, không đọc được bảng việc làm",
+      "notes": "đã thử: greenhouse:datastax·lỗi, lever:datastax·lỗi, ashby:datastax·lỗi",
+      "status": 200,
+      "finalHost": "ibm.com"
+    },
+    {
+      "id": "deeson",
+      "name": "Deeson",
+      "reason": "không đọc được bảng việc làm (greenhouse:manifesto·lỗi, lever:manifesto·lỗi, ashby:manifesto·lỗi, greenhouse:deeson·lỗi, lever:deeson·lỗi, ashby:deeson·lỗi)",
+      "notes": "đã thử: greenhouse:manifesto·lỗi, lever:manifesto·lỗi, ashby:manifesto·lỗi, greenhouse:deeson·lỗi, lever:deeson·lỗi, ashby:deeson·lỗi",
+      "status": 200,
+      "finalHost": "manifesto.co.uk"
+    },
+    {
+      "id": "digitalocean",
+      "name": "DigitalOcean",
+      "reason": "không đọc được bảng việc làm (greenhouse:digitalocean·lỗi, lever:digitalocean·lỗi, ashby:digitalocean·lỗi)",
+      "notes": "đã thử: greenhouse:digitalocean·lỗi, lever:digitalocean·lỗi, ashby:digitalocean·lỗi",
+      "status": 200,
+      "finalHost": "digitalocean.com"
+    },
+    {
+      "id": "discourse",
+      "name": "Discourse",
+      "reason": "không đọc được bảng việc làm (greenhouse:discourse·lỗi, lever:discourse·lỗi, ashby:discourse·lỗi, greenhouse:team·lỗi, lever:team·lỗi, ashby:team·lỗi)",
+      "notes": "đã thử: greenhouse:discourse·lỗi, lever:discourse·lỗi, ashby:discourse·lỗi, greenhouse:team·lỗi, lever:team·lỗi, ashby:team·lỗi",
+      "status": 200,
+      "finalHost": "discourse.org"
+    },
+    {
+      "id": "doist",
+      "name": "Doist",
+      "reason": "trang gốc nay trỏ tới todoist.com, không đọc được bảng việc làm",
+      "notes": "đã thử: greenhouse:doist·lỗi, lever:doist·lỗi, ashby:doist·lỗi",
+      "status": 200,
+      "finalHost": "todoist.com"
+    },
+    {
+      "id": "dotnetos",
+      "name": "Dotnetos",
+      "reason": "không đọc được bảng việc làm (greenhouse:dotnetos·lỗi, lever:dotnetos·lỗi, ashby:dotnetos·lỗi)",
+      "notes": "đã thử: greenhouse:dotnetos·lỗi, lever:dotnetos·lỗi, ashby:dotnetos·lỗi",
+      "status": 200,
+      "finalHost": "dotnetos.org"
+    },
+    {
+      "id": "drupal-association",
+      "name": "Drupal Association",
+      "reason": "không đọc được bảng việc làm (greenhouse:assoc·lỗi, lever:assoc·lỗi, ashby:assoc·lỗi, greenhouse:drupal-association·lỗi, lever:drupal-association·lỗi, ashby:drupal-association·lỗi)",
+      "notes": "đã thử: greenhouse:assoc·lỗi, lever:assoc·lỗi, ashby:assoc·lỗi, greenhouse:drupal-association·lỗi, lever:drupal-association·lỗi, ashby:drupal-association·lỗi",
+      "status": 200,
+      "finalHost": "drupal.org"
+    },
+    {
+      "id": "duckduckgo",
+      "name": "DuckDuckGo",
+      "reason": "không đọc được bảng việc làm (greenhouse:duckduckgo·lỗi, lever:duckduckgo·lỗi, ashby:duckduckgo·lỗi, greenhouse:duckduckgo-help-pages·lỗi, lever:duckduckgo-help-pages·lỗi, ashby:duckduckgo-help-pages·lỗi)",
+      "notes": "đã thử: greenhouse:duckduckgo·lỗi, lever:duckduckgo·lỗi, ashby:duckduckgo·lỗi, greenhouse:duckduckgo-help-pages·lỗi, lever:duckduckgo-help-pages·lỗi, ashby:duckduckgo-help-pages·lỗi",
+      "status": 200,
+      "finalHost": "duckduckgo.com"
+    },
+    {
+      "id": "easycommunicationtechnology",
+      "name": "EasyCommunicationTechnology",
+      "reason": "không đọc được bảng việc làm (greenhouse:easycomtec·lỗi, lever:easycomtec·lỗi, ashby:easycomtec·lỗi, greenhouse:easycommunicationtechnology·lỗi, lever:easycommunicationtechnology·lỗi, ashby:easycommunicationtechnology·lỗi, greenhouse:homeoffice·lỗi, lever:homeoffice·lỗi, ashby:homeoffice·lỗi, greenhouse:developer·lỗi, lever:deve)",
+      "notes": "đã thử: greenhouse:easycomtec·lỗi, lever:easycomtec·lỗi, ashby:easycomtec·lỗi, greenhouse:easycommunicationtechnology·lỗi, lever:easycommunicationtechnology·lỗi, ashby:easycommunicationtechnology·lỗi, greenhouse:homeoffice·lỗi, lever:homeoffice·lỗi, ashby:homeoffice·lỗi, greenhouse:developer·lỗi, lever:deve",
+      "status": 200,
+      "finalHost": "easycomtec.com"
+    },
+    {
+      "id": "eloquentix",
+      "name": "Eloquentix",
+      "reason": "không đọc được bảng việc làm (greenhouse:eloquentix·lỗi, lever:eloquentix·lỗi, ashby:eloquentix·lỗi)",
+      "notes": "đã thử: greenhouse:eloquentix·lỗi, lever:eloquentix·lỗi, ashby:eloquentix·lỗi",
+      "status": 200,
+      "finalHost": "eloquentix.com"
+    },
+    {
+      "id": "envato",
+      "name": "Envato",
+      "reason": "không đọc được bảng việc làm (greenhouse:envato·lỗi, lever:envato·lỗi, ashby:envato·lỗi, greenhouse:about·lỗi, lever:about·lỗi, ashby:about·lỗi)",
+      "notes": "đã thử: greenhouse:envato·lỗi, lever:envato·lỗi, ashby:envato·lỗi, greenhouse:about·lỗi, lever:about·lỗi, ashby:about·lỗi",
+      "status": 200,
+      "finalHost": "jobs.lever.co"
+    },
+    {
+      "id": "etsy",
+      "name": "Etsy",
+      "reason": "không đọc được bảng việc làm (greenhouse:etsy·lỗi, lever:etsy·lỗi, ashby:etsy·lỗi)",
+      "notes": "đã thử: greenhouse:etsy·lỗi, lever:etsy·lỗi, ashby:etsy·lỗi",
+      "status": 202,
+      "finalHost": "careers.etsy.com"
+    },
+    {
+      "id": "exportdata",
+      "name": "ExportData",
+      "reason": "không đọc được bảng việc làm (greenhouse:exportdata·lỗi, lever:exportdata·lỗi, ashby:exportdata·lỗi)",
+      "notes": "đã thử: greenhouse:exportdata·lỗi, lever:exportdata·lỗi, ashby:exportdata·lỗi",
+      "status": 200,
+      "finalHost": "exportdata.io"
+    },
+    {
+      "id": "factorial",
+      "name": "Factorial",
+      "reason": "trang gốc nay trỏ tới factorial.com, không đọc được bảng việc làm",
+      "notes": "đã thử: greenhouse:factorialhr·lỗi, lever:factorialhr·lỗi, ashby:factorialhr·lỗi, greenhouse:factorial·lỗi, lever:factorial·lỗi, ashby:factorial·lỗi",
+      "status": 200,
+      "finalHost": "factorial.com"
+    },
+    {
+      "id": "feeld",
+      "name": "Feeld",
+      "reason": "không đọc được bảng việc làm (greenhouse:feeld·lỗi, lever:feeld·lỗi, ashby:feeld·lỗi)",
+      "notes": "đã thử: greenhouse:feeld·lỗi, lever:feeld·lỗi, ashby:feeld·lỗi",
+      "status": 200,
+      "finalHost": "feeld.co"
+    },
+    {
+      "id": "findify",
+      "name": "Findify",
+      "reason": "trang gốc nay trỏ tới maropost.com, không đọc được bảng việc làm",
+      "notes": "đã thử: greenhouse:findify·lỗi, lever:findify·lỗi, ashby:findify·lỗi",
+      "status": 200,
+      "finalHost": "maropost.com"
+    },
+    {
+      "id": "giant-swarm",
+      "name": "Giant Swarm",
+      "reason": "không đọc được bảng việc làm (greenhouse:giantswarm·lỗi, lever:giantswarm·lỗi, ashby:giantswarm·lỗi, greenhouse:giant-swarm·lỗi, lever:giant-swarm·lỗi, ashby:giant-swarm·lỗi)",
+      "notes": "đã thử: greenhouse:giantswarm·lỗi, lever:giantswarm·lỗi, ashby:giantswarm·lỗi, greenhouse:giant-swarm·lỗi, lever:giant-swarm·lỗi, ashby:giant-swarm·lỗi",
+      "status": 200,
+      "finalHost": "giantswarm.io"
+    },
+    {
+      "id": "gigster",
+      "name": "Gigster",
+      "reason": "không đọc được bảng việc làm (greenhouse:gigster·lỗi, lever:gigster·lỗi, ashby:gigster·lỗi)",
+      "notes": "đã thử: greenhouse:gigster·lỗi, lever:gigster·lỗi, ashby:gigster·lỗi",
+      "status": 200,
+      "finalHost": "gigster.com"
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "reason": "không đọc được bảng việc làm (greenhouse:github·lỗi, lever:github·lỗi, ashby:github·lỗi, greenhouse:careers-home·lỗi, lever:careers-home·lỗi, ashby:careers-home·lỗi)",
+      "notes": "đã thử: greenhouse:github·lỗi, lever:github·lỗi, ashby:github·lỗi, greenhouse:careers-home·lỗi, lever:careers-home·lỗi, ashby:careers-home·lỗi",
+      "status": 200,
+      "finalHost": "github.careers"
+    },
+    {
+      "id": "gitee",
+      "name": "Gitee",
+      "reason": "không đọc được bảng việc làm (greenhouse:gitee·lỗi, lever:gitee·lỗi, ashby:gitee·lỗi)",
+      "notes": "đã thử: greenhouse:gitee·lỗi, lever:gitee·lỗi, ashby:gitee·lỗi",
+      "status": 200,
+      "finalHost": "gitee.com"
+    },
+    {
+      "id": "groovehq",
+      "name": "GrooveHQ",
+      "reason": "robots.txt không cho phép quét",
+      "notes": "đã thử: greenhouse:groovehq·lỗi, lever:groovehq·lỗi, ashby:groovehq·lỗi, greenhouse:about·lỗi, lever:about·lỗi, ashby:about·lỗi",
+      "status": 0,
+      "finalHost": null
+    },
+    {
+      "id": "harvest",
+      "name": "Harvest",
+      "reason": "không đọc được bảng việc làm (greenhouse:getharvest·lỗi, lever:getharvest·lỗi, ashby:getharvest·lỗi, greenhouse:harvest·lỗi, lever:harvest·lỗi, ashby:harvest·lỗi)",
+      "notes": "đã thử: greenhouse:getharvest·lỗi, lever:getharvest·lỗi, ashby:getharvest·lỗi, greenhouse:harvest·lỗi, lever:harvest·lỗi, ashby:harvest·lỗi",
+      "status": 200,
+      "finalHost": "getharvest.com"
+    },
+    {
+      "id": "hashicorp",
+      "name": "HashiCorp",
+      "reason": "trang tuyển dụng lỗi: bị giới hạn tốc độ (429)",
+      "notes": "đã thử: greenhouse:hashicorp·lỗi, lever:hashicorp·lỗi, ashby:hashicorp·lỗi",
+      "status": 429,
+      "finalHost": "hashicorp.com"
+    },
+    {
+      "id": "hatica",
+      "name": "Hatica",
+      "reason": "không đọc được bảng việc làm (greenhouse:hatica·lỗi, lever:hatica·lỗi, ashby:hatica·lỗi)",
+      "notes": "đã thử: greenhouse:hatica·lỗi, lever:hatica·lỗi, ashby:hatica·lỗi",
+      "status": 200,
+      "finalHost": "hatica.io"
+    },
+    {
+      "id": "headspin",
+      "name": "HeadSpin",
+      "reason": "không đọc được bảng việc làm (greenhouse:headspin·lỗi, lever:headspin·lỗi, ashby:headspin·lỗi)",
+      "notes": "đã thử: greenhouse:headspin·lỗi, lever:headspin·lỗi, ashby:headspin·lỗi",
+      "status": 200,
+      "finalHost": "headspin.io"
+    },
+    {
+      "id": "heap",
+      "name": "Heap",
+      "reason": "không đọc được bảng việc làm (greenhouse:heap·lỗi, lever:heap·lỗi, ashby:heap·lỗi)",
+      "notes": "đã thử: greenhouse:heap·lỗi, lever:heap·lỗi, ashby:heap·lỗi",
+      "status": 200,
+      "finalHost": "heap.io"
+    },
+    {
+      "id": "heroku",
+      "name": "Heroku",
+      "reason": "không đọc được bảng việc làm (greenhouse:heroku·lỗi, lever:heroku·lỗi, ashby:heroku·lỗi)",
+      "notes": "đã thử: greenhouse:heroku·lỗi, lever:heroku·lỗi, ashby:heroku·lỗi",
+      "status": 200,
+      "finalHost": "heroku.com"
+    },
+    {
+      "id": "honeybadger",
+      "name": "Honeybadger",
+      "reason": "không đọc được bảng việc làm (greenhouse:honeybadger·lỗi, lever:honeybadger·lỗi, ashby:honeybadger·lỗi)",
+      "notes": "đã thử: greenhouse:honeybadger·lỗi, lever:honeybadger·lỗi, ashby:honeybadger·lỗi",
+      "status": 200,
+      "finalHost": "honeybadger.io"
+    },
+    {
+      "id": "hotjar",
+      "name": "Hotjar",
+      "reason": "trang gốc nay trỏ tới contentsquare.com, không đọc được bảng việc làm",
+      "notes": "đã thử: greenhouse:hotjar·lỗi, lever:hotjar·lỗi, ashby:hotjar·lỗi",
+      "status": 200,
+      "finalHost": "contentsquare.com"
+    },
+    {
+      "id": "igalia",
+      "name": "Igalia",
+      "reason": "không đọc được bảng việc làm (greenhouse:igalia·lỗi, lever:igalia·lỗi, ashby:igalia·lỗi, greenhouse:about·lỗi, lever:about·lỗi, ashby:about·lỗi)",
+      "notes": "đã thử: greenhouse:igalia·lỗi, lever:igalia·lỗi, ashby:igalia·lỗi, greenhouse:about·lỗi, lever:about·lỗi, ashby:about·lỗi",
+      "status": 200,
+      "finalHost": "igalia.com"
+    },
+    {
+      "id": "invision",
+      "name": "InVision",
+      "reason": "trang gốc nay trỏ tới miro.com, không đọc được bảng việc làm",
+      "notes": "đã thử: greenhouse:invisionapp·lỗi, lever:invisionapp·lỗi, ashby:invisionapp·lỗi, greenhouse:invision·lỗi, lever:invision·lỗi, ashby:invision·lỗi",
+      "status": 200,
+      "finalHost": "miro.com"
+    },
+    {
+      "id": "innostax-tech-llc",
+      "name": "Innostax Tech LLC",
+      "reason": "không đọc được bảng việc làm (greenhouse:innostax·lỗi, lever:innostax·lỗi, ashby:innostax·lỗi, greenhouse:innostax-tech-llc·lỗi, lever:innostax-tech-llc·lỗi, ashby:innostax-tech-llc·lỗi, greenhouse:innostax-tech·lỗi, lever:innostax-tech·lỗi, ashby:innostax-tech·lỗi)",
+      "notes": "đã thử: greenhouse:innostax·lỗi, lever:innostax·lỗi, ashby:innostax·lỗi, greenhouse:innostax-tech-llc·lỗi, lever:innostax-tech-llc·lỗi, ashby:innostax-tech-llc·lỗi, greenhouse:innostax-tech·lỗi, lever:innostax-tech·lỗi, ashby:innostax-tech·lỗi",
+      "status": 200,
+      "finalHost": "innostax.com"
+    },
+    {
+      "id": "inpsyde-gmbh",
+      "name": "Inpsyde GmbH",
+      "reason": "không đọc được bảng việc làm (greenhouse:syde·lỗi, lever:syde·lỗi, ashby:syde·lỗi, greenhouse:inpsyde-gmbh·lỗi, lever:inpsyde-gmbh·lỗi, ashby:inpsyde-gmbh·lỗi, greenhouse:inpsyde·lỗi, lever:inpsyde·lỗi, ashby:inpsyde·lỗi)",
+      "notes": "đã thử: greenhouse:syde·lỗi, lever:syde·lỗi, ashby:syde·lỗi, greenhouse:inpsyde-gmbh·lỗi, lever:inpsyde-gmbh·lỗi, ashby:inpsyde-gmbh·lỗi, greenhouse:inpsyde·lỗi, lever:inpsyde·lỗi, ashby:inpsyde·lỗi",
+      "status": 200,
+      "finalHost": "syde.com"
+    },
+    {
+      "id": "institute-for-nonprofit-news",
+      "name": "Institute for Nonprofit News",
+      "reason": "không đọc được bảng việc làm (greenhouse:inn·lỗi, lever:inn·lỗi, ashby:inn·lỗi, greenhouse:institute-for-nonprofit-news·lỗi, lever:institute-for-nonprofit-news·lỗi, ashby:institute-for-nonprofit-news·lỗi, greenhouse:community·lỗi, lever:community·lỗi, ashby:community·lỗi, greenhouse:career-center·lỗi, lever:career-center·lỗi, as)",
+      "notes": "đã thử: greenhouse:inn·lỗi, lever:inn·lỗi, ashby:inn·lỗi, greenhouse:institute-for-nonprofit-news·lỗi, lever:institute-for-nonprofit-news·lỗi, ashby:institute-for-nonprofit-news·lỗi, greenhouse:community·lỗi, lever:community·lỗi, ashby:community·lỗi, greenhouse:career-center·lỗi, lever:career-center·lỗi, as",
+      "status": 200,
+      "finalHost": "inn.users.membersuite.com"
+    },
+    {
+      "id": "intellum",
+      "name": "Intellum",
+      "reason": "không đọc được bảng việc làm (greenhouse:intellum·lỗi, lever:intellum·lỗi, ashby:intellum·lỗi)",
+      "notes": "đã thử: greenhouse:intellum·lỗi, lever:intellum·lỗi, ashby:intellum·lỗi",
+      "status": 200,
+      "finalHost": "intellum.com"
+    },
+    {
+      "id": "intevity",
+      "name": "Intevity",
+      "reason": "không đọc được bảng việc làm (greenhouse:intevity·lỗi, lever:intevity·lỗi, ashby:intevity·lỗi)",
+      "notes": "đã thử: greenhouse:intevity·lỗi, lever:intevity·lỗi, ashby:intevity·lỗi",
+      "status": 200,
+      "finalHost": "intevity.com"
+    },
+    {
+      "id": "intuition-machines-inc",
+      "name": "Intuition Machines, Inc",
+      "reason": "dùng workable (chỉ có liên kết, API không đọc được)",
+      "notes": null,
+      "status": 200,
+      "finalHost": "apply.workable.com"
+    },
+    {
+      "id": "isos-technology",
+      "name": "Isos Technology",
+      "reason": "không đọc được bảng việc làm (greenhouse:isos-technology·lỗi, lever:isos-technology·lỗi, ashby:isos-technology·lỗi, greenhouse:isos·lỗi, lever:isos·lỗi, ashby:isos·lỗi)",
+      "notes": "đã thử: greenhouse:isos-technology·lỗi, lever:isos-technology·lỗi, ashby:isos-technology·lỗi, greenhouse:isos·lỗi, lever:isos·lỗi, ashby:isos·lỗi",
+      "status": 200,
+      "finalHost": "isostech.com"
+    },
+    {
+      "id": "iterative",
+      "name": "Iterative",
+      "reason": "không đọc được bảng việc làm (greenhouse:iterative·lỗi, lever:iterative·lỗi, ashby:iterative·lỗi)",
+      "notes": "đã thử: greenhouse:iterative·lỗi, lever:iterative·lỗi, ashby:iterative·lỗi",
+      "status": 200,
+      "finalHost": "iterative.notion.site"
+    },
+    {
+      "id": "jibble-group",
+      "name": "Jibble Group",
+      "reason": "dùng breezy (chỉ có liên kết, API không đọc được)",
+      "notes": null,
+      "status": 200,
+      "finalHost": "careers.jibblegroup.com"
+    },
+    {
+      "id": "judge-me",
+      "name": "Judge.me",
+      "reason": "trang tuyển dụng lỗi: máy chủ từ chối (403)",
+      "notes": "đã thử: greenhouse:judge·lỗi, lever:judge·lỗi, ashby:judge·lỗi, greenhouse:judge-me·lỗi, lever:judge-me·lỗi, ashby:judge-me·lỗi",
+      "status": 403,
+      "finalHost": "judge.me"
+    },
+    {
+      "id": "librato",
+      "name": "Librato",
+      "reason": "robots.txt không cho phép quét",
+      "notes": "đã thử: greenhouse:librato·lỗi, lever:librato·lỗi, ashby:librato·lỗi",
+      "status": 0,
+      "finalHost": null
+    },
+    {
+      "id": "linaro",
+      "name": "Linaro",
+      "reason": "không đọc được bảng việc làm (greenhouse:linaro·lỗi, lever:linaro·lỗi, ashby:linaro·lỗi)",
+      "notes": "đã thử: greenhouse:linaro·lỗi, lever:linaro·lỗi, ashby:linaro·lỗi",
+      "status": 200,
+      "finalHost": "linaro.org"
+    },
+    {
+      "id": "lincoln-loop",
+      "name": "Lincoln Loop",
+      "reason": "không đọc được bảng việc làm (greenhouse:lincolnloop·lỗi, lever:lincolnloop·lỗi, ashby:lincolnloop·lỗi, greenhouse:lincoln-loop·lỗi, lever:lincoln-loop·lỗi, ashby:lincoln-loop·lỗi)",
+      "notes": "đã thử: greenhouse:lincolnloop·lỗi, lever:lincolnloop·lỗi, ashby:lincolnloop·lỗi, greenhouse:lincoln-loop·lỗi, lever:lincoln-loop·lỗi, ashby:lincoln-loop·lỗi",
+      "status": 200,
+      "finalHost": "lincolnloop.com"
+    },
+    {
+      "id": "livechat",
+      "name": "LiveChat",
+      "reason": "không đọc được bảng việc làm (greenhouse:livechat·lỗi, lever:livechat·lỗi, ashby:livechat·lỗi)",
+      "notes": "đã thử: greenhouse:livechat·lỗi, lever:livechat·lỗi, ashby:livechat·lỗi",
+      "status": 200,
+      "finalHost": "livechat.com"
+    },
+    {
+      "id": "logit-io",
+      "name": "Logit.io",
+      "reason": "không đọc được bảng việc làm (greenhouse:logit·lỗi, lever:logit·lỗi, ashby:logit·lỗi, greenhouse:logit-io·lỗi, lever:logit-io·lỗi, ashby:logit-io·lỗi, greenhouse:about-us·lỗi, lever:about-us·lỗi, ashby:about-us·lỗi)",
+      "notes": "đã thử: greenhouse:logit·lỗi, lever:logit·lỗi, ashby:logit·lỗi, greenhouse:logit-io·lỗi, lever:logit-io·lỗi, ashby:logit-io·lỗi, greenhouse:about-us·lỗi, lever:about-us·lỗi, ashby:about-us·lỗi",
+      "status": 200,
+      "finalHost": "logit.io"
+    },
+    {
+      "id": "lullabot",
+      "name": "Lullabot",
+      "reason": "robots.txt không cho phép quét",
+      "notes": "đã thử: greenhouse:lullabot·lỗi, lever:lullabot·lỗi, ashby:lullabot·lỗi",
+      "status": 0,
+      "finalHost": null
+    },
+    {
+      "id": "modlr",
+      "name": "MODLR",
+      "reason": "không đọc được bảng việc làm (greenhouse:modlr·lỗi, lever:modlr·lỗi, ashby:modlr·lỗi, greenhouse:au·lỗi, lever:au·lỗi, ashby:au·lỗi, greenhouse:home·lỗi, lever:home·lỗi, ashby:home·lỗi)",
+      "notes": "đã thử: greenhouse:modlr·lỗi, lever:modlr·lỗi, ashby:modlr·lỗi, greenhouse:au·lỗi, lever:au·lỗi, ashby:au·lỗi, greenhouse:home·lỗi, lever:home·lỗi, ashby:home·lỗi",
+      "status": 200,
+      "finalHost": "modlr.co"
+    },
+    {
+      "id": "mailerlite",
+      "name": "MailerLite",
+      "reason": "không đọc được bảng việc làm (greenhouse:mailerlite·lỗi, lever:mailerlite·lỗi, ashby:mailerlite·lỗi)",
+      "notes": "đã thử: greenhouse:mailerlite·lỗi, lever:mailerlite·lỗi, ashby:mailerlite·lỗi",
+      "status": 200,
+      "finalHost": "mailerlite.com"
+    },
+    {
+      "id": "maintainer-mountaineer",
+      "name": "Maintainer Mountaineer",
+      "reason": "không đọc được bảng việc làm (greenhouse:maintainer·lỗi, lever:maintainer·lỗi, ashby:maintainer·lỗi, greenhouse:maintainer-mountaineer·lỗi, lever:maintainer-mountaineer·lỗi, ashby:maintainer-mountaineer·lỗi)",
+      "notes": "đã thử: greenhouse:maintainer·lỗi, lever:maintainer·lỗi, ashby:maintainer·lỗi, greenhouse:maintainer-mountaineer·lỗi, lever:maintainer-mountaineer·lỗi, ashby:maintainer-mountaineer·lỗi",
+      "status": 200,
+      "finalHost": "maintainer.io"
+    },
+    {
+      "id": "mariadb",
+      "name": "MariaDB",
+      "reason": "không đọc được bảng việc làm (greenhouse:mariadb·lỗi, lever:mariadb·lỗi, ashby:mariadb·lỗi, greenhouse:about-us·lỗi, lever:about-us·lỗi, ashby:about-us·lỗi)",
+      "notes": "đã thử: greenhouse:mariadb·lỗi, lever:mariadb·lỗi, ashby:mariadb·lỗi, greenhouse:about-us·lỗi, lever:about-us·lỗi, ashby:about-us·lỗi",
+      "status": 200,
+      "finalHost": "mariadb.com"
+    },
+    {
+      "id": "marsbased",
+      "name": "MarsBased",
+      "reason": "không đọc được bảng việc làm (greenhouse:marsbased·lỗi, lever:marsbased·lỗi, ashby:marsbased·lỗi)",
+      "notes": "đã thử: greenhouse:marsbased·lỗi, lever:marsbased·lỗi, ashby:marsbased·lỗi",
+      "status": 200,
+      "finalHost": "marsbased.com"
+    },
+    {
+      "id": "maxim",
+      "name": "Maxim",
+      "reason": "không đọc được bảng việc làm (greenhouse:getmaxim·lỗi, lever:getmaxim·lỗi, ashby:getmaxim·lỗi, greenhouse:maxim·lỗi, lever:maxim·lỗi, ashby:maxim·lỗi)",
+      "notes": "đã thử: greenhouse:getmaxim·lỗi, lever:getmaxim·lỗi, ashby:getmaxim·lỗi, greenhouse:maxim·lỗi, lever:maxim·lỗi, ashby:maxim·lỗi",
+      "status": 200,
+      "finalHost": "getmaxim.ai"
+    },
+    {
+      "id": "meetedgar",
+      "name": "MeetEdgar",
+      "reason": "không đọc được bảng việc làm (greenhouse:meetedgar·lỗi, lever:meetedgar·lỗi, ashby:meetedgar·lỗi)",
+      "notes": "đã thử: greenhouse:meetedgar·lỗi, lever:meetedgar·lỗi, ashby:meetedgar·lỗi",
+      "status": 200,
+      "finalHost": "meetedgar.com"
+    },
+    {
+      "id": "merico",
+      "name": "Merico",
+      "reason": "không đọc được bảng việc làm (greenhouse:devinsight·lỗi, lever:devinsight·lỗi, ashby:devinsight·lỗi, greenhouse:merico·lỗi, lever:merico·lỗi, ashby:merico·lỗi)",
+      "notes": "đã thử: greenhouse:devinsight·lỗi, lever:devinsight·lỗi, ashby:devinsight·lỗi, greenhouse:merico·lỗi, lever:merico·lỗi, ashby:merico·lỗi",
+      "status": 200,
+      "finalHost": "devinsight.ai"
+    },
+    {
+      "id": "meta",
+      "name": "Meta",
+      "reason": "không đọc được bảng việc làm (greenhouse:metacareers·lỗi, lever:metacareers·lỗi, ashby:metacareers·lỗi, greenhouse:meta·lỗi, lever:meta·lỗi, ashby:meta·lỗi)",
+      "notes": "đã thử: greenhouse:metacareers·lỗi, lever:metacareers·lỗi, ashby:metacareers·lỗi, greenhouse:meta·lỗi, lever:meta·lỗi, ashby:meta·lỗi",
+      "status": 200,
+      "finalHost": "metacareers.com"
+    },
+    {
+      "id": "mode-analytic",
+      "name": "Mode Analytic",
+      "reason": "không đọc được bảng việc làm (greenhouse:thoughtspot·lỗi, lever:thoughtspot·lỗi, ashby:thoughtspot·lỗi, greenhouse:mode-analytic·lỗi, lever:mode-analytic·lỗi, ashby:mode-analytic·lỗi)",
+      "notes": "đã thử: greenhouse:thoughtspot·lỗi, lever:thoughtspot·lỗi, ashby:thoughtspot·lỗi, greenhouse:mode-analytic·lỗi, lever:mode-analytic·lỗi, ashby:mode-analytic·lỗi",
+      "status": 200,
+      "finalHost": "thoughtspot.com"
+    },
+    {
+      "id": "mosalingua",
+      "name": "Mosalingua",
+      "reason": "không đọc được bảng việc làm (greenhouse:mosalingua·lỗi, lever:mosalingua·lỗi, ashby:mosalingua·lỗi, greenhouse:en·lỗi, lever:en·lỗi, ashby:en·lỗi)",
+      "notes": "đã thử: greenhouse:mosalingua·lỗi, lever:mosalingua·lỗi, ashby:mosalingua·lỗi, greenhouse:en·lỗi, lever:en·lỗi, ashby:en·lỗi",
+      "status": 200,
+      "finalHost": "mosalingua.com"
+    },
+    {
+      "id": "netlandish",
+      "name": "Netlandish",
+      "reason": "không đọc được bảng việc làm (greenhouse:netlandish·lỗi, lever:netlandish·lỗi, ashby:netlandish·lỗi)",
+      "notes": "đã thử: greenhouse:netlandish·lỗi, lever:netlandish·lỗi, ashby:netlandish·lỗi",
+      "status": 200,
+      "finalHost": "netlandish.com"
+    },
+    {
+      "id": "netsparker",
+      "name": "Netsparker",
+      "reason": "không đọc được bảng việc làm (greenhouse:invicti·lỗi, lever:invicti·lỗi, ashby:invicti·lỗi, greenhouse:netsparker·lỗi, lever:netsparker·lỗi, ashby:netsparker·lỗi)",
+      "notes": "đã thử: greenhouse:invicti·lỗi, lever:invicti·lỗi, ashby:invicti·lỗi, greenhouse:netsparker·lỗi, lever:netsparker·lỗi, ashby:netsparker·lỗi",
+      "status": 200,
+      "finalHost": "invicti.com"
+    },
+    {
+      "id": "ninjacat",
+      "name": "NinjaCat",
+      "reason": "không đọc được bảng việc làm (greenhouse:ninjacat·lỗi, lever:ninjacat·lỗi, ashby:ninjacat·lỗi, greenhouse:about-us·lỗi, lever:about-us·lỗi, ashby:about-us·lỗi)",
+      "notes": "đã thử: greenhouse:ninjacat·lỗi, lever:ninjacat·lỗi, ashby:ninjacat·lỗi, greenhouse:about-us·lỗi, lever:about-us·lỗi, ashby:about-us·lỗi",
+      "status": 200,
+      "finalHost": "ninjacat.io"
+    },
+    {
+      "id": "niteo",
+      "name": "Niteo",
+      "reason": "không đọc được bảng việc làm (greenhouse:niteo·lỗi, lever:niteo·lỗi, ashby:niteo·lỗi)",
+      "notes": "đã thử: greenhouse:niteo·lỗi, lever:niteo·lỗi, ashby:niteo·lỗi",
+      "status": 200,
+      "finalHost": "niteo.co"
+    },
+    {
+      "id": "nodesource",
+      "name": "NodeSource",
+      "reason": "không đọc được bảng việc làm (greenhouse:nodesource·lỗi, lever:nodesource·lỗi, ashby:nodesource·lỗi, greenhouse:about·lỗi, lever:about·lỗi, ashby:about·lỗi)",
+      "notes": "đã thử: greenhouse:nodesource·lỗi, lever:nodesource·lỗi, ashby:nodesource·lỗi, greenhouse:about·lỗi, lever:about·lỗi, ashby:about·lỗi",
+      "status": 200,
+      "finalHost": "nodesource.com"
+    },
+    {
+      "id": "nozbe",
+      "name": "Nozbe",
+      "reason": "không đọc được bảng việc làm (greenhouse:nozbe·lỗi, lever:nozbe·lỗi, ashby:nozbe·lỗi)",
+      "notes": "đã thử: greenhouse:nozbe·lỗi, lever:nozbe·lỗi, ashby:nozbe·lỗi",
+      "status": 200,
+      "finalHost": "nozbe.com"
+    },
+    {
+      "id": "olark",
+      "name": "Olark",
+      "reason": "không đọc được bảng việc làm (greenhouse:olark·lỗi, lever:olark·lỗi, ashby:olark·lỗi)",
+      "notes": "đã thử: greenhouse:olark·lỗi, lever:olark·lỗi, ashby:olark·lỗi",
+      "status": 200,
+      "finalHost": "olark.com"
+    },
+    {
+      "id": "opencraft",
+      "name": "OpenCraft",
+      "reason": "không đọc được bảng việc làm (greenhouse:opencraft·lỗi, lever:opencraft·lỗi, ashby:opencraft·lỗi)",
+      "notes": "đã thử: greenhouse:opencraft·lỗi, lever:opencraft·lỗi, ashby:opencraft·lỗi",
+      "status": 200,
+      "finalHost": "opencraft.com"
+    },
+    {
+      "id": "parknav",
+      "name": "Parknav",
+      "reason": "không đọc được bảng việc làm (greenhouse:parknav·lỗi, lever:parknav·lỗi, ashby:parknav·lỗi)",
+      "notes": "đã thử: greenhouse:parknav·lỗi, lever:parknav·lỗi, ashby:parknav·lỗi",
+      "status": 200,
+      "finalHost": "parknav.com"
+    },
+    {
+      "id": "parsely",
+      "name": "Parsely",
+      "reason": "không đọc được bảng việc làm (greenhouse:parse·lỗi, lever:parse·lỗi, ashby:parse·lỗi, greenhouse:parsely·lỗi, lever:parsely·lỗi, ashby:parsely·lỗi)",
+      "notes": "đã thử: greenhouse:parse·lỗi, lever:parse·lỗi, ashby:parse·lỗi, greenhouse:parsely·lỗi, lever:parsely·lỗi, ashby:parsely·lỗi",
+      "status": 200,
+      "finalHost": "parse.ly"
+    },
+    {
+      "id": "particular-software-nservicebus",
+      "name": "Particular Software (NServiceBus)",
+      "reason": "không đọc được bảng việc làm (greenhouse:particular·lỗi, lever:particular·lỗi, ashby:particular·lỗi, greenhouse:particular-software-nservicebus·lỗi, lever:particular-software-nservicebus·lỗi, ashby:particular-software-nservicebus·lỗi)",
+      "notes": "đã thử: greenhouse:particular·lỗi, lever:particular·lỗi, ashby:particular·lỗi, greenhouse:particular-software-nservicebus·lỗi, lever:particular-software-nservicebus·lỗi, ashby:particular-software-nservicebus·lỗi",
+      "status": 200,
+      "finalHost": "particular.net"
+    },
+    {
+      "id": "patients-know-best",
+      "name": "Patients Know Best",
+      "reason": "dùng workable (chỉ có liên kết, API không đọc được)",
+      "notes": null,
+      "status": 200,
+      "finalHost": "apply.workable.com"
+    },
+    {
+      "id": "paylocity",
+      "name": "Paylocity",
+      "reason": "không đọc được bảng việc làm (greenhouse:paylocity·lỗi, lever:paylocity·lỗi, ashby:paylocity·lỗi)",
+      "notes": "đã thử: greenhouse:paylocity·lỗi, lever:paylocity·lỗi, ashby:paylocity·lỗi",
+      "status": 200,
+      "finalHost": "paylocity.com"
+    },
+    {
+      "id": "peakforce",
+      "name": "Peakforce",
+      "reason": "không đọc được bảng việc làm (greenhouse:peakforce·lỗi, lever:peakforce·lỗi, ashby:peakforce·lỗi)",
+      "notes": "đã thử: greenhouse:peakforce·lỗi, lever:peakforce·lỗi, ashby:peakforce·lỗi",
+      "status": 200,
+      "finalHost": "peakforce.dev"
+    },
+    {
+      "id": "precision-nutrition",
+      "name": "Precision Nutrition",
+      "reason": "không đọc được bảng việc làm (greenhouse:precisionnutrition·lỗi, lever:precisionnutrition·lỗi, ashby:precisionnutrition·lỗi, greenhouse:precision-nutrition·lỗi, lever:precision-nutrition·lỗi, ashby:precision-nutrition·lỗi)",
+      "notes": "đã thử: greenhouse:precisionnutrition·lỗi, lever:precisionnutrition·lỗi, ashby:precisionnutrition·lỗi, greenhouse:precision-nutrition·lỗi, lever:precision-nutrition·lỗi, ashby:precision-nutrition·lỗi",
+      "status": 200,
+      "finalHost": "precisionnutrition.com"
+    },
+    {
+      "id": "previousnext",
+      "name": "PreviousNext",
+      "reason": "không đọc được bảng việc làm (greenhouse:previousnext·lỗi, lever:previousnext·lỗi, ashby:previousnext·lỗi)",
+      "notes": "đã thử: greenhouse:previousnext·lỗi, lever:previousnext·lỗi, ashby:previousnext·lỗi",
+      "status": 200,
+      "finalHost": "previousnext.com.au"
+    },
+    {
+      "id": "prezly",
+      "name": "Prezly",
+      "reason": "không đọc được bảng việc làm (greenhouse:prezly·lỗi, lever:prezly·lỗi, ashby:prezly·lỗi)",
+      "notes": "đã thử: greenhouse:prezly·lỗi, lever:prezly·lỗi, ashby:prezly·lỗi",
+      "status": 200,
+      "finalHost": "prezly.com"
+    },
+    {
+      "id": "profinda",
+      "name": "ProFinda",
+      "reason": "không đọc được bảng việc làm (greenhouse:profinda·lỗi, lever:profinda·lỗi, ashby:profinda·lỗi)",
+      "notes": "đã thử: greenhouse:profinda·lỗi, lever:profinda·lỗi, ashby:profinda·lỗi",
+      "status": 200,
+      "finalHost": "profinda.com"
+    },
+    {
+      "id": "prodperfect",
+      "name": "Prodperfect",
+      "reason": "không đọc được bảng việc làm (greenhouse:prodperfect·lỗi, lever:prodperfect·lỗi, ashby:prodperfect·lỗi)",
+      "notes": "đã thử: greenhouse:prodperfect·lỗi, lever:prodperfect·lỗi, ashby:prodperfect·lỗi",
+      "status": 200,
+      "finalHost": "prodperfect.com"
+    },
+    {
+      "id": "prosopo",
+      "name": "Prosopo",
+      "reason": "không đọc được bảng việc làm (greenhouse:prosopo·lỗi, lever:prosopo·lỗi, ashby:prosopo·lỗi)",
+      "notes": "đã thử: greenhouse:prosopo·lỗi, lever:prosopo·lỗi, ashby:prosopo·lỗi",
+      "status": 200,
+      "finalHost": "prosopo.io"
+    },
+    {
+      "id": "recurly",
+      "name": "Recurly",
+      "reason": "dùng workable (chỉ có liên kết, API không đọc được)",
+      "notes": null,
+      "status": 200,
+      "finalHost": "recurly.com"
+    },
+    {
+      "id": "red-hat",
+      "name": "Red Hat",
+      "reason": "không đọc được bảng việc làm (greenhouse:redhat·lỗi, lever:redhat·lỗi, ashby:redhat·lỗi, greenhouse:red-hat·lỗi, lever:red-hat·lỗi, ashby:red-hat·lỗi, greenhouse:en·lỗi, lever:en·lỗi, ashby:en·lỗi)",
+      "notes": "đã thử: greenhouse:redhat·lỗi, lever:redhat·lỗi, ashby:redhat·lỗi, greenhouse:red-hat·lỗi, lever:red-hat·lỗi, ashby:red-hat·lỗi, greenhouse:en·lỗi, lever:en·lỗi, ashby:en·lỗi",
+      "status": 200,
+      "finalHost": "redhat.com"
+    },
+    {
+      "id": "relevant-bits",
+      "name": "Relevant Bits",
+      "reason": "không đọc được bảng việc làm (greenhouse:relevantbits·lỗi, lever:relevantbits·lỗi, ashby:relevantbits·lỗi, greenhouse:relevant-bits·lỗi, lever:relevant-bits·lỗi, ashby:relevant-bits·lỗi)",
+      "notes": "đã thử: greenhouse:relevantbits·lỗi, lever:relevantbits·lỗi, ashby:relevantbits·lỗi, greenhouse:relevant-bits·lỗi, lever:relevant-bits·lỗi, ashby:relevant-bits·lỗi",
+      "status": 200,
+      "finalHost": "relevantbits.com"
+    },
+    {
+      "id": "riak",
+      "name": "Riak",
+      "reason": "không đọc được bảng việc làm (greenhouse:riak·lỗi, lever:riak·lỗi, ashby:riak·lỗi)",
+      "notes": "đã thử: greenhouse:riak·lỗi, lever:riak·lỗi, ashby:riak·lỗi",
+      "status": 200,
+      "finalHost": "riak.com"
+    },
+    {
+      "id": "rightscale",
+      "name": "RightScale",
+      "reason": "không đọc được bảng việc làm (greenhouse:flexera·lỗi, lever:flexera·lỗi, ashby:flexera·lỗi, greenhouse:rightscale·lỗi, lever:rightscale·lỗi, ashby:rightscale·lỗi, greenhouse:about-us·lỗi, lever:about-us·lỗi, ashby:about-us·lỗi)",
+      "notes": "đã thử: greenhouse:flexera·lỗi, lever:flexera·lỗi, ashby:flexera·lỗi, greenhouse:rightscale·lỗi, lever:rightscale·lỗi, ashby:rightscale·lỗi, greenhouse:about-us·lỗi, lever:about-us·lỗi, ashby:about-us·lỗi",
+      "status": 200,
+      "finalHost": "flexera.com"
+    },
+    {
+      "id": "sangoma",
+      "name": "Sangoma",
+      "reason": "không đọc được bảng việc làm (greenhouse:sangoma·lỗi, lever:sangoma·lỗi, ashby:sangoma·lỗi)",
+      "notes": "đã thử: greenhouse:sangoma·lỗi, lever:sangoma·lỗi, ashby:sangoma·lỗi",
+      "status": 200,
+      "finalHost": "sangoma.com"
+    },
+    {
+      "id": "serpapi",
+      "name": "SerpApi",
+      "reason": "không đọc được bảng việc làm (greenhouse:serpapi·lỗi, lever:serpapi·lỗi, ashby:serpapi·lỗi, greenhouse:team·lỗi, lever:team·lỗi, ashby:team·lỗi)",
+      "notes": "đã thử: greenhouse:serpapi·lỗi, lever:serpapi·lỗi, ashby:serpapi·lỗi, greenhouse:team·lỗi, lever:team·lỗi, ashby:team·lỗi",
+      "status": 200,
+      "finalHost": "serpapi.com"
+    },
+    {
+      "id": "shiphero",
+      "name": "Shiphero",
+      "reason": "dùng breezy (chỉ có liên kết, API không đọc được)",
+      "notes": null,
+      "status": 200,
+      "finalHost": "shiphero.breezy.hr"
+    },
+    {
+      "id": "shogun",
+      "name": "Shogun",
+      "reason": "không đọc được bảng việc làm (greenhouse:getshogun·lỗi, lever:getshogun·lỗi, ashby:getshogun·lỗi, greenhouse:shogun·lỗi, lever:shogun·lỗi, ashby:shogun·lỗi)",
+      "notes": "đã thử: greenhouse:getshogun·lỗi, lever:getshogun·lỗi, ashby:getshogun·lỗi, greenhouse:shogun·lỗi, lever:shogun·lỗi, ashby:shogun·lỗi",
+      "status": 200,
+      "finalHost": "getshogun.com"
+    },
+    {
+      "id": "sketch",
+      "name": "Sketch",
+      "reason": "không đọc được bảng việc làm (greenhouse:sketch·lỗi, lever:sketch·lỗi, ashby:sketch·lỗi, greenhouse:about-us·lỗi, lever:about-us·lỗi, ashby:about-us·lỗi)",
+      "notes": "đã thử: greenhouse:sketch·lỗi, lever:sketch·lỗi, ashby:sketch·lỗi, greenhouse:about-us·lỗi, lever:about-us·lỗi, ashby:about-us·lỗi",
+      "status": 200,
+      "finalHost": "sketch.com"
+    }
+  ],
+  "boardProviders": [
+    {
+      "id": "greenhouse",
+      "count": 42
+    },
+    {
+      "id": "ashby",
+      "count": 21
+    },
+    {
+      "id": "lever",
+      "count": 17
+    },
+    {
+      "id": "workable",
+      "count": 4
+    },
+    {
+      "id": "breezy",
+      "count": 2
+    }
+  ],
+  "salariesDisclosed": 444,
+  "vnOpenRoles": 236
+}
