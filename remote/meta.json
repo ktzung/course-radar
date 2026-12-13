@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-12T12:56:30.831Z",
-  "nextUpdateAt": "2026-12-12T23:00:00.000Z",
+  "generatedAt": "2026-12-13T09:25:23.988Z",
+  "nextUpdateAt": "2026-12-13T22:00:00.000Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "source": {
     "name": "awesome-remote-job",
@@ -14,11 +14,11 @@
     "noRoles": 6,
     "unverifiable": 151,
     "deadOrRenamed": 2,
-    "roles": 4093,
+    "roles": 4091,
     "rolesWithSalary": 444,
     "rolesOpenToVn": 236,
     "entryRoles": 717,
-    "boardsResolved": 85
+    "boardsResolved": 86
   },
   "facets": {
     "levels": [
@@ -50,7 +50,7 @@
       {
         "id": "staff",
         "label": "Staff",
-        "count": 349
+        "count": 347
       },
       {
         "id": "principal",
@@ -65,12 +65,12 @@
       {
         "id": "manager",
         "label": "Manager",
-        "count": 849
+        "count": 850
       },
       {
         "id": "director",
         "label": "Director",
-        "count": 277
+        "count": 276
       },
       {
         "id": "executive",
@@ -87,12 +87,12 @@
       {
         "id": "engineering",
         "label": "Kỹ thuật phần mềm",
-        "count": 1602
+        "count": 1600
       },
       {
         "id": "sales",
         "label": "Kinh doanh",
-        "count": 1066
+        "count": 1064
       },
       {
         "id": "other",
@@ -112,7 +112,7 @@
       {
         "id": "finance",
         "label": "Tài chính",
-        "count": 128
+        "count": 130
       },
       {
         "id": "operations",
@@ -160,7 +160,7 @@
         "id": "observability",
         "label": "Observability",
         "group": "infra",
-        "count": 1285
+        "count": 1284
       },
       {
         "id": "security",
@@ -178,7 +178,7 @@
         "id": "async",
         "label": "Làm việc async",
         "group": "soft",
-        "count": 894
+        "count": 893
       },
       {
         "id": "python",
@@ -196,13 +196,13 @@
         "id": "aws",
         "label": "AWS",
         "group": "infra",
-        "count": 531
+        "count": 530
       },
       {
         "id": "kubernetes",
         "label": "Kubernetes",
         "group": "infra",
-        "count": 528
+        "count": 527
       },
       {
         "id": "ownership",
@@ -226,7 +226,7 @@
         "id": "ml",
         "label": "Machine Learning",
         "group": "ai",
-        "count": 366
+        "count": 364
       },
       {
         "id": "linux",
@@ -238,13 +238,13 @@
         "id": "sql",
         "label": "SQL",
         "group": "lang",
-        "count": 312
+        "count": 311
       },
       {
         "id": "gcp",
         "label": "Google Cloud",
         "group": "infra",
-        "count": 292
+        "count": 291
       },
       {
         "id": "java",
@@ -256,13 +256,13 @@
         "id": "golang",
         "label": "Go",
         "group": "lang",
-        "count": 263
+        "count": 262
       },
       {
         "id": "azure",
         "label": "Azure",
         "group": "infra",
-        "count": 257
+        "count": 256
       },
       {
         "id": "javascript",
@@ -271,16 +271,16 @@
         "count": 228
       },
       {
-        "id": "docker",
-        "label": "Docker",
-        "group": "infra",
-        "count": 224
-      },
-      {
         "id": "llm",
         "label": "LLM",
         "group": "ai",
         "count": 224
+      },
+      {
+        "id": "docker",
+        "label": "Docker",
+        "group": "infra",
+        "count": 223
       },
       {
         "id": "react",
@@ -298,7 +298,7 @@
         "id": "terraform",
         "label": "Terraform",
         "group": "infra",
-        "count": 198
+        "count": 197
       },
       {
         "id": "typescript",
@@ -394,7 +394,7 @@
         "id": "microservices",
         "label": "Microservices",
         "group": "backend",
-        "count": 90
+        "count": 89
       }
     ],
     "providers": [
@@ -408,7 +408,7 @@
       },
       {
         "id": "lever",
-        "count": 16
+        "count": 17
       },
       {
         "id": "workable",
@@ -421,14 +421,14 @@
     ]
   },
   "lastRun": {
-    "id": "run_1797080094685",
-    "startedAt": "2026-12-12T12:54:54.685Z",
-    "finishedAt": "2026-12-12T12:56:30.668Z",
+    "id": "run_1797153863586",
+    "startedAt": "2026-12-13T09:24:23.586Z",
+    "finishedAt": "2026-12-13T09:25:23.829Z",
     "mode": "scan",
     "companiesSeen": 232,
-    "postingsTotal": 4093,
-    "postingsNew": 4093,
-    "postingsGone": 0,
+    "postingsTotal": 4092,
+    "postingsNew": 4,
+    "postingsGone": 538,
     "errors": 151
   },
   "caveats": [
