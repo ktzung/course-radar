@@ -4,14 +4,14 @@
       "id": "observability",
       "label": "Observability",
       "group": "infra",
-      "count": 1284,
+      "count": 1278,
       "entryCount": 215,
       "levels": {
         "staff": 120,
         "junior": 87,
         "director": 49,
-        "senior": 258,
-        "manager": 273,
+        "senior": 257,
+        "manager": 268,
         "new_grad": 6,
         "principal": 105,
         "intern": 6,
@@ -21,7 +21,7 @@
         "executive": 7
       },
       "families": {
-        "engineering": 750,
+        "engineering": 744,
         "sales": 314,
         "other": 62,
         "product": 38
@@ -48,27 +48,27 @@
       "id": "security",
       "label": "Security",
       "group": "practice",
-      "count": 1240,
+      "count": 1230,
       "entryCount": 145,
       "levels": {
         "principal": 126,
-        "senior": 302,
-        "manager": 255,
-        "staff": 133,
+        "senior": 301,
+        "manager": 250,
+        "staff": 132,
         "mid": 77,
-        "director": 60,
+        "director": 59,
         "junior": 58,
-        "unknown": 134,
+        "unknown": 132,
         "lead": 78,
         "new_grad": 7,
         "executive": 7,
         "intern": 3
       },
       "families": {
-        "engineering": 793,
-        "sales": 224,
+        "engineering": 788,
+        "sales": 221,
         "other": 54,
-        "product": 43
+        "product": 42
       },
       "samples": [
         {
@@ -92,16 +92,16 @@
       "id": "english",
       "label": "Giao tiếp tiếng Anh",
       "group": "soft",
-      "count": 950,
-      "entryCount": 97,
+      "count": 947,
+      "entryCount": 96,
       "levels": {
-        "manager": 214,
-        "mid": 40,
+        "manager": 215,
+        "mid": 39,
         "lead": 169,
         "junior": 44,
         "director": 60,
-        "unknown": 218,
-        "senior": 123,
+        "unknown": 217,
+        "senior": 121,
         "staff": 39,
         "principal": 24,
         "new_grad": 10,
@@ -109,8 +109,8 @@
         "executive": 6
       },
       "families": {
-        "engineering": 447,
-        "sales": 159,
+        "engineering": 445,
+        "sales": 158,
         "other": 106,
         "operations": 57
       },
@@ -136,14 +136,14 @@
       "id": "async",
       "label": "Làm việc async",
       "group": "soft",
-      "count": 893,
+      "count": 888,
       "entryCount": 107,
       "levels": {
         "mid": 62,
         "senior": 251,
         "unknown": 148,
         "lead": 43,
-        "manager": 157,
+        "manager": 152,
         "director": 32,
         "junior": 31,
         "new_grad": 10,
@@ -153,7 +153,7 @@
         "principal": 70
       },
       "families": {
-        "engineering": 529,
+        "engineering": 523,
         "sales": 116,
         "marketing": 37,
         "other": 36
@@ -180,15 +180,15 @@
       "id": "python",
       "label": "Python",
       "group": "lang",
-      "count": 695,
+      "count": 688,
       "entryCount": 126,
       "levels": {
-        "senior": 225,
-        "staff": 93,
+        "senior": 223,
+        "staff": 89,
         "director": 10,
         "unknown": 130,
         "lead": 24,
-        "manager": 72,
+        "manager": 71,
         "intern": 9,
         "junior": 50,
         "mid": 60,
@@ -196,7 +196,7 @@
         "principal": 15
       },
       "families": {
-        "engineering": 527,
+        "engineering": 520,
         "data": 39,
         "sales": 33,
         "finance": 29
@@ -223,27 +223,27 @@
       "id": "testing",
       "label": "Testing/TDD",
       "group": "practice",
-      "count": 642,
-      "entryCount": 78,
+      "count": 659,
+      "entryCount": 86,
       "levels": {
         "senior": 134,
         "staff": 94,
-        "junior": 35,
-        "manager": 144,
-        "unknown": 67,
-        "lead": 68,
-        "mid": 32,
+        "junior": 36,
+        "manager": 147,
+        "unknown": 69,
+        "lead": 69,
+        "mid": 39,
         "intern": 7,
         "new_grad": 4,
-        "principal": 40,
+        "principal": 43,
         "director": 16,
         "executive": 1
       },
       "families": {
-        "engineering": 515,
-        "marketing": 23,
-        "other": 22,
-        "sales": 21
+        "engineering": 520,
+        "sales": 32,
+        "other": 23,
+        "marketing": 23
       },
       "samples": [
         {
@@ -267,11 +267,11 @@
       "id": "aws",
       "label": "AWS",
       "group": "infra",
-      "count": 530,
+      "count": 525,
       "entryCount": 74,
       "levels": {
-        "staff": 117,
-        "senior": 183,
+        "staff": 113,
+        "senior": 182,
         "lead": 13,
         "manager": 62,
         "intern": 1,
@@ -283,9 +283,9 @@
         "director": 14
       },
       "families": {
-        "engineering": 396,
+        "engineering": 392,
         "sales": 71,
-        "finance": 21,
+        "finance": 20,
         "other": 13
       },
       "samples": [
@@ -310,14 +310,14 @@
       "id": "kubernetes",
       "label": "Kubernetes",
       "group": "infra",
-      "count": 527,
+      "count": 525,
       "entryCount": 66,
       "levels": {
-        "staff": 89,
+        "staff": 88,
         "junior": 30,
         "senior": 183,
         "lead": 3,
-        "manager": 86,
+        "manager": 85,
         "unknown": 78,
         "mid": 28,
         "principal": 15,
@@ -326,7 +326,7 @@
         "director": 7
       },
       "families": {
-        "engineering": 396,
+        "engineering": 394,
         "sales": 63,
         "support": 27,
         "finance": 15
@@ -350,17 +350,58 @@
       ]
     },
     {
+      "id": "cicd",
+      "label": "CI/CD",
+      "group": "infra",
+      "count": 417,
+      "entryCount": 35,
+      "levels": {
+        "principal": 52,
+        "staff": 72,
+        "director": 6,
+        "manager": 40,
+        "senior": 149,
+        "junior": 15,
+        "unknown": 60,
+        "mid": 20,
+        "lead": 3
+      },
+      "families": {
+        "engineering": 349,
+        "sales": 34,
+        "support": 14,
+        "other": 9
+      },
+      "samples": [
+        {
+          "title": "Principal Solutions Engineer, Emerging Technologies",
+          "company": "1Password",
+          "url": "https://jobs.ashbyhq.com/1password/b141ee0c-30aa-42f8-8ff7-b353f7f9d060"
+        },
+        {
+          "title": "Principal Engineer, Product Engineering",
+          "company": "1Password",
+          "url": "https://jobs.ashbyhq.com/1password/42e39877-8c7c-4f18-9d42-336777df1de9"
+        },
+        {
+          "title": "Staff IT Engineer",
+          "company": "1Password",
+          "url": "https://jobs.ashbyhq.com/1password/2cbe185d-e8d7-47f9-9a1a-5314470ef4f5"
+        }
+      ]
+    },
+    {
       "id": "ownership",
       "label": "Ownership/viết tài liệu",
       "group": "soft",
       "count": 408,
       "entryCount": 105,
       "levels": {
-        "manager": 42,
+        "manager": 43,
         "director": 12,
         "lead": 6,
         "junior": 33,
-        "senior": 126,
+        "senior": 125,
         "staff": 43,
         "unknown": 39,
         "mid": 64,
@@ -370,8 +411,8 @@
         "principal": 33
       },
       "families": {
-        "engineering": 183,
-        "sales": 103,
+        "engineering": 184,
+        "sales": 102,
         "other": 31,
         "finance": 24
       },
@@ -394,54 +435,13 @@
       ]
     },
     {
-      "id": "cicd",
-      "label": "CI/CD",
-      "group": "infra",
-      "count": 407,
-      "entryCount": 31,
-      "levels": {
-        "principal": 52,
-        "staff": 72,
-        "director": 6,
-        "manager": 39,
-        "senior": 147,
-        "junior": 15,
-        "unknown": 58,
-        "mid": 16,
-        "lead": 2
-      },
-      "families": {
-        "engineering": 347,
-        "sales": 26,
-        "support": 14,
-        "other": 8
-      },
-      "samples": [
-        {
-          "title": "Principal Solutions Engineer, Emerging Technologies",
-          "company": "1Password",
-          "url": "https://jobs.ashbyhq.com/1password/b141ee0c-30aa-42f8-8ff7-b353f7f9d060"
-        },
-        {
-          "title": "Principal Engineer, Product Engineering",
-          "company": "1Password",
-          "url": "https://jobs.ashbyhq.com/1password/42e39877-8c7c-4f18-9d42-336777df1de9"
-        },
-        {
-          "title": "Staff IT Engineer",
-          "company": "1Password",
-          "url": "https://jobs.ashbyhq.com/1password/2cbe185d-e8d7-47f9-9a1a-5314470ef4f5"
-        }
-      ]
-    },
-    {
       "id": "elastic",
       "label": "Elasticsearch",
       "group": "data",
-      "count": 372,
+      "count": 366,
       "entryCount": 63,
       "levels": {
-        "senior": 122,
+        "senior": 121,
         "principal": 68,
         "staff": 10,
         "unknown": 39,
@@ -450,11 +450,11 @@
         "executive": 3,
         "mid": 31,
         "director": 12,
-        "manager": 48,
+        "manager": 43,
         "new_grad": 3
       },
       "families": {
-        "engineering": 237,
+        "engineering": 231,
         "sales": 78,
         "other": 21,
         "product": 12
@@ -481,25 +481,25 @@
       "id": "ml",
       "label": "Machine Learning",
       "group": "ai",
-      "count": 364,
-      "entryCount": 70,
+      "count": 355,
+      "entryCount": 69,
       "levels": {
-        "senior": 106,
-        "unknown": 31,
-        "manager": 68,
-        "mid": 19,
+        "senior": 105,
+        "unknown": 29,
+        "manager": 67,
+        "mid": 18,
         "lead": 3,
         "junior": 16,
         "intern": 31,
-        "staff": 69,
+        "staff": 65,
         "director": 8,
         "executive": 1,
         "principal": 8,
         "new_grad": 4
       },
       "families": {
-        "engineering": 192,
-        "sales": 53,
+        "engineering": 187,
+        "sales": 49,
         "data": 36,
         "other": 31
       },
@@ -585,8 +585,8 @@
       "families": {
         "engineering": 134,
         "data": 46,
-        "sales": 35,
-        "finance": 25
+        "sales": 34,
+        "finance": 26
       },
       "samples": [
         {
@@ -610,12 +610,12 @@
       "id": "gcp",
       "label": "Google Cloud",
       "group": "infra",
-      "count": 291,
+      "count": 290,
       "entryCount": 45,
       "levels": {
         "staff": 45,
         "lead": 9,
-        "senior": 100,
+        "senior": 99,
         "new_grad": 2,
         "mid": 33,
         "manager": 47,
@@ -652,14 +652,14 @@
       "id": "java",
       "label": "Java",
       "group": "lang",
-      "count": 264,
+      "count": 262,
       "entryCount": 33,
       "levels": {
-        "senior": 100,
+        "senior": 99,
         "lead": 2,
         "staff": 39,
         "intern": 2,
-        "manager": 25,
+        "manager": 24,
         "principal": 57,
         "mid": 15,
         "junior": 15,
@@ -668,7 +668,7 @@
         "new_grad": 1
       },
       "families": {
-        "engineering": 253,
+        "engineering": 251,
         "sales": 8,
         "other": 1,
         "support": 1
@@ -695,11 +695,11 @@
       "id": "golang",
       "label": "Go",
       "group": "lang",
-      "count": 262,
+      "count": 261,
       "entryCount": 43,
       "levels": {
         "manager": 39,
-        "staff": 44,
+        "staff": 43,
         "senior": 78,
         "lead": 5,
         "director": 3,
@@ -712,7 +712,7 @@
         "intern": 1
       },
       "families": {
-        "engineering": 221,
+        "engineering": 220,
         "sales": 21,
         "support": 8,
         "other": 6
@@ -739,10 +739,10 @@
       "id": "azure",
       "label": "Azure",
       "group": "infra",
-      "count": 256,
+      "count": 255,
       "entryCount": 46,
       "levels": {
-        "senior": 93,
+        "senior": 92,
         "staff": 27,
         "lead": 6,
         "new_grad": 2,
@@ -781,13 +781,13 @@
       "id": "javascript",
       "label": "JavaScript",
       "group": "lang",
-      "count": 228,
+      "count": 227,
       "entryCount": 40,
       "levels": {
         "staff": 61,
         "junior": 14,
         "intern": 4,
-        "senior": 71,
+        "senior": 70,
         "mid": 20,
         "lead": 6,
         "new_grad": 2,
@@ -797,7 +797,7 @@
         "director": 3
       },
       "families": {
-        "engineering": 180,
+        "engineering": 179,
         "sales": 17,
         "design": 8,
         "support": 7
@@ -821,58 +821,16 @@
       ]
     },
     {
-      "id": "llm",
-      "label": "LLM",
-      "group": "ai",
-      "count": 224,
-      "entryCount": 37,
-      "levels": {
-        "manager": 36,
-        "senior": 65,
-        "director": 16,
-        "mid": 15,
-        "staff": 19,
-        "lead": 3,
-        "junior": 14,
-        "principal": 13,
-        "unknown": 35,
-        "intern": 8
-      },
-      "families": {
-        "engineering": 140,
-        "sales": 21,
-        "data": 14,
-        "other": 10
-      },
-      "samples": [
-        {
-          "title": "AI Support Operations Manager",
-          "company": "15Five",
-          "url": "https://jobs.lever.co/15five/ea036e92-ddfa-437a-834e-b4b82286dbac"
-        },
-        {
-          "title": "Professional Services Manager",
-          "company": "15Five",
-          "url": "https://jobs.lever.co/15five/37e4a1b7-c3d5-41c6-92b8-cfa07e75a118"
-        },
-        {
-          "title": "Senior AI Platform Engineer",
-          "company": "15Five",
-          "url": "https://jobs.lever.co/15five/518f81ae-167b-4239-ba64-6bc9e91e6666"
-        }
-      ]
-    },
-    {
       "id": "docker",
       "label": "Docker",
       "group": "infra",
-      "count": 223,
+      "count": 222,
       "entryCount": 27,
       "levels": {
         "senior": 65,
         "lead": 2,
         "staff": 36,
-        "manager": 33,
+        "manager": 32,
         "principal": 13,
         "junior": 7,
         "unknown": 43,
@@ -881,7 +839,7 @@
         "new_grad": 3
       },
       "families": {
-        "engineering": 164,
+        "engineering": 163,
         "sales": 26,
         "support": 18,
         "finance": 5
@@ -905,46 +863,44 @@
       ]
     },
     {
-      "id": "react",
-      "label": "React",
-      "group": "frontend",
-      "count": 201,
-      "entryCount": 43,
+      "id": "llm",
+      "label": "LLM",
+      "group": "ai",
+      "count": 217,
+      "entryCount": 37,
       "levels": {
-        "senior": 55,
-        "staff": 38,
-        "intern": 2,
-        "mid": 24,
-        "unknown": 24,
-        "lead": 7,
-        "manager": 17,
-        "principal": 11,
-        "junior": 15,
-        "director": 4,
-        "new_grad": 2,
-        "executive": 2
+        "manager": 31,
+        "senior": 64,
+        "director": 16,
+        "mid": 15,
+        "staff": 18,
+        "lead": 3,
+        "junior": 14,
+        "principal": 13,
+        "unknown": 35,
+        "intern": 8
       },
       "families": {
-        "engineering": 169,
-        "design": 11,
-        "finance": 10,
-        "sales": 4
+        "engineering": 133,
+        "sales": 21,
+        "data": 14,
+        "other": 10
       },
       "samples": [
         {
-          "title": "Senior Developer, Customer-Facing R&D (Apono)",
-          "company": "1Password",
-          "url": "https://jobs.ashbyhq.com/1password/db80d7f9-6359-44e3-ab63-ab37b647f029"
+          "title": "AI Support Operations Manager",
+          "company": "15Five",
+          "url": "https://jobs.lever.co/15five/ea036e92-ddfa-437a-834e-b4b82286dbac"
         },
         {
-          "title": "Staff Demo Engineer",
-          "company": "1Password",
-          "url": "https://jobs.ashbyhq.com/1password/a8f6ec2c-ca75-42a0-9708-f7bd74ff6671"
+          "title": "Professional Services Manager",
+          "company": "15Five",
+          "url": "https://jobs.lever.co/15five/37e4a1b7-c3d5-41c6-92b8-cfa07e75a118"
         },
         {
-          "title": "Senior Developer, Enterprise Tenants and Policies",
-          "company": "1Password",
-          "url": "https://jobs.ashbyhq.com/1password/46c7281c-2514-43f4-bcc2-1586d13a3ab2"
+          "title": "Senior AI Platform Engineer",
+          "company": "15Five",
+          "url": "https://jobs.lever.co/15five/518f81ae-167b-4239-ba64-6bc9e91e6666"
         }
       ]
     },
@@ -1030,26 +986,112 @@
       ]
     },
     {
+      "id": "react",
+      "label": "React",
+      "group": "frontend",
+      "count": 193,
+      "entryCount": 43,
+      "levels": {
+        "senior": 52,
+        "staff": 38,
+        "intern": 2,
+        "mid": 24,
+        "unknown": 24,
+        "lead": 7,
+        "manager": 12,
+        "principal": 11,
+        "junior": 15,
+        "director": 4,
+        "new_grad": 2,
+        "executive": 2
+      },
+      "families": {
+        "engineering": 161,
+        "design": 11,
+        "finance": 10,
+        "sales": 4
+      },
+      "samples": [
+        {
+          "title": "Senior Developer, Customer-Facing R&D (Apono)",
+          "company": "1Password",
+          "url": "https://jobs.ashbyhq.com/1password/db80d7f9-6359-44e3-ab63-ab37b647f029"
+        },
+        {
+          "title": "Staff Demo Engineer",
+          "company": "1Password",
+          "url": "https://jobs.ashbyhq.com/1password/a8f6ec2c-ca75-42a0-9708-f7bd74ff6671"
+        },
+        {
+          "title": "Senior Developer, Enterprise Tenants and Policies",
+          "company": "1Password",
+          "url": "https://jobs.ashbyhq.com/1password/46c7281c-2514-43f4-bcc2-1586d13a3ab2"
+        }
+      ]
+    },
+    {
+      "id": "agile",
+      "label": "Agile/Scrum",
+      "group": "practice",
+      "count": 189,
+      "entryCount": 9,
+      "levels": {
+        "manager": 63,
+        "senior": 49,
+        "mid": 5,
+        "unknown": 27,
+        "director": 6,
+        "lead": 3,
+        "principal": 6,
+        "staff": 26,
+        "junior": 3,
+        "intern": 1
+      },
+      "families": {
+        "engineering": 103,
+        "sales": 17,
+        "product": 12,
+        "support": 10
+      },
+      "samples": [
+        {
+          "title": "Technical Product Manager (Apono)",
+          "company": "1Password",
+          "url": "https://jobs.ashbyhq.com/1password/3aad3321-a5fc-48bd-9634-d4c03aa7f173"
+        },
+        {
+          "title": "Senior Software Engineer, Fullstack (International Accelerator)",
+          "company": "Affirm",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8200178003"
+        },
+        {
+          "title": "Senior Software Engineer, Fullstack (International Accelerator)",
+          "company": "Affirm",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8200180003"
+        }
+      ]
+    },
+    {
       "id": "typescript",
       "label": "TypeScript",
       "group": "lang",
-      "count": 197,
+      "count": 189,
       "entryCount": 29,
       "levels": {
         "staff": 34,
-        "senior": 75,
+        "senior": 73,
         "lead": 2,
         "junior": 11,
         "new_grad": 2,
         "mid": 14,
-        "manager": 14,
+        "manager": 8,
         "principal": 13,
         "intern": 2,
         "unknown": 26,
         "director": 4
       },
       "families": {
-        "engineering": 177,
+        "engineering": 169,
         "design": 7,
         "sales": 5,
         "marketing": 2
@@ -1073,58 +1115,16 @@
       ]
     },
     {
-      "id": "agile",
-      "label": "Agile/Scrum",
-      "group": "practice",
-      "count": 194,
-      "entryCount": 9,
-      "levels": {
-        "manager": 65,
-        "senior": 51,
-        "mid": 5,
-        "unknown": 27,
-        "director": 7,
-        "lead": 3,
-        "principal": 6,
-        "staff": 26,
-        "junior": 3,
-        "intern": 1
-      },
-      "families": {
-        "engineering": 106,
-        "sales": 18,
-        "product": 13,
-        "support": 10
-      },
-      "samples": [
-        {
-          "title": "Technical Product Manager (Apono)",
-          "company": "1Password",
-          "url": "https://jobs.ashbyhq.com/1password/3aad3321-a5fc-48bd-9634-d4c03aa7f173"
-        },
-        {
-          "title": "Senior Software Engineer, Fullstack (International Accelerator)",
-          "company": "Affirm",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/8200178003"
-        },
-        {
-          "title": "Senior Software Engineer, Fullstack (International Accelerator)",
-          "company": "Affirm",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/8200180003"
-        }
-      ]
-    },
-    {
       "id": "cpp",
       "label": "C++",
       "group": "lang",
-      "count": 172,
+      "count": 171,
       "entryCount": 16,
       "levels": {
         "staff": 44,
         "intern": 4,
         "principal": 12,
-        "senior": 57,
+        "senior": 56,
         "junior": 5,
         "unknown": 30,
         "mid": 5,
@@ -1134,7 +1134,7 @@
         "new_grad": 2
       },
       "families": {
-        "engineering": 162,
+        "engineering": 161,
         "support": 8,
         "data": 2
       },
@@ -1160,20 +1160,20 @@
       "id": "nodejs",
       "label": "Node.js",
       "group": "backend",
-      "count": 166,
+      "count": 159,
       "entryCount": 33,
       "levels": {
         "staff": 13,
-        "senior": 60,
+        "senior": 58,
         "lead": 3,
         "mid": 11,
-        "manager": 12,
+        "manager": 7,
         "principal": 10,
         "junior": 22,
         "unknown": 35
       },
       "families": {
-        "engineering": 149,
+        "engineering": 142,
         "sales": 11,
         "finance": 3,
         "marketing": 3
@@ -1277,10 +1277,10 @@
       "id": "git",
       "label": "Git",
       "group": "practice",
-      "count": 121,
+      "count": 120,
       "entryCount": 17,
       "levels": {
-        "senior": 33,
+        "senior": 32,
         "principal": 2,
         "staff": 18,
         "mid": 6,
@@ -1291,7 +1291,7 @@
         "manager": 4
       },
       "families": {
-        "engineering": 59,
+        "engineering": 58,
         "sales": 26,
         "support": 16,
         "other": 12
@@ -1318,7 +1318,7 @@
       "id": "blockchain",
       "label": "Blockchain",
       "group": "domain",
-      "count": 117,
+      "count": 118,
       "entryCount": 19,
       "levels": {
         "senior": 22,
@@ -1326,7 +1326,7 @@
         "mid": 14,
         "unknown": 24,
         "junior": 4,
-        "manager": 24,
+        "manager": 25,
         "director": 15,
         "lead": 5,
         "executive": 1,
@@ -1334,7 +1334,7 @@
       },
       "families": {
         "sales": 47,
-        "engineering": 27,
+        "engineering": 28,
         "product": 12,
         "data": 9
       },
@@ -1360,11 +1360,11 @@
       "id": "rust",
       "label": "Rust",
       "group": "lang",
-      "count": 113,
+      "count": 112,
       "entryCount": 12,
       "levels": {
         "senior": 30,
-        "staff": 26,
+        "staff": 25,
         "junior": 5,
         "unknown": 23,
         "intern": 1,
@@ -1375,7 +1375,7 @@
         "mid": 6
       },
       "families": {
-        "engineering": 111,
+        "engineering": 110,
         "data": 2
       },
       "samples": [
@@ -1441,7 +1441,7 @@
       "id": "ruby",
       "label": "Ruby",
       "group": "lang",
-      "count": 107,
+      "count": 106,
       "entryCount": 23,
       "levels": {
         "junior": 8,
@@ -1450,13 +1450,13 @@
         "mid": 13,
         "senior": 21,
         "unknown": 27,
-        "staff": 15,
+        "staff": 14,
         "principal": 3,
         "lead": 1,
         "intern": 2
       },
       "families": {
-        "engineering": 76,
+        "engineering": 75,
         "sales": 17,
         "support": 9,
         "other": 2
@@ -1727,7 +1727,7 @@
       "id": "a11y",
       "label": "Accessibility",
       "group": "practice",
-      "count": 77,
+      "count": 76,
       "entryCount": 7,
       "levels": {
         "manager": 11,
@@ -1735,13 +1735,13 @@
         "lead": 11,
         "unknown": 9,
         "principal": 2,
-        "senior": 22,
+        "senior": 21,
         "staff": 12,
         "director": 3,
         "mid": 2
       },
       "families": {
-        "engineering": 43,
+        "engineering": 42,
         "design": 10,
         "sales": 5,
         "operations": 4
@@ -2129,87 +2129,6 @@
       ]
     },
     {
-      "id": "spark",
-      "label": "Spark",
-      "group": "data",
-      "count": 48,
-      "entryCount": 9,
-      "levels": {
-        "junior": 5,
-        "senior": 13,
-        "mid": 4,
-        "staff": 13,
-        "manager": 6,
-        "unknown": 5,
-        "lead": 1,
-        "director": 1
-      },
-      "families": {
-        "engineering": 41,
-        "finance": 3,
-        "data": 3,
-        "marketing": 1
-      },
-      "samples": [
-        {
-          "title": "Machine Learning Engineer II (ROA + LTV ML)",
-          "company": "Affirm",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/8033261003"
-        },
-        {
-          "title": "Senior Machine Learning Engineer (Fraud)",
-          "company": "Affirm",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/7806920003"
-        },
-        {
-          "title": "Senior Software Engineer, Backend (Batch Infra)",
-          "company": "Affirm",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/7785812003"
-        }
-      ]
-    },
-    {
-      "id": "airflow",
-      "label": "Airflow",
-      "group": "data",
-      "count": 47,
-      "entryCount": 6,
-      "levels": {
-        "senior": 21,
-        "mid": 4,
-        "staff": 12,
-        "principal": 1,
-        "manager": 3,
-        "unknown": 2,
-        "director": 1,
-        "lead": 1,
-        "junior": 2
-      },
-      "families": {
-        "engineering": 38,
-        "data": 5,
-        "finance": 2,
-        "marketing": 1
-      },
-      "samples": [
-        {
-          "title": "Senior Machine Learning Engineer (Fraud)",
-          "company": "Affirm",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/7806920003"
-        },
-        {
-          "title": "Senior Software Engineer, Backend (Batch Infra)",
-          "company": "Affirm",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/7785812003"
-        },
-        {
-          "title": "Senior Software Engineer, Backend (Batch Infra)",
-          "company": "Affirm",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/7785814003"
-        }
-      ]
-    },
-    {
       "id": "ansible",
       "label": "Ansible",
       "group": "infra",
@@ -2247,13 +2166,94 @@
       ]
     },
     {
+      "id": "spark",
+      "label": "Spark",
+      "group": "data",
+      "count": 44,
+      "entryCount": 9,
+      "levels": {
+        "junior": 5,
+        "senior": 13,
+        "mid": 4,
+        "staff": 9,
+        "manager": 6,
+        "unknown": 5,
+        "lead": 1,
+        "director": 1
+      },
+      "families": {
+        "engineering": 37,
+        "finance": 3,
+        "data": 3,
+        "marketing": 1
+      },
+      "samples": [
+        {
+          "title": "Machine Learning Engineer II (ROA + LTV ML)",
+          "company": "Affirm",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8033261003"
+        },
+        {
+          "title": "Senior Machine Learning Engineer (Fraud)",
+          "company": "Affirm",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/7806920003"
+        },
+        {
+          "title": "Senior Software Engineer, Backend (Batch Infra)",
+          "company": "Affirm",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/7785812003"
+        }
+      ]
+    },
+    {
+      "id": "airflow",
+      "label": "Airflow",
+      "group": "data",
+      "count": 43,
+      "entryCount": 6,
+      "levels": {
+        "senior": 21,
+        "mid": 4,
+        "staff": 8,
+        "principal": 1,
+        "manager": 3,
+        "unknown": 2,
+        "director": 1,
+        "lead": 1,
+        "junior": 2
+      },
+      "families": {
+        "engineering": 34,
+        "data": 5,
+        "finance": 2,
+        "marketing": 1
+      },
+      "samples": [
+        {
+          "title": "Senior Machine Learning Engineer (Fraud)",
+          "company": "Affirm",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/7806920003"
+        },
+        {
+          "title": "Senior Software Engineer, Backend (Batch Infra)",
+          "company": "Affirm",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/7785812003"
+        },
+        {
+          "title": "Senior Software Engineer, Backend (Batch Infra)",
+          "company": "Affirm",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/7785814003"
+        }
+      ]
+    },
+    {
       "id": "grpc",
       "label": "gRPC",
       "group": "backend",
-      "count": 43,
+      "count": 42,
       "entryCount": 14,
       "levels": {
-        "manager": 3,
+        "manager": 2,
         "principal": 2,
         "senior": 9,
         "junior": 6,
@@ -2262,7 +2262,7 @@
         "mid": 8
       },
       "families": {
-        "engineering": 36,
+        "engineering": 35,
         "finance": 4,
         "design": 2,
         "support": 1
@@ -2626,41 +2626,6 @@
       ]
     },
     {
-      "id": "spring",
-      "label": "Spring",
-      "group": "backend",
-      "count": 23,
-      "entryCount": 5,
-      "levels": {
-        "principal": 2,
-        "senior": 5,
-        "mid": 1,
-        "staff": 11,
-        "intern": 4
-      },
-      "families": {
-        "engineering": 21,
-        "data": 2
-      },
-      "samples": [
-        {
-          "title": "Principal Software Engineer",
-          "company": "Auth0",
-          "url": "https://okta.com/company/careers/job-listing?gh_jid=7696955"
-        },
-        {
-          "title": "Senior Fullstack Engineer (Java + React.js)",
-          "company": "Auth0",
-          "url": "https://okta.com/company/careers/job-listing?gh_jid=8185311"
-        },
-        {
-          "title": "Senior Software Engineer",
-          "company": "Auth0",
-          "url": "https://okta.com/company/careers/job-listing?gh_jid=7892783"
-        }
-      ]
-    },
-    {
       "id": "django",
       "label": "Django",
       "group": "backend",
@@ -2696,6 +2661,41 @@
           "title": "Software Engineer Instructor",
           "company": "General Assembly",
           "url": "https://job-boards.greenhouse.io/generalassembly/jobs/4414701"
+        }
+      ]
+    },
+    {
+      "id": "spring",
+      "label": "Spring",
+      "group": "backend",
+      "count": 22,
+      "entryCount": 5,
+      "levels": {
+        "principal": 2,
+        "senior": 4,
+        "mid": 1,
+        "staff": 11,
+        "intern": 4
+      },
+      "families": {
+        "engineering": 20,
+        "data": 2
+      },
+      "samples": [
+        {
+          "title": "Principal Software Engineer",
+          "company": "Auth0",
+          "url": "https://okta.com/company/careers/job-listing?gh_jid=7696955"
+        },
+        {
+          "title": "Senior Fullstack Engineer (Java + React.js)",
+          "company": "Auth0",
+          "url": "https://okta.com/company/careers/job-listing?gh_jid=8185311"
+        },
+        {
+          "title": "Senior Software Engineer - Authentication",
+          "company": "Auth0",
+          "url": "https://okta.com/company/careers/job-listing?gh_jid=8443723"
         }
       ]
     },
@@ -2915,15 +2915,15 @@
       "id": "fastapi",
       "label": "FastAPI",
       "group": "backend",
-      "count": 7,
+      "count": 6,
       "entryCount": 0,
       "levels": {
         "staff": 1,
-        "senior": 4,
+        "senior": 3,
         "unknown": 2
       },
       "families": {
-        "engineering": 7
+        "engineering": 6
       },
       "samples": [
         {
@@ -3078,82 +3078,82 @@
     {
       "id": "engineering",
       "label": "Kỹ thuật phần mềm",
-      "count": 1600,
+      "count": 1588,
       "companies": 56,
       "levels": {
         "intern": 22,
         "new_grad": 3,
         "junior": 78,
         "mid": 81,
-        "senior": 455,
-        "staff": 250,
+        "senior": 453,
+        "staff": 245,
         "principal": 132,
         "lead": 149,
-        "manager": 218,
+        "manager": 214,
         "director": 29,
         "executive": 3,
-        "unknown": 180
+        "unknown": 179
       },
       "topSkills": [
         {
           "id": "security",
           "label": "Security",
           "group": "practice",
-          "count": 793
+          "count": 788
         },
         {
           "id": "observability",
           "label": "Observability",
           "group": "infra",
-          "count": 750
+          "count": 744
         },
         {
           "id": "async",
           "label": "Làm việc async",
           "group": "soft",
-          "count": 529
-        },
-        {
-          "id": "python",
-          "label": "Python",
-          "group": "lang",
-          "count": 527
+          "count": 523
         },
         {
           "id": "testing",
           "label": "Testing/TDD",
           "group": "practice",
-          "count": 515
+          "count": 520
+        },
+        {
+          "id": "python",
+          "label": "Python",
+          "group": "lang",
+          "count": 520
         },
         {
           "id": "english",
           "label": "Giao tiếp tiếng Anh",
           "group": "soft",
-          "count": 447
+          "count": 445
         },
         {
           "id": "kubernetes",
           "label": "Kubernetes",
           "group": "infra",
-          "count": 396
+          "count": 394
         },
         {
           "id": "aws",
           "label": "AWS",
           "group": "infra",
-          "count": 396
+          "count": 392
         },
         {
           "id": "cicd",
           "label": "CI/CD",
           "group": "infra",
-          "count": 347
+          "count": 349
         },
         {
           "id": "java",
           "label": "Java",
           "group": "lang",
-          "count": 253
+          "count": 251
         },
         {
           "id": "linux",
@@ -3165,27 +3165,27 @@
           "id": "elastic",
           "label": "Elasticsearch",
           "group": "data",
-          "count": 237
+          "count": 231
         }
       ]
     },
     {
       "id": "sales",
       "label": "Kinh doanh",
-      "count": 1064,
+      "count": 1056,
       "companies": 51,
       "levels": {
         "new_grad": 42,
         "junior": 99,
-        "mid": 193,
-        "senior": 156,
+        "mid": 192,
+        "senior": 154,
         "staff": 31,
         "principal": 4,
         "lead": 22,
-        "manager": 188,
+        "manager": 185,
         "director": 97,
         "executive": 10,
-        "unknown": 222
+        "unknown": 220
       },
       "topSkills": [
         {
@@ -3198,13 +3198,13 @@
           "id": "security",
           "label": "Security",
           "group": "practice",
-          "count": 224
+          "count": 221
         },
         {
           "id": "english",
           "label": "Giao tiếp tiếng Anh",
           "group": "soft",
-          "count": 159
+          "count": 158
         },
         {
           "id": "async",
@@ -3216,7 +3216,7 @@
           "id": "ownership",
           "label": "Ownership/viết tài liệu",
           "group": "soft",
-          "count": 103
+          "count": 102
         },
         {
           "id": "elastic",
@@ -3252,7 +3252,7 @@
           "id": "ml",
           "label": "Machine Learning",
           "group": "ai",
-          "count": 53
+          "count": 49
         },
         {
           "id": "blockchain",
@@ -3265,7 +3265,7 @@
     {
       "id": "other",
       "label": "Khác",
-      "count": 364,
+      "count": 365,
       "companies": 37,
       "levels": {
         "intern": 24,
@@ -3279,7 +3279,7 @@
         "manager": 86,
         "director": 61,
         "executive": 9,
-        "unknown": 71
+        "unknown": 72
       },
       "topSkills": [
         {
@@ -3322,7 +3322,7 @@
           "id": "testing",
           "label": "Testing/TDD",
           "group": "practice",
-          "count": 22
+          "count": 23
         },
         {
           "id": "elastic",
@@ -3451,7 +3451,7 @@
     {
       "id": "support",
       "label": "Hỗ trợ khách hàng",
-      "count": 146,
+      "count": 147,
       "companies": 26,
       "levels": {
         "new_grad": 3,
@@ -3461,7 +3461,7 @@
         "staff": 2,
         "principal": 1,
         "lead": 1,
-        "manager": 64,
+        "manager": 65,
         "director": 6,
         "unknown": 32
       },
@@ -3470,7 +3470,7 @@
           "id": "english",
           "label": "Giao tiếp tiếng Anh",
           "group": "soft",
-          "count": 45
+          "count": 46
         },
         {
           "id": "linux",
@@ -3543,18 +3543,18 @@
     {
       "id": "finance",
       "label": "Tài chính",
-      "count": 130,
-      "companies": 26,
+      "count": 129,
+      "companies": 27,
       "levels": {
         "intern": 1,
         "new_grad": 1,
         "junior": 9,
-        "mid": 9,
-        "senior": 29,
+        "mid": 8,
+        "senior": 28,
         "staff": 15,
         "principal": 1,
         "lead": 11,
-        "manager": 29,
+        "manager": 30,
         "director": 10,
         "executive": 1,
         "unknown": 14
@@ -3564,7 +3564,7 @@
           "id": "async",
           "label": "Làm việc async",
           "group": "soft",
-          "count": 34
+          "count": 35
         },
         {
           "id": "python",
@@ -3576,7 +3576,7 @@
           "id": "sql",
           "label": "SQL",
           "group": "lang",
-          "count": 25
+          "count": 26
         },
         {
           "id": "ownership",
@@ -3588,7 +3588,7 @@
           "id": "aws",
           "label": "AWS",
           "group": "infra",
-          "count": 21
+          "count": 20
         },
         {
           "id": "observability",
@@ -3600,12 +3600,6 @@
           "id": "kotlin",
           "label": "Kotlin",
           "group": "lang",
-          "count": 16
-        },
-        {
-          "id": "security",
-          "label": "Security",
-          "group": "practice",
           "count": 16
         },
         {
@@ -3621,15 +3615,21 @@
           "count": 15
         },
         {
-          "id": "english",
-          "label": "Giao tiếp tiếng Anh",
-          "group": "soft",
-          "count": 13
+          "id": "security",
+          "label": "Security",
+          "group": "practice",
+          "count": 15
         },
         {
           "id": "tableau",
           "label": "Tableau",
           "group": "data",
+          "count": 12
+        },
+        {
+          "id": "english",
+          "label": "Giao tiếp tiếng Anh",
+          "group": "soft",
           "count": 12
         }
       ]
@@ -3823,20 +3823,20 @@
     {
       "id": "product",
       "label": "Sản phẩm",
-      "count": 104,
+      "count": 103,
       "companies": 33,
       "levels": {
         "junior": 2,
         "lead": 3,
         "manager": 96,
-        "director": 3
+        "director": 2
       },
       "topSkills": [
         {
           "id": "security",
           "label": "Security",
           "group": "practice",
-          "count": 43
+          "count": 42
         },
         {
           "id": "observability",
@@ -3857,15 +3857,15 @@
           "count": 14
         },
         {
-          "id": "agile",
-          "label": "Agile/Scrum",
-          "group": "practice",
-          "count": 13
-        },
-        {
           "id": "kubernetes",
           "label": "Kubernetes",
           "group": "infra",
+          "count": 12
+        },
+        {
+          "id": "agile",
+          "label": "Agile/Scrum",
+          "group": "practice",
           "count": 12
         },
         {
@@ -4543,7 +4543,7 @@
           "id": "testing",
           "label": "Testing/TDD",
           "group": "practice",
-          "count": 35
+          "count": 36
         },
         {
           "id": "ownership",
@@ -4592,7 +4592,7 @@
     {
       "id": "mid",
       "label": "Mid-level",
-      "count": 337,
+      "count": 335,
       "companies": 32,
       "topSkills": [
         {
@@ -4635,19 +4635,19 @@
           "id": "english",
           "label": "Giao tiếp tiếng Anh",
           "group": "soft",
-          "count": 40
+          "count": 39
+        },
+        {
+          "id": "testing",
+          "label": "Testing/TDD",
+          "group": "practice",
+          "count": 39
         },
         {
           "id": "gcp",
           "label": "Google Cloud",
           "group": "infra",
           "count": 33
-        },
-        {
-          "id": "testing",
-          "label": "Testing/TDD",
-          "group": "practice",
-          "count": 32
         },
         {
           "id": "sql",
@@ -4672,20 +4672,20 @@
     {
       "id": "senior",
       "label": "Senior",
-      "count": 786,
+      "count": 781,
       "companies": 54,
       "topSkills": [
         {
           "id": "security",
           "label": "Security",
           "group": "practice",
-          "count": 302
+          "count": 301
         },
         {
           "id": "observability",
           "label": "Observability",
           "group": "infra",
-          "count": 258
+          "count": 257
         },
         {
           "id": "async",
@@ -4697,13 +4697,7 @@
           "id": "python",
           "label": "Python",
           "group": "lang",
-          "count": 225
-        },
-        {
-          "id": "aws",
-          "label": "AWS",
-          "group": "infra",
-          "count": 183
+          "count": 223
         },
         {
           "id": "kubernetes",
@@ -4712,10 +4706,16 @@
           "count": 183
         },
         {
+          "id": "aws",
+          "label": "AWS",
+          "group": "infra",
+          "count": 182
+        },
+        {
           "id": "cicd",
           "label": "CI/CD",
           "group": "infra",
-          "count": 147
+          "count": 149
         },
         {
           "id": "testing",
@@ -4727,19 +4727,19 @@
           "id": "ownership",
           "label": "Ownership/viết tài liệu",
           "group": "soft",
-          "count": 126
-        },
-        {
-          "id": "english",
-          "label": "Giao tiếp tiếng Anh",
-          "group": "soft",
-          "count": 123
+          "count": 125
         },
         {
           "id": "elastic",
           "label": "Elasticsearch",
           "group": "data",
-          "count": 122
+          "count": 121
+        },
+        {
+          "id": "english",
+          "label": "Giao tiếp tiếng Anh",
+          "group": "soft",
+          "count": 121
         },
         {
           "id": "sql",
@@ -4752,14 +4752,14 @@
     {
       "id": "staff",
       "label": "Staff",
-      "count": 347,
+      "count": 342,
       "companies": 33,
       "topSkills": [
         {
           "id": "security",
           "label": "Security",
           "group": "practice",
-          "count": 133
+          "count": 132
         },
         {
           "id": "observability",
@@ -4771,7 +4771,7 @@
           "id": "aws",
           "label": "AWS",
           "group": "infra",
-          "count": 117
+          "count": 113
         },
         {
           "id": "testing",
@@ -4783,13 +4783,13 @@
           "id": "python",
           "label": "Python",
           "group": "lang",
-          "count": 93
+          "count": 89
         },
         {
           "id": "kubernetes",
           "label": "Kubernetes",
           "group": "infra",
-          "count": 89
+          "count": 88
         },
         {
           "id": "async",
@@ -4807,7 +4807,7 @@
           "id": "ml",
           "label": "Machine Learning",
           "group": "ai",
-          "count": 69
+          "count": 65
         },
         {
           "id": "javascript",
@@ -4875,7 +4875,7 @@
           "id": "testing",
           "label": "Testing/TDD",
           "group": "practice",
-          "count": 40
+          "count": 43
         },
         {
           "id": "ownership",
@@ -4937,7 +4937,7 @@
           "id": "testing",
           "label": "Testing/TDD",
           "group": "practice",
-          "count": 68
+          "count": 69
         },
         {
           "id": "async",
@@ -4992,44 +4992,44 @@
     {
       "id": "manager",
       "label": "Manager",
-      "count": 850,
+      "count": 845,
       "companies": 56,
       "topSkills": [
         {
           "id": "observability",
           "label": "Observability",
           "group": "infra",
-          "count": 273
+          "count": 268
         },
         {
           "id": "security",
           "label": "Security",
           "group": "practice",
-          "count": 255
+          "count": 250
         },
         {
           "id": "english",
           "label": "Giao tiếp tiếng Anh",
           "group": "soft",
-          "count": 214
+          "count": 215
         },
         {
           "id": "async",
           "label": "Làm việc async",
           "group": "soft",
-          "count": 157
+          "count": 152
         },
         {
           "id": "testing",
           "label": "Testing/TDD",
           "group": "practice",
-          "count": 144
+          "count": 147
         },
         {
           "id": "kubernetes",
           "label": "Kubernetes",
           "group": "infra",
-          "count": 86
+          "count": 85
         },
         {
           "id": "linux",
@@ -5041,19 +5041,19 @@
           "id": "python",
           "label": "Python",
           "group": "lang",
-          "count": 72
+          "count": 71
         },
         {
           "id": "ml",
           "label": "Machine Learning",
           "group": "ai",
-          "count": 68
+          "count": 67
         },
         {
           "id": "agile",
           "label": "Agile/Scrum",
           "group": "practice",
-          "count": 65
+          "count": 63
         },
         {
           "id": "aws",
@@ -5062,30 +5062,30 @@
           "count": 62
         },
         {
-          "id": "elastic",
-          "label": "Elasticsearch",
-          "group": "data",
-          "count": 48
+          "id": "gcp",
+          "label": "Google Cloud",
+          "group": "infra",
+          "count": 47
         }
       ]
     },
     {
       "id": "director",
       "label": "Director",
-      "count": 276,
+      "count": 275,
       "companies": 35,
       "topSkills": [
-        {
-          "id": "security",
-          "label": "Security",
-          "group": "practice",
-          "count": 60
-        },
         {
           "id": "english",
           "label": "Giao tiếp tiếng Anh",
           "group": "soft",
           "count": 60
+        },
+        {
+          "id": "security",
+          "label": "Security",
+          "group": "practice",
+          "count": 59
         },
         {
           "id": "observability",
@@ -5232,14 +5232,14 @@
     {
       "id": "unknown",
       "label": "Chưa rõ",
-      "count": 643,
+      "count": 641,
       "companies": 53,
       "topSkills": [
         {
           "id": "english",
           "label": "Giao tiếp tiếng Anh",
           "group": "soft",
-          "count": 218
+          "count": 217
         },
         {
           "id": "async",
@@ -5251,7 +5251,7 @@
           "id": "security",
           "label": "Security",
           "group": "practice",
-          "count": 134
+          "count": 132
         },
         {
           "id": "python",
@@ -5281,13 +5281,13 @@
           "id": "testing",
           "label": "Testing/TDD",
           "group": "practice",
-          "count": 67
+          "count": 69
         },
         {
           "id": "cicd",
           "label": "CI/CD",
           "group": "infra",
-          "count": 58
+          "count": 60
         },
         {
           "id": "docker",
@@ -5313,13 +5313,13 @@
   "groups": [
     {
       "id": "infra",
-      "count": 4209,
+      "count": 4203,
       "skills": 11,
-      "entry": 592
+      "entry": 596
     },
     {
       "id": "lang",
-      "count": 2718,
+      "count": 2696,
       "skills": 18,
       "entry": 472
     },
@@ -5327,35 +5327,35 @@
       "id": "practice",
       "count": 2274,
       "skills": 5,
-      "entry": 256
+      "entry": 264
     },
     {
       "id": "soft",
-      "count": 2251,
+      "count": 2243,
       "skills": 3,
-      "entry": 309
+      "entry": 308
     },
     {
       "id": "data",
-      "count": 1278,
+      "count": 1264,
       "skills": 13,
       "entry": 211
     },
     {
       "id": "ai",
-      "count": 714,
+      "count": 698,
       "skills": 7,
-      "entry": 123
+      "entry": 122
     },
     {
       "id": "backend",
-      "count": 488,
+      "count": 478,
       "skills": 9,
       "entry": 114
     },
     {
       "id": "frontend",
-      "count": 383,
+      "count": 375,
       "skills": 6,
       "entry": 92
     },
@@ -5367,7 +5367,7 @@
     },
     {
       "id": "domain",
-      "count": 117,
+      "count": 118,
       "skills": 1,
       "entry": 19
     },
