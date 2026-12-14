@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T09:25:24.494Z",
+  "generatedAt": "2026-12-14T09:49:14.009Z",
   "source": {
     "id": "mit-ocw",
     "name": "MIT OpenCourseWare",
@@ -32,7 +32,7 @@
     "pdf": 3319,
     "slides": 2,
     "bytes": 2203104000,
-    "verified": 56,
+    "verified": 79,
     "dropped": 0,
     "kinds": {
       "notes": 2421,
@@ -736,8 +736,8 @@
       },
       "totalDocuments": 82,
       "truncated": true,
-      "verifiedCount": 0,
-      "checkedCount": 0,
+      "verifiedCount": 23,
+      "checkedCount": 23,
       "documents": [
         {
           "title": "CLecture 2 Notes, Handwritten",
@@ -748,9 +748,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 608000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/clecture-2-notes-handwritten",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-14T09:49:14.009Z"
         },
         {
           "title": "Lecture 1 Notes",
@@ -761,9 +761,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 205000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-1-notes",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-14T09:49:14.009Z"
         },
         {
           "title": "Lecture 1 Notes, Handwritten",
@@ -774,9 +774,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 671000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-1-notes-handwritten",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-14T09:49:14.009Z"
         },
         {
           "title": "Lecture 10 Notes",
@@ -787,9 +787,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 123000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-10-notes",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-14T09:49:14.009Z"
         },
         {
           "title": "Lecture 10 Notes, Handwritten",
@@ -800,9 +800,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 628000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-10-notes-handwritten",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-14T09:49:14.009Z"
         },
         {
           "title": "Lecture 11 Notes",
@@ -813,9 +813,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 144000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-11-notes",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-14T09:49:14.009Z"
         },
         {
           "title": "Lecture 11 Notes, Handwritten",
@@ -826,9 +826,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 6000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-11-notes-handwritten",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-14T09:49:14.009Z"
         },
         {
           "title": "Lecture 12 Notes",
@@ -839,9 +839,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 133000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-12-notes",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-14T09:49:14.009Z"
         },
         {
           "title": "Lecture 12 Notes, Handwritten",
@@ -852,9 +852,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 5000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-12-notes-handwritten",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-14T09:49:14.009Z"
         },
         {
           "title": "Lecture 13 Notes",
@@ -865,9 +865,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 839000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-13-notes",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-14T09:49:14.009Z"
         },
         {
           "title": "Lecture 14A Notes",
@@ -878,9 +878,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 247000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-14a-notes",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-14T09:49:14.009Z"
         },
         {
           "title": "Lecture 14B Notes",
@@ -891,9 +891,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 125000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-14b-notes",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-14T09:49:14.009Z"
         },
         {
           "title": "Lecture 15 Notes",
@@ -904,9 +904,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 141000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-15-notes",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-14T09:49:14.009Z"
         },
         {
           "title": "Lecture 15 Notes, Handwritten",
@@ -917,9 +917,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 658000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-15-notes-handwritten",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-14T09:49:14.009Z"
         },
         {
           "title": "Lecture 16 Notes",
@@ -930,9 +930,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 199000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-16-notes",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-14T09:49:14.009Z"
         },
         {
           "title": "Lecture 16 Notes, Handwritten",
@@ -943,9 +943,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 8000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-16-notes-handwritten",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-14T09:49:14.009Z"
         },
         {
           "title": "Lecture 17 Notes",
@@ -956,9 +956,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 150000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-17-notes",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-14T09:49:14.009Z"
         },
         {
           "title": "Lecture 17 Notes, Handwritten",
@@ -969,9 +969,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 683000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-17-notes-handwritten",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-14T09:49:14.009Z"
         },
         {
           "title": "Lecture 18 Notes",
@@ -982,9 +982,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 132000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-18-notes",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-14T09:49:14.009Z"
         },
         {
           "title": "Lecture 18 Notes, Handwritten",
@@ -995,9 +995,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 6000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-18-notes-handwritten",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-14T09:49:14.009Z"
         },
         {
           "title": "Lecture 19 Notes",
@@ -1008,9 +1008,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 900000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-19-notes",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-14T09:49:14.009Z"
         },
         {
           "title": "Lecture 2 Notes",
@@ -1021,9 +1021,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 130000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-2-notes",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-14T09:49:14.009Z"
         },
         {
           "title": "Lecture 20 Notes",
@@ -1034,9 +1034,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 991000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-20-notes",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-14T09:49:14.009Z"
         },
         {
           "title": "Lecture 21 Notes",

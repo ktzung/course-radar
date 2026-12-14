@@ -33,7 +33,7 @@
         "detected": true
       },
       "reason": "bảng greenhouse/aha đang trống",
-      "lastSeen": "2026-12-13T09:24:23.570Z"
+      "lastSeen": "2026-12-14T09:48:10.324Z"
     },
     {
       "id": "keepsafe",
@@ -45,7 +45,7 @@
         "detected": true
       },
       "reason": "bảng lever/keepsafe đang trống",
-      "lastSeen": "2026-12-13T09:24:23.570Z"
+      "lastSeen": "2026-12-14T09:48:10.324Z"
     },
     {
       "id": "mixmax",
@@ -57,7 +57,7 @@
         "detected": true
       },
       "reason": "bảng greenhouse/mixmax đang trống",
-      "lastSeen": "2026-12-13T09:24:23.570Z"
+      "lastSeen": "2026-12-14T09:48:10.324Z"
     },
     {
       "id": "signal",
@@ -69,7 +69,7 @@
         "detected": true
       },
       "reason": "bảng lever/signal đang trống",
-      "lastSeen": "2026-12-13T09:24:23.570Z"
+      "lastSeen": "2026-12-14T09:48:10.324Z"
     },
     {
       "id": "stackexchange",
@@ -81,7 +81,7 @@
         "detected": true
       },
       "reason": "bảng greenhouse/stackexchange đang trống",
-      "lastSeen": "2026-12-13T09:24:23.570Z"
+      "lastSeen": "2026-12-14T09:48:10.324Z"
     },
     {
       "id": "tribe",
@@ -93,7 +93,7 @@
         "detected": true
       },
       "reason": "bảng ashby/tribe-xyz đang trống",
-      "lastSeen": "2026-12-13T09:24:23.570Z"
+      "lastSeen": "2026-12-14T09:48:10.324Z"
     }
   ],
   "unverifiableList": [
@@ -1036,9 +1036,9 @@
     {
       "id": "serpapi",
       "name": "SerpApi",
-      "reason": "không đọc được bảng việc làm (greenhouse:serpapi·cache·lỗi, lever:serpapi·cache·lỗi, ashby:serpapi·cache·lỗi, greenhouse:team·cache·lỗi, lever:team·cache·lỗi, ashby:team·cache·lỗi)",
+      "reason": "trang tuyển dụng lỗi: http-406",
       "notes": "đã thử: greenhouse:serpapi·cache·lỗi, lever:serpapi·cache·lỗi, ashby:serpapi·cache·lỗi, greenhouse:team·cache·lỗi, lever:team·cache·lỗi, ashby:team·cache·lỗi",
-      "status": 200,
+      "status": 406,
       "finalHost": "serpapi.com"
     },
     {
