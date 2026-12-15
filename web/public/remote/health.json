@@ -1,6 +1,6 @@
 {
-  "hiring": 73,
-  "noRoles": 6,
+  "hiring": 72,
+  "noRoles": 7,
   "unverifiable": 151,
   "deadOrRenamed": 2,
   "unchecked": 0,
@@ -33,7 +33,19 @@
         "detected": true
       },
       "reason": "bảng greenhouse/aha đang trống",
-      "lastSeen": "2026-12-14T09:48:10.324Z"
+      "lastSeen": "2026-12-15T15:53:10.257Z"
+    },
+    {
+      "id": "gitbook",
+      "name": "Gitbook",
+      "board": {
+        "provider": "ashby",
+        "slug": "gitbook",
+        "url": "https://jobs.ashbyhq.com/gitbook",
+        "detected": true
+      },
+      "reason": "bảng ashby/gitbook đang trống",
+      "lastSeen": "2026-12-15T15:53:10.257Z"
     },
     {
       "id": "keepsafe",
@@ -45,7 +57,7 @@
         "detected": true
       },
       "reason": "bảng lever/keepsafe đang trống",
-      "lastSeen": "2026-12-14T09:48:10.324Z"
+      "lastSeen": "2026-12-15T15:53:10.257Z"
     },
     {
       "id": "mixmax",
@@ -57,7 +69,7 @@
         "detected": true
       },
       "reason": "bảng greenhouse/mixmax đang trống",
-      "lastSeen": "2026-12-14T09:48:10.324Z"
+      "lastSeen": "2026-12-15T15:53:10.257Z"
     },
     {
       "id": "signal",
@@ -69,7 +81,7 @@
         "detected": true
       },
       "reason": "bảng lever/signal đang trống",
-      "lastSeen": "2026-12-14T09:48:10.324Z"
+      "lastSeen": "2026-12-15T15:53:10.257Z"
     },
     {
       "id": "stackexchange",
@@ -81,7 +93,7 @@
         "detected": true
       },
       "reason": "bảng greenhouse/stackexchange đang trống",
-      "lastSeen": "2026-12-14T09:48:10.324Z"
+      "lastSeen": "2026-12-15T15:53:10.257Z"
     },
     {
       "id": "tribe",
@@ -93,7 +105,7 @@
         "detected": true
       },
       "reason": "bảng ashby/tribe-xyz đang trống",
-      "lastSeen": "2026-12-14T09:48:10.324Z"
+      "lastSeen": "2026-12-15T15:53:10.257Z"
     }
   ],
   "unverifiableList": [
@@ -628,9 +640,9 @@
     {
       "id": "institute-for-nonprofit-news",
       "name": "Institute for Nonprofit News",
-      "reason": "không đọc được bảng việc làm (greenhouse:inn·cache·lỗi, lever:inn·cache·lỗi, ashby:inn·cache·lỗi, greenhouse:institute-for-nonprofit-news·cache·lỗi, lever:institute-for-nonprofit-news·cache·lỗi, ashby:institute-for-nonprofit-news·cache·lỗi, greenhouse:community·cache·lỗi, lever:community·cache·lỗi, ashby:community·cache·lỗi, gre)",
+      "reason": "trang tuyển dụng lỗi: http-503",
       "notes": "đã thử: greenhouse:inn·cache·lỗi, lever:inn·cache·lỗi, ashby:inn·cache·lỗi, greenhouse:institute-for-nonprofit-news·cache·lỗi, lever:institute-for-nonprofit-news·cache·lỗi, ashby:institute-for-nonprofit-news·cache·lỗi, greenhouse:community·cache·lỗi, lever:community·cache·lỗi, ashby:community·cache·lỗi, gre",
-      "status": 200,
+      "status": 503,
       "finalHost": "inn.users.membersuite.com"
     },
     {
@@ -1036,9 +1048,9 @@
     {
       "id": "serpapi",
       "name": "SerpApi",
-      "reason": "trang tuyển dụng lỗi: http-406",
+      "reason": "không đọc được bảng việc làm (greenhouse:serpapi·cache·lỗi, lever:serpapi·cache·lỗi, ashby:serpapi·cache·lỗi, greenhouse:team·cache·lỗi, lever:team·cache·lỗi, ashby:team·cache·lỗi)",
       "notes": "đã thử: greenhouse:serpapi·cache·lỗi, lever:serpapi·cache·lỗi, ashby:serpapi·cache·lỗi, greenhouse:team·cache·lỗi, lever:team·cache·lỗi, ashby:team·cache·lỗi",
-      "status": 406,
+      "status": 200,
       "finalHost": "serpapi.com"
     },
     {
@@ -1080,6 +1092,6 @@
       "count": 2
     }
   ],
-  "salariesDisclosed": 444,
-  "vnOpenRoles": 236
+  "salariesDisclosed": 431,
+  "vnOpenRoles": 238
 }
