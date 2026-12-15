@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T09:49:14.009Z",
+  "generatedAt": "2026-12-15T15:54:15.628Z",
   "source": {
     "id": "mit-ocw",
     "name": "MIT OpenCourseWare",
@@ -32,7 +32,7 @@
     "pdf": 3319,
     "slides": 2,
     "bytes": 2203104000,
-    "verified": 79,
+    "verified": 80,
     "dropped": 0,
     "kinds": {
       "notes": 2421,
@@ -736,8 +736,8 @@
       },
       "totalDocuments": 82,
       "truncated": true,
-      "verifiedCount": 23,
-      "checkedCount": 23,
+      "verifiedCount": 24,
+      "checkedCount": 24,
       "documents": [
         {
           "title": "CLecture 2 Notes, Handwritten",
@@ -1047,9 +1047,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 108000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-046j-design-and-analysis-of-algorithms-spring-2015/resources/lecture-21-notes",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-15T15:54:15.628Z"
         }
       ]
     },
