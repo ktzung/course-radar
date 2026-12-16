@@ -33,7 +33,7 @@
         "detected": true
       },
       "reason": "bảng greenhouse/aha đang trống",
-      "lastSeen": "2026-12-15T15:53:10.257Z"
+      "lastSeen": "2026-12-16T09:40:33.774Z"
     },
     {
       "id": "gitbook",
@@ -45,7 +45,7 @@
         "detected": true
       },
       "reason": "bảng ashby/gitbook đang trống",
-      "lastSeen": "2026-12-15T15:53:10.257Z"
+      "lastSeen": "2026-12-16T09:40:33.774Z"
     },
     {
       "id": "keepsafe",
@@ -57,7 +57,7 @@
         "detected": true
       },
       "reason": "bảng lever/keepsafe đang trống",
-      "lastSeen": "2026-12-15T15:53:10.257Z"
+      "lastSeen": "2026-12-16T09:40:33.774Z"
     },
     {
       "id": "mixmax",
@@ -69,7 +69,7 @@
         "detected": true
       },
       "reason": "bảng greenhouse/mixmax đang trống",
-      "lastSeen": "2026-12-15T15:53:10.257Z"
+      "lastSeen": "2026-12-16T09:40:33.774Z"
     },
     {
       "id": "signal",
@@ -81,7 +81,7 @@
         "detected": true
       },
       "reason": "bảng lever/signal đang trống",
-      "lastSeen": "2026-12-15T15:53:10.257Z"
+      "lastSeen": "2026-12-16T09:40:33.774Z"
     },
     {
       "id": "stackexchange",
@@ -93,7 +93,7 @@
         "detected": true
       },
       "reason": "bảng greenhouse/stackexchange đang trống",
-      "lastSeen": "2026-12-15T15:53:10.257Z"
+      "lastSeen": "2026-12-16T09:40:33.774Z"
     },
     {
       "id": "tribe",
@@ -105,7 +105,7 @@
         "detected": true
       },
       "reason": "bảng ashby/tribe-xyz đang trống",
-      "lastSeen": "2026-12-15T15:53:10.257Z"
+      "lastSeen": "2026-12-16T09:40:33.774Z"
     }
   ],
   "unverifiableList": [
@@ -1092,6 +1092,6 @@
       "count": 2
     }
   ],
-  "salariesDisclosed": 431,
+  "salariesDisclosed": 425,
   "vnOpenRoles": 238
 }
