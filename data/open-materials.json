@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T02:01:15.219Z",
+  "generatedAt": "2026-12-18T01:09:20.224Z",
   "source": {
     "id": "mit-ocw",
     "name": "MIT OpenCourseWare",
@@ -32,7 +32,7 @@
     "pdf": 3319,
     "slides": 2,
     "bytes": 2203104000,
-    "verified": 127,
+    "verified": 128,
     "dropped": 0,
     "kinds": {
       "notes": 2421,
@@ -1074,8 +1074,8 @@
       },
       "totalDocuments": 58,
       "truncated": true,
-      "verifiedCount": 23,
-      "checkedCount": 23,
+      "verifiedCount": 24,
+      "checkedCount": 24,
       "documents": [
         {
           "title": "Class on Computer Systems Security, Lecture 1",
@@ -1385,9 +1385,9 @@
           "sectionLabel": "Exams",
           "sizeBytes": 129000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-858-computer-systems-security-fall-2014/resources/mit6_858f14_q09_1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-18T01:09:20.224Z"
         }
       ]
     },

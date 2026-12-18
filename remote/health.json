@@ -1,8 +1,8 @@
 {
-  "hiring": 72,
-  "noRoles": 7,
-  "unverifiable": 151,
-  "deadOrRenamed": 2,
+  "hiring": 71,
+  "noRoles": 8,
+  "unverifiable": 150,
+  "deadOrRenamed": 3,
   "unchecked": 0,
   "deadOrRenamedList": [
     {
@@ -10,6 +10,14 @@
       "name": "AT&T",
       "careersUrl": "https://att.jobs",
       "finalHost": "att.jobs",
+      "reason": "không mở được trang tuyển dụng: không kết nối được (DNS hoặc mạng)",
+      "status": 0
+    },
+    {
+      "id": "github",
+      "name": "GitHub",
+      "careersUrl": "https://github.careers/careers-home",
+      "finalHost": "github.careers",
       "reason": "không mở được trang tuyển dụng: không kết nối được (DNS hoặc mạng)",
       "status": 0
     },
@@ -33,7 +41,19 @@
         "detected": true
       },
       "reason": "bảng greenhouse/aha đang trống",
-      "lastSeen": "2026-12-17T02:00:09.100Z"
+      "lastSeen": "2026-12-18T01:08:09.426Z"
+    },
+    {
+      "id": "coursera",
+      "name": "Coursera",
+      "board": {
+        "provider": "greenhouse",
+        "slug": "coursera",
+        "url": "https://boards.greenhouse.io/coursera",
+        "detected": true
+      },
+      "reason": "bảng greenhouse/coursera đang trống",
+      "lastSeen": "2026-12-18T01:08:09.426Z"
     },
     {
       "id": "gitbook",
@@ -45,7 +65,7 @@
         "detected": true
       },
       "reason": "bảng ashby/gitbook đang trống",
-      "lastSeen": "2026-12-17T02:00:09.100Z"
+      "lastSeen": "2026-12-18T01:08:09.426Z"
     },
     {
       "id": "keepsafe",
@@ -57,7 +77,7 @@
         "detected": true
       },
       "reason": "bảng lever/keepsafe đang trống",
-      "lastSeen": "2026-12-17T02:00:09.100Z"
+      "lastSeen": "2026-12-18T01:08:09.426Z"
     },
     {
       "id": "mixmax",
@@ -69,7 +89,7 @@
         "detected": true
       },
       "reason": "bảng greenhouse/mixmax đang trống",
-      "lastSeen": "2026-12-17T02:00:09.100Z"
+      "lastSeen": "2026-12-18T01:08:09.426Z"
     },
     {
       "id": "signal",
@@ -81,7 +101,7 @@
         "detected": true
       },
       "reason": "bảng lever/signal đang trống",
-      "lastSeen": "2026-12-17T02:00:09.100Z"
+      "lastSeen": "2026-12-18T01:08:09.426Z"
     },
     {
       "id": "stackexchange",
@@ -93,7 +113,7 @@
         "detected": true
       },
       "reason": "bảng greenhouse/stackexchange đang trống",
-      "lastSeen": "2026-12-17T02:00:09.100Z"
+      "lastSeen": "2026-12-18T01:08:09.426Z"
     },
     {
       "id": "tribe",
@@ -105,7 +125,7 @@
         "detected": true
       },
       "reason": "bảng ashby/tribe-xyz đang trống",
-      "lastSeen": "2026-12-17T02:00:09.100Z"
+      "lastSeen": "2026-12-18T01:08:09.426Z"
     }
   ],
   "unverifiableList": [
@@ -419,7 +439,7 @@
       "reason": "không đọc được bảng việc làm (greenhouse:assoc·cache·lỗi, lever:assoc·cache·lỗi, ashby:assoc·cache·lỗi, greenhouse:drupal-association·cache·lỗi, lever:drupal-association·cache·lỗi, ashby:drupal-association·cache·lỗi)",
       "notes": "đã thử: greenhouse:assoc·cache·lỗi, lever:assoc·cache·lỗi, ashby:assoc·cache·lỗi, greenhouse:drupal-association·cache·lỗi, lever:drupal-association·cache·lỗi, ashby:drupal-association·cache·lỗi",
       "status": 200,
-      "finalHost": "drupal.org"
+      "finalHost": "classic.drupal.org"
     },
     {
       "id": "duckduckgo",
@@ -508,14 +528,6 @@
       "notes": "đã thử: greenhouse:gigster·cache·lỗi, lever:gigster·cache·lỗi, ashby:gigster·cache·lỗi",
       "status": 200,
       "finalHost": "gigster.com"
-    },
-    {
-      "id": "github",
-      "name": "GitHub",
-      "reason": "không đọc được bảng việc làm (greenhouse:github·cache·lỗi, lever:github·cache·lỗi, ashby:github·cache·lỗi, greenhouse:careers-home·cache·lỗi, lever:careers-home·cache·lỗi, ashby:careers-home·cache·lỗi)",
-      "notes": "đã thử: greenhouse:github·cache·lỗi, lever:github·cache·lỗi, ashby:github·cache·lỗi, greenhouse:careers-home·cache·lỗi, lever:careers-home·cache·lỗi, ashby:careers-home·cache·lỗi",
-      "status": 200,
-      "finalHost": "github.careers"
     },
     {
       "id": "gitee",
@@ -1068,6 +1080,14 @@
       "notes": "đã thử: greenhouse:getshogun·cache·lỗi, lever:getshogun·cache·lỗi, ashby:getshogun·cache·lỗi, greenhouse:shogun·cache·lỗi, lever:shogun·cache·lỗi, ashby:shogun·cache·lỗi",
       "status": 200,
       "finalHost": "getshogun.com"
+    },
+    {
+      "id": "sketch",
+      "name": "Sketch",
+      "reason": "không đọc được bảng việc làm (greenhouse:sketch·cache·lỗi, lever:sketch·cache·lỗi, ashby:sketch·cache·lỗi, greenhouse:about-us·cache·lỗi, lever:about-us·cache·lỗi, ashby:about-us·cache·lỗi)",
+      "notes": "đã thử: greenhouse:sketch·cache·lỗi, lever:sketch·cache·lỗi, ashby:sketch·cache·lỗi, greenhouse:about-us·cache·lỗi, lever:about-us·cache·lỗi, ashby:about-us·cache·lỗi",
+      "status": 200,
+      "finalHost": "sketch.com"
     }
   ],
   "boardProviders": [
@@ -1092,6 +1112,6 @@
       "count": 2
     }
   ],
-  "salariesDisclosed": 421,
+  "salariesDisclosed": 418,
   "vnOpenRoles": 233
 }
