@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-17T02:01:14.636Z",
-  "nextUpdateAt": "2026-12-17T22:00:00.000Z",
+  "generatedAt": "2026-12-18T01:09:19.757Z",
+  "nextUpdateAt": "2026-12-18T22:00:00.000Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "source": {
     "name": "awesome-remote-job",
@@ -10,14 +10,14 @@
   },
   "totals": {
     "companies": 232,
-    "verifiedHiring": 72,
-    "noRoles": 7,
-    "unverifiable": 151,
-    "deadOrRenamed": 2,
-    "roles": 3953,
-    "rolesWithSalary": 421,
+    "verifiedHiring": 71,
+    "noRoles": 8,
+    "unverifiable": 150,
+    "deadOrRenamed": 3,
+    "roles": 3921,
+    "rolesWithSalary": 418,
     "rolesOpenToVn": 233,
-    "entryRoles": 705,
+    "entryRoles": 688,
     "boardsResolved": 86
   },
   "facets": {
@@ -30,74 +30,74 @@
       {
         "id": "new_grad",
         "label": "Mới tốt nghiệp",
-        "count": 54
+        "count": 52
       },
       {
         "id": "junior",
         "label": "Junior",
-        "count": 247
+        "count": 244
       },
       {
         "id": "mid",
         "label": "Mid-level",
-        "count": 341
+        "count": 329
       },
       {
         "id": "senior",
         "label": "Senior",
-        "count": 781
+        "count": 784
       },
       {
         "id": "staff",
         "label": "Staff",
-        "count": 339
+        "count": 334
       },
       {
         "id": "principal",
         "label": "Principal",
-        "count": 130
+        "count": 132
       },
       {
         "id": "lead",
         "label": "Lead",
-        "count": 280
+        "count": 283
       },
       {
         "id": "manager",
         "label": "Manager",
-        "count": 815
+        "count": 808
       },
       {
         "id": "director",
         "label": "Director",
-        "count": 252
+        "count": 250
       },
       {
         "id": "executive",
         "label": "C-level",
-        "count": 34
+        "count": 32
       },
       {
         "id": "unknown",
         "label": "Chưa rõ",
-        "count": 617
+        "count": 610
       }
     ],
     "families": [
       {
         "id": "engineering",
         "label": "Kỹ thuật phần mềm",
-        "count": 1528
+        "count": 1522
       },
       {
         "id": "sales",
         "label": "Kinh doanh",
-        "count": 1027
+        "count": 1010
       },
       {
         "id": "other",
         "label": "Khác",
-        "count": 357
+        "count": 354
       },
       {
         "id": "marketing",
@@ -107,17 +107,17 @@
       {
         "id": "support",
         "label": "Hỗ trợ khách hàng",
-        "count": 135
+        "count": 130
       },
       {
         "id": "finance",
         "label": "Tài chính",
-        "count": 123
+        "count": 120
       },
       {
         "id": "operations",
         "label": "Vận hành",
-        "count": 117
+        "count": 114
       },
       {
         "id": "data",
@@ -127,22 +127,22 @@
       {
         "id": "product",
         "label": "Sản phẩm",
-        "count": 101
-      },
-      {
-        "id": "legal",
-        "label": "Pháp lý",
-        "count": 93
+        "count": 97
       },
       {
         "id": "design",
         "label": "Thiết kế",
-        "count": 85
+        "count": 96
+      },
+      {
+        "id": "legal",
+        "label": "Pháp lý",
+        "count": 95
       },
       {
         "id": "people",
         "label": "Nhân sự",
-        "count": 51
+        "count": 48
       },
       {
         "id": "project",
@@ -152,7 +152,7 @@
       {
         "id": "content",
         "label": "Nội dung / Tài liệu",
-        "count": 7
+        "count": 6
       }
     ],
     "skills": [
@@ -160,73 +160,67 @@
         "id": "observability",
         "label": "Observability",
         "group": "infra",
-        "count": 1220
+        "count": 1218
       },
       {
         "id": "security",
         "label": "Security",
         "group": "practice",
-        "count": 1191
+        "count": 1180
       },
       {
         "id": "english",
         "label": "Giao tiếp tiếng Anh",
         "group": "soft",
-        "count": 932
+        "count": 927
       },
       {
         "id": "async",
         "label": "Làm việc async",
         "group": "soft",
-        "count": 819
+        "count": 797
       },
       {
         "id": "python",
         "label": "Python",
         "group": "lang",
-        "count": 672
+        "count": 673
       },
       {
         "id": "testing",
         "label": "Testing/TDD",
         "group": "practice",
-        "count": 652
+        "count": 655
       },
       {
         "id": "aws",
         "label": "AWS",
         "group": "infra",
-        "count": 512
+        "count": 513
       },
       {
         "id": "kubernetes",
         "label": "Kubernetes",
         "group": "infra",
-        "count": 503
+        "count": 504
       },
       {
         "id": "cicd",
         "label": "CI/CD",
         "group": "infra",
-        "count": 412
+        "count": 408
       },
       {
         "id": "ownership",
         "label": "Ownership/viết tài liệu",
         "group": "soft",
-        "count": 397
+        "count": 389
       },
       {
         "id": "ml",
         "label": "Machine Learning",
         "group": "ai",
-        "count": 357
-      },
-      {
-        "id": "linux",
-        "label": "Linux",
-        "group": "infra",
-        "count": 339
+        "count": 353
       },
       {
         "id": "elastic",
@@ -235,10 +229,16 @@
         "count": 335
       },
       {
+        "id": "linux",
+        "label": "Linux",
+        "group": "infra",
+        "count": 335
+      },
+      {
         "id": "sql",
         "label": "SQL",
         "group": "lang",
-        "count": 310
+        "count": 313
       },
       {
         "id": "gcp",
@@ -250,67 +250,67 @@
         "id": "golang",
         "label": "Go",
         "group": "lang",
-        "count": 248
+        "count": 252
       },
       {
         "id": "java",
         "label": "Java",
         "group": "lang",
-        "count": 246
+        "count": 245
       },
       {
         "id": "azure",
         "label": "Azure",
         "group": "infra",
-        "count": 244
+        "count": 240
       },
       {
         "id": "javascript",
         "label": "JavaScript",
         "group": "lang",
-        "count": 220
+        "count": 214
       },
       {
         "id": "docker",
         "label": "Docker",
         "group": "infra",
-        "count": 208
+        "count": 209
       },
       {
         "id": "llm",
         "label": "LLM",
         "group": "ai",
-        "count": 205
+        "count": 206
       },
       {
         "id": "postgres",
         "label": "PostgreSQL",
         "group": "data",
-        "count": 191
+        "count": 192
       },
       {
         "id": "agile",
         "label": "Agile/Scrum",
         "group": "practice",
-        "count": 184
-      },
-      {
-        "id": "react",
-        "label": "React",
-        "group": "frontend",
         "count": 179
-      },
-      {
-        "id": "terraform",
-        "label": "Terraform",
-        "group": "infra",
-        "count": 177
       },
       {
         "id": "typescript",
         "label": "TypeScript",
         "group": "lang",
-        "count": 177
+        "count": 176
+      },
+      {
+        "id": "react",
+        "label": "React",
+        "group": "frontend",
+        "count": 175
+      },
+      {
+        "id": "terraform",
+        "label": "Terraform",
+        "group": "infra",
+        "count": 172
       },
       {
         "id": "cpp",
@@ -334,7 +334,7 @@
         "id": "mysql",
         "label": "MySQL",
         "group": "data",
-        "count": 127
+        "count": 128
       },
       {
         "id": "git",
@@ -352,19 +352,19 @@
         "id": "ruby",
         "label": "Ruby",
         "group": "lang",
-        "count": 104
+        "count": 105
       },
       {
         "id": "blockchain",
         "label": "Blockchain",
         "group": "domain",
-        "count": 102
+        "count": 101
       },
       {
         "id": "rust",
         "label": "Rust",
         "group": "lang",
-        "count": 97
+        "count": 99
       },
       {
         "id": "mongodb",
@@ -376,25 +376,25 @@
         "id": "android",
         "label": "Android",
         "group": "mobile",
-        "count": 89
+        "count": 88
       },
       {
         "id": "kafka",
         "label": "Kafka",
         "group": "data",
-        "count": 89
+        "count": 88
       },
       {
         "id": "microservices",
         "label": "Microservices",
         "group": "backend",
-        "count": 82
+        "count": 80
       },
       {
         "id": "redis",
         "label": "Redis",
         "group": "data",
-        "count": 79
+        "count": 80
       }
     ],
     "providers": [
@@ -421,15 +421,15 @@
     ]
   },
   "lastRun": {
-    "id": "run_1797472809109",
-    "startedAt": "2026-12-17T02:00:09.109Z",
-    "finishedAt": "2026-12-17T02:01:14.455Z",
+    "id": "run_1797556089438",
+    "startedAt": "2026-12-18T01:08:09.439Z",
+    "finishedAt": "2026-12-18T01:09:19.629Z",
     "mode": "scan",
     "companiesSeen": 232,
-    "postingsTotal": 3954,
+    "postingsTotal": 3922,
     "postingsNew": 64,
-    "postingsGone": 928,
-    "errors": 151
+    "postingsGone": 977,
+    "errors": 150
   },
   "caveats": [
     "Danh sách công ty lấy từ awesome-remote-job (CC0). Trạng thái tuyển dụng lấy từ API công khai của bảng việc làm, kiểm tra tự động.",
