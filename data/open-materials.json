@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:09:20.224Z",
+  "generatedAt": "2026-12-19T00:59:58.797Z",
   "source": {
     "id": "mit-ocw",
     "name": "MIT OpenCourseWare",
@@ -32,7 +32,7 @@
     "pdf": 3319,
     "slides": 2,
     "bytes": 2203104000,
-    "verified": 128,
+    "verified": 159,
     "dropped": 0,
     "kinds": {
       "notes": 2421,
@@ -400,8 +400,8 @@
       },
       "totalDocuments": 85,
       "truncated": true,
-      "verifiedCount": 0,
-      "checkedCount": 0,
+      "verifiedCount": 18,
+      "checkedCount": 18,
       "documents": [
         {
           "title": "Lecture 1 - Detailed Description",
@@ -412,9 +412,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 783000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/mit6_851s12_lecture1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Lecture 1 Notes",
@@ -425,9 +425,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 6000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/mit6_851s12_lec1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Lecture 1 Student Notes",
@@ -438,9 +438,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 427000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/mit6_851s12_l1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Lecture 10 - Detailed Description",
@@ -451,9 +451,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 315000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/mit6_851s12_lecture10",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Lecture 10 Notes",
@@ -464,9 +464,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 6000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/mit6_851s12_lec10",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Lecture 10 Student Notes",
@@ -477,9 +477,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 377000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/mit6_851s12_l10",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Lecture 11 - Detailed Description",
@@ -490,9 +490,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 134000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/mit6_851s12_lecture11",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Lecture 11 Notes",
@@ -503,9 +503,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 6000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/mit6_851s12_lec11",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Lecture 11 Student Notes",
@@ -516,9 +516,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 248000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/mit6_851s12_l11",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Lecture 12 - Detailed Description",
@@ -529,9 +529,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 248000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/mit6_851s12_lecture12",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Lecture 12 Notes",
@@ -542,9 +542,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 6000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/mit6_851s12_lec12",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Lecture 12 Student Notes",
@@ -555,9 +555,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 249000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/mit6_851s12_l12",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Lecture 13 - Detailed Description",
@@ -568,9 +568,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 132000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/mit6_851s12_lecture13",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Lecture 13 Notes",
@@ -581,9 +581,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 6000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/mit6_851s12_lec13",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Lecture 13 Student Notes",
@@ -594,9 +594,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 270000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/mit6_851s12_l13",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Lecture 14 - Detailed Description",
@@ -607,9 +607,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 245000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/mit6_851s12_lecture14",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Lecture 14 Notes",
@@ -620,9 +620,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 6000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/mit6_851s12_lec14",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Lecture 14 Student Notes",
@@ -633,9 +633,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 175000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/mit6_851s12_l14",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Lecture 15 - Detailed Description",
@@ -3093,8 +3093,8 @@
       },
       "totalDocuments": 37,
       "truncated": true,
-      "verifiedCount": 0,
-      "checkedCount": 0,
+      "verifiedCount": 13,
+      "checkedCount": 13,
       "documents": [
         {
           "title": "Acceleration Structures for Ray Casting",
@@ -3105,9 +3105,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 1000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/resources/mit6_837f12_lec14",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Basics of Computer Animation — Skinning/ Enveloping",
@@ -3118,9 +3118,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 2000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/resources/mit6_837f12_lec06",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Bezier Curves and Splines",
@@ -3131,9 +3131,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 971000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/resources/mit6_837f12_lec01",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Collision Detection and Response",
@@ -3144,9 +3144,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 1000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/resources/mit6_837f12_lec10",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Color",
@@ -3157,9 +3157,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 4000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/resources/mit6_837f12_lec05",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Coordinates and Transformations",
@@ -3170,9 +3170,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 1000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/resources/mit6_837f12_lec03",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Curves Properties and Conversion, Surface Representation",
@@ -3183,9 +3183,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 2000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/resources/mit6_837f12_lec02",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Global Illumination and Monte Carlo",
@@ -3196,9 +3196,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 3000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/resources/mit6_837f12_lec18",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Graphics Pipeline and Rasterization",
@@ -3209,9 +3209,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 2000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/resources/mit6_837f12_lec21",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Graphics Pipeline and Rasterization II",
@@ -3222,9 +3222,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 2000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/resources/mit6_837f12_lec22",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Hierarchical Modeling",
@@ -3235,9 +3235,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 2000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/resources/mit6_837f12_lec04",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Implicit Integration, Collision Detection",
@@ -3248,9 +3248,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 2000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/resources/mit6_837f12_lec09",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Introduction and Course Overview",
@@ -3261,9 +3261,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 3000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/resources/mit6_837f12_lec00",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-19T00:59:58.797Z"
         },
         {
           "title": "Particle Systems and ODE Solvers II, Mass Spring Modeling",
