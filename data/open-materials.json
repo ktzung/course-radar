@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T00:59:58.797Z",
+  "generatedAt": "2026-12-20T00:21:17.558Z",
   "source": {
     "id": "mit-ocw",
     "name": "MIT OpenCourseWare",
@@ -32,7 +32,7 @@
     "pdf": 3319,
     "slides": 2,
     "bytes": 2203104000,
-    "verified": 159,
+    "verified": 165,
     "dropped": 0,
     "kinds": {
       "notes": 2421,
@@ -400,8 +400,8 @@
       },
       "totalDocuments": 85,
       "truncated": true,
-      "verifiedCount": 18,
-      "checkedCount": 18,
+      "verifiedCount": 24,
+      "checkedCount": 24,
       "documents": [
         {
           "title": "Lecture 1 - Detailed Description",
@@ -646,9 +646,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 242000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/mit6_851s12_lecture15",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-20T00:21:17.558Z"
         },
         {
           "title": "Lecture 15 Notes",
@@ -659,9 +659,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 6000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/mit6_851s12_lec15",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-20T00:21:17.558Z"
         },
         {
           "title": "Lecture 15 Student Notes",
@@ -672,9 +672,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 135000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/mit6_851s12_l15",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-20T00:21:17.558Z"
         },
         {
           "title": "Lecture 16 - Detailed Description",
@@ -685,9 +685,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 245000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/mit6_851s12_lecture16",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-20T00:21:17.558Z"
         },
         {
           "title": "Lecture 16 Notes",
@@ -698,9 +698,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 7000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/mit6_851s12_lec16",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-20T00:21:17.558Z"
         },
         {
           "title": "Lecture 16 Student Notes",
@@ -711,9 +711,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 332000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-851-advanced-data-structures-spring-2012/resources/mit6_851s12_l16",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-20T00:21:17.558Z"
         }
       ]
     },
