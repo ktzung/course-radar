@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-20T00:21:16.974Z",
-  "nextUpdateAt": "2026-12-20T22:00:00.000Z",
+  "generatedAt": "2026-12-21T00:53:19.481Z",
+  "nextUpdateAt": "2026-12-21T22:00:00.000Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "source": {
     "name": "awesome-remote-job",
@@ -14,10 +14,10 @@
     "noRoles": 8,
     "unverifiable": 151,
     "deadOrRenamed": 2,
-    "roles": 3916,
+    "roles": 3913,
     "rolesWithSalary": 429,
-    "rolesOpenToVn": 233,
-    "entryRoles": 702,
+    "rolesOpenToVn": 232,
+    "entryRoles": 701,
     "boardsResolved": 86
   },
   "facets": {
@@ -30,7 +30,7 @@
       {
         "id": "new_grad",
         "label": "Mới tốt nghiệp",
-        "count": 52
+        "count": 51
       },
       {
         "id": "junior",
@@ -65,7 +65,7 @@
       {
         "id": "manager",
         "label": "Manager",
-        "count": 796
+        "count": 795
       },
       {
         "id": "director",
@@ -75,7 +75,7 @@
       {
         "id": "executive",
         "label": "C-level",
-        "count": 34
+        "count": 33
       },
       {
         "id": "unknown",
@@ -92,7 +92,7 @@
       {
         "id": "sales",
         "label": "Kinh doanh",
-        "count": 1013
+        "count": 1012
       },
       {
         "id": "other",
@@ -107,7 +107,7 @@
       {
         "id": "support",
         "label": "Hỗ trợ khách hàng",
-        "count": 131
+        "count": 132
       },
       {
         "id": "finance",
@@ -117,7 +117,7 @@
       {
         "id": "operations",
         "label": "Vận hành",
-        "count": 119
+        "count": 117
       },
       {
         "id": "data",
@@ -127,7 +127,7 @@
       {
         "id": "product",
         "label": "Sản phẩm",
-        "count": 96
+        "count": 95
       },
       {
         "id": "legal",
@@ -160,25 +160,25 @@
         "id": "observability",
         "label": "Observability",
         "group": "infra",
-        "count": 1223
+        "count": 1222
       },
       {
         "id": "security",
         "label": "Security",
         "group": "practice",
-        "count": 1202
+        "count": 1201
       },
       {
         "id": "english",
         "label": "Giao tiếp tiếng Anh",
         "group": "soft",
-        "count": 925
+        "count": 924
       },
       {
         "id": "async",
         "label": "Làm việc async",
         "group": "soft",
-        "count": 802
+        "count": 801
       },
       {
         "id": "python",
@@ -220,13 +220,13 @@
         "id": "ml",
         "label": "Machine Learning",
         "group": "ai",
-        "count": 349
+        "count": 348
       },
       {
         "id": "elastic",
         "label": "Elasticsearch",
         "group": "data",
-        "count": 347
+        "count": 346
       },
       {
         "id": "linux",
@@ -298,7 +298,7 @@
         "id": "agile",
         "label": "Agile/Scrum",
         "group": "practice",
-        "count": 175
+        "count": 174
       },
       {
         "id": "react",
@@ -421,14 +421,14 @@
     ]
   },
   "lastRun": {
-    "id": "run_1797726007715",
-    "startedAt": "2026-12-20T00:20:07.715Z",
-    "finishedAt": "2026-12-20T00:21:16.808Z",
+    "id": "run_1797814334184",
+    "startedAt": "2026-12-21T00:52:14.184Z",
+    "finishedAt": "2026-12-21T00:53:19.320Z",
     "mode": "scan",
     "companiesSeen": 232,
-    "postingsTotal": 3917,
-    "postingsNew": 2,
-    "postingsGone": 1062,
+    "postingsTotal": 3914,
+    "postingsNew": 1,
+    "postingsGone": 1066,
     "errors": 151
   },
   "caveats": [

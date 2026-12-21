@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T00:21:17.558Z",
+  "generatedAt": "2026-12-21T00:53:20.052Z",
   "source": {
     "id": "mit-ocw",
     "name": "MIT OpenCourseWare",
@@ -32,7 +32,7 @@
     "pdf": 3319,
     "slides": 2,
     "bytes": 2203104000,
-    "verified": 165,
+    "verified": 176,
     "dropped": 0,
     "kinds": {
       "notes": 2421,
@@ -3093,8 +3093,8 @@
       },
       "totalDocuments": 37,
       "truncated": true,
-      "verifiedCount": 13,
-      "checkedCount": 13,
+      "verifiedCount": 24,
+      "checkedCount": 24,
       "documents": [
         {
           "title": "Acceleration Structures for Ray Casting",
@@ -3274,9 +3274,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 1000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/resources/mit6_837f12_lec08",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-21T00:53:20.052Z"
         },
         {
           "title": "Particle Systems and ODEs",
@@ -3287,9 +3287,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 2000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/resources/mit6_837f12_lec07",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-21T00:53:20.052Z"
         },
         {
           "title": "Ray Casting and Rendering",
@@ -3300,9 +3300,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 3000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/resources/mit6_837f12_lec11",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-21T00:53:20.052Z"
         },
         {
           "title": "Ray Casting II",
@@ -3313,9 +3313,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 2000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/resources/mit6_837f12_lec12",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-21T00:53:20.052Z"
         },
         {
           "title": "Ray Tracing",
@@ -3326,9 +3326,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 3000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/resources/mit6_837f12_lec13",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-21T00:53:20.052Z"
         },
         {
           "title": "Real-time Shadows",
@@ -3339,9 +3339,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 3000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/resources/mit6_837f12_lec23",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-21T00:53:20.052Z"
         },
         {
           "title": "Sampling, Aliasing, and Mipmaps",
@@ -3352,9 +3352,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 2000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/resources/mit6_837f12_lec17",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-21T00:53:20.052Z"
         },
         {
           "title": "Shading and Material Appearance",
@@ -3365,9 +3365,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 2000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/resources/mit6_837f12_lec15",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-21T00:53:20.052Z"
         },
         {
           "title": "Texture Mapping & Shaders",
@@ -3378,9 +3378,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 2000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/resources/mit6_837f12_lec16",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-21T00:53:20.052Z"
         },
         {
           "title": "Curves & surfaces",
@@ -3391,9 +3391,9 @@
           "sectionLabel": "Problem Sets",
           "sizeBytes": 575000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/resources/mit6_837f12_assn1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-21T00:53:20.052Z"
         },
         {
           "title": "Hierarchical modeling, skinning",
@@ -3404,9 +3404,9 @@
           "sectionLabel": "Problem Sets",
           "sizeBytes": 409000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-837-computer-graphics-fall-2012/resources/mit6_837f12_assn2",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-21T00:53:20.052Z"
         }
       ]
     },
