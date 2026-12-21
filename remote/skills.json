@@ -4,7 +4,7 @@
       "id": "observability",
       "label": "Observability",
       "group": "infra",
-      "count": 1223,
+      "count": 1222,
       "entryCount": 228,
       "levels": {
         "staff": 108,
@@ -17,12 +17,12 @@
         "unknown": 116,
         "mid": 124,
         "lead": 129,
-        "executive": 10,
+        "executive": 9,
         "intern": 4
       },
       "families": {
         "engineering": 685,
-        "sales": 320,
+        "sales": 319,
         "other": 55,
         "product": 36
       },
@@ -48,7 +48,7 @@
       "id": "security",
       "label": "Security",
       "group": "practice",
-      "count": 1202,
+      "count": 1201,
       "entryCount": 158,
       "levels": {
         "principal": 106,
@@ -61,12 +61,12 @@
         "mid": 84,
         "lead": 79,
         "new_grad": 9,
-        "executive": 10,
+        "executive": 9,
         "intern": 2
       },
       "families": {
         "engineering": 754,
-        "sales": 231,
+        "sales": 230,
         "other": 47,
         "product": 40
       },
@@ -92,8 +92,8 @@
       "id": "english",
       "label": "Giao tiếp tiếng Anh",
       "group": "soft",
-      "count": 925,
-      "entryCount": 87,
+      "count": 924,
+      "entryCount": 86,
       "levels": {
         "manager": 211,
         "senior": 122,
@@ -104,7 +104,7 @@
         "unknown": 211,
         "staff": 38,
         "principal": 24,
-        "new_grad": 7,
+        "new_grad": 6,
         "executive": 6,
         "intern": 2
       },
@@ -112,7 +112,7 @@
         "engineering": 442,
         "sales": 149,
         "other": 104,
-        "operations": 58
+        "operations": 57
       },
       "samples": [
         {
@@ -136,14 +136,14 @@
       "id": "async",
       "label": "Làm việc async",
       "group": "soft",
-      "count": 802,
+      "count": 801,
       "entryCount": 92,
       "levels": {
         "mid": 53,
         "senior": 234,
         "unknown": 140,
         "lead": 40,
-        "manager": 137,
+        "manager": 136,
         "director": 24,
         "junior": 31,
         "new_grad": 6,
@@ -440,12 +440,12 @@
       "id": "ml",
       "label": "Machine Learning",
       "group": "ai",
-      "count": 349,
+      "count": 348,
       "entryCount": 66,
       "levels": {
         "senior": 104,
         "unknown": 26,
-        "manager": 70,
+        "manager": 69,
         "mid": 17,
         "junior": 16,
         "staff": 64,
@@ -484,7 +484,7 @@
       "id": "elastic",
       "label": "Elasticsearch",
       "group": "data",
-      "count": 347,
+      "count": 346,
       "entryCount": 69,
       "levels": {
         "senior": 123,
@@ -493,7 +493,7 @@
         "unknown": 39,
         "lead": 7,
         "junior": 34,
-        "executive": 4,
+        "executive": 3,
         "mid": 32,
         "director": 5,
         "manager": 42,
@@ -501,7 +501,7 @@
       },
       "families": {
         "engineering": 196,
-        "sales": 90,
+        "sales": 89,
         "other": 15,
         "marketing": 12
       },
@@ -993,14 +993,14 @@
       "id": "agile",
       "label": "Agile/Scrum",
       "group": "practice",
-      "count": 175,
+      "count": 174,
       "entryCount": 9,
       "levels": {
         "senior": 46,
         "mid": 6,
         "unknown": 25,
         "director": 7,
-        "manager": 54,
+        "manager": 53,
         "lead": 2,
         "principal": 3,
         "staff": 29,
@@ -1010,7 +1010,7 @@
       "families": {
         "engineering": 99,
         "sales": 15,
-        "product": 10,
+        "product": 9,
         "design": 8
       },
       "samples": [
@@ -3167,7 +3167,7 @@
     {
       "id": "sales",
       "label": "Kinh doanh",
-      "count": 1013,
+      "count": 1012,
       "companies": 48,
       "levels": {
         "new_grad": 38,
@@ -3179,7 +3179,7 @@
         "lead": 20,
         "manager": 168,
         "director": 83,
-        "executive": 11,
+        "executive": 10,
         "unknown": 213
       },
       "topSkills": [
@@ -3187,13 +3187,13 @@
           "id": "observability",
           "label": "Observability",
           "group": "infra",
-          "count": 320
+          "count": 319
         },
         {
           "id": "security",
           "label": "Security",
           "group": "practice",
-          "count": 231
+          "count": 230
         },
         {
           "id": "english",
@@ -3217,7 +3217,7 @@
           "id": "elastic",
           "label": "Elasticsearch",
           "group": "data",
-          "count": 90
+          "count": 89
         },
         {
           "id": "aws",
@@ -3446,7 +3446,7 @@
     {
       "id": "support",
       "label": "Hỗ trợ khách hàng",
-      "count": 131,
+      "count": 132,
       "companies": 26,
       "levels": {
         "new_grad": 4,
@@ -3456,7 +3456,7 @@
         "staff": 2,
         "principal": 1,
         "lead": 1,
-        "manager": 54,
+        "manager": 55,
         "director": 4,
         "unknown": 30
       },
@@ -3631,17 +3631,17 @@
     {
       "id": "operations",
       "label": "Vận hành",
-      "count": 119,
+      "count": 117,
       "companies": 20,
       "levels": {
         "intern": 3,
-        "new_grad": 3,
+        "new_grad": 2,
         "junior": 4,
         "mid": 5,
         "senior": 6,
         "principal": 1,
         "lead": 18,
-        "manager": 19,
+        "manager": 18,
         "director": 12,
         "executive": 5,
         "unknown": 43
@@ -3651,13 +3651,13 @@
           "id": "english",
           "label": "Giao tiếp tiếng Anh",
           "group": "soft",
-          "count": 58
+          "count": 57
         },
         {
           "id": "async",
           "label": "Làm việc async",
           "group": "soft",
-          "count": 22
+          "count": 21
         },
         {
           "id": "security",
@@ -3817,12 +3817,12 @@
     {
       "id": "product",
       "label": "Sản phẩm",
-      "count": 96,
+      "count": 95,
       "companies": 31,
       "levels": {
         "junior": 1,
         "lead": 3,
-        "manager": 90,
+        "manager": 89,
         "director": 2
       },
       "topSkills": [
@@ -3872,12 +3872,6 @@
           "id": "agile",
           "label": "Agile/Scrum",
           "group": "practice",
-          "count": 10
-        },
-        {
-          "id": "ml",
-          "label": "Machine Learning",
-          "group": "ai",
           "count": 9
         },
         {
@@ -3885,6 +3879,12 @@
           "label": "Linux",
           "group": "infra",
           "count": 9
+        },
+        {
+          "id": "ml",
+          "label": "Machine Learning",
+          "group": "ai",
+          "count": 8
         },
         {
           "id": "ownership",
@@ -4427,7 +4427,7 @@
     {
       "id": "new_grad",
       "label": "Mới tốt nghiệp",
-      "count": 52,
+      "count": 51,
       "companies": 18,
       "topSkills": [
         {
@@ -4455,14 +4455,14 @@
           "count": 7
         },
         {
-          "id": "english",
-          "label": "Giao tiếp tiếng Anh",
-          "group": "soft",
-          "count": 7
-        },
-        {
           "id": "async",
           "label": "Làm việc async",
+          "group": "soft",
+          "count": 6
+        },
+        {
+          "id": "english",
+          "label": "Giao tiếp tiếng Anh",
           "group": "soft",
           "count": 6
         },
@@ -4987,7 +4987,7 @@
     {
       "id": "manager",
       "label": "Manager",
-      "count": 796,
+      "count": 795,
       "companies": 53,
       "topSkills": [
         {
@@ -5009,15 +5009,15 @@
           "count": 211
         },
         {
-          "id": "async",
-          "label": "Làm việc async",
-          "group": "soft",
-          "count": 137
-        },
-        {
           "id": "testing",
           "label": "Testing/TDD",
           "group": "practice",
+          "count": 136
+        },
+        {
+          "id": "async",
+          "label": "Làm việc async",
+          "group": "soft",
           "count": 136
         },
         {
@@ -5036,7 +5036,7 @@
           "id": "ml",
           "label": "Machine Learning",
           "group": "ai",
-          "count": 70
+          "count": 69
         },
         {
           "id": "python",
@@ -5054,7 +5054,7 @@
           "id": "agile",
           "label": "Agile/Scrum",
           "group": "practice",
-          "count": 54
+          "count": 53
         },
         {
           "id": "sql",
@@ -5147,32 +5147,26 @@
     {
       "id": "executive",
       "label": "C-level",
-      "count": 34,
+      "count": 33,
       "companies": 12,
       "topSkills": [
         {
           "id": "security",
           "label": "Security",
           "group": "practice",
-          "count": 10
+          "count": 9
         },
         {
           "id": "observability",
           "label": "Observability",
           "group": "infra",
-          "count": 10
+          "count": 9
         },
         {
           "id": "english",
           "label": "Giao tiếp tiếng Anh",
           "group": "soft",
           "count": 6
-        },
-        {
-          "id": "elastic",
-          "label": "Elasticsearch",
-          "group": "data",
-          "count": 4
         },
         {
           "id": "async",
@@ -5184,6 +5178,12 @@
           "id": "testing",
           "label": "Testing/TDD",
           "group": "practice",
+          "count": 3
+        },
+        {
+          "id": "elastic",
+          "label": "Elasticsearch",
+          "group": "data",
           "count": 3
         },
         {
@@ -5308,7 +5308,7 @@
   "groups": [
     {
       "id": "infra",
-      "count": 3971,
+      "count": 3970,
       "skills": 11,
       "entry": 588
     },
@@ -5320,25 +5320,25 @@
     },
     {
       "id": "practice",
-      "count": 2227,
+      "count": 2225,
       "skills": 5,
       "entry": 281
     },
     {
       "id": "soft",
-      "count": 2116,
+      "count": 2114,
       "skills": 3,
-      "entry": 281
+      "entry": 280
     },
     {
       "id": "data",
-      "count": 1215,
+      "count": 1214,
       "skills": 13,
       "entry": 206
     },
     {
       "id": "ai",
-      "count": 670,
+      "count": 669,
       "skills": 7,
       "entry": 113
     },
