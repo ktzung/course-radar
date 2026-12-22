@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T00:53:20.052Z",
+  "generatedAt": "2026-12-22T02:59:19.002Z",
   "source": {
     "id": "mit-ocw",
     "name": "MIT OpenCourseWare",
@@ -32,7 +32,7 @@
     "pdf": 3319,
     "slides": 2,
     "bytes": 2203104000,
-    "verified": 176,
+    "verified": 205,
     "dropped": 0,
     "kinds": {
       "notes": 2421,
@@ -3765,8 +3765,8 @@
       },
       "totalDocuments": 36,
       "truncated": true,
-      "verifiedCount": 0,
-      "checkedCount": 0,
+      "verifiedCount": 6,
+      "checkedCount": 6,
       "documents": [
         {
           "title": "Lab 0",
@@ -3777,9 +3777,9 @@
           "sectionLabel": "Laboratory Assignments",
           "sizeBytes": 682000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_lab0",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-22T02:59:19.002Z"
         },
         {
           "title": "Lab 1",
@@ -3790,9 +3790,9 @@
           "sectionLabel": "Laboratory Assignments",
           "sizeBytes": 671000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_lab1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-22T02:59:19.002Z"
         },
         {
           "title": "Lab 2",
@@ -3803,9 +3803,9 @@
           "sectionLabel": "Laboratory Assignments",
           "sizeBytes": 627000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_lab2",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-22T02:59:19.002Z"
         },
         {
           "title": "Lab 3",
@@ -3816,9 +3816,9 @@
           "sectionLabel": "Laboratory Assignments",
           "sizeBytes": 649000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_lab3",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-22T02:59:19.002Z"
         },
         {
           "title": "Lab 4",
@@ -3829,9 +3829,9 @@
           "sectionLabel": "Laboratory Assignments",
           "sizeBytes": 679000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_lab4",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-22T02:59:19.002Z"
         },
         {
           "title": "Lab 5",
@@ -3842,9 +3842,9 @@
           "sectionLabel": "Laboratory Assignments",
           "sizeBytes": 851000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_lab5",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-22T02:59:19.002Z"
         },
         {
           "title": "Final, Fall 2007",
@@ -4102,8 +4102,8 @@
       },
       "totalDocuments": 35,
       "truncated": true,
-      "verifiedCount": 0,
-      "checkedCount": 0,
+      "verifiedCount": 23,
+      "checkedCount": 23,
       "documents": [
         {
           "title": "MIT6_830F10_lec01.pdf",
@@ -4114,9 +4114,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 399000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/resources/mit6_830f10_lec01",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-22T02:59:19.002Z"
         },
         {
           "title": "MIT6_830F10_lec02.pdf",
@@ -4127,9 +4127,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 86000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/resources/mit6_830f10_lec02",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-22T02:59:19.002Z"
         },
         {
           "title": "MIT6_830F10_lec03.pdf",
@@ -4140,9 +4140,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 95000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/resources/mit6_830f10_lec03",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-22T02:59:19.002Z"
         },
         {
           "title": "MIT6_830F10_lec04.pdf",
@@ -4153,9 +4153,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 231000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/resources/mit6_830f10_lec04",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-22T02:59:19.002Z"
         },
         {
           "title": "MIT6_830F10_lec05.pdf",
@@ -4166,9 +4166,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 264000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/resources/mit6_830f10_lec05",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-22T02:59:19.002Z"
         },
         {
           "title": "MIT6_830F10_lec06.pdf",
@@ -4179,9 +4179,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 210000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/resources/mit6_830f10_lec06",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-22T02:59:19.002Z"
         },
         {
           "title": "MIT6_830F10_lec07.pdf",
@@ -4192,9 +4192,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 117000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/resources/mit6_830f10_lec07",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-22T02:59:19.002Z"
         },
         {
           "title": "MIT6_830F10_lec08.pdf",
@@ -4205,9 +4205,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 58000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/resources/mit6_830f10_lec07b",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-22T02:59:19.002Z"
         },
         {
           "title": "MIT6_830F10_lec09_selinger.pdf",
@@ -4218,9 +4218,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 137000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/resources/mit6_830f10_lec09_selinger",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-22T02:59:19.002Z"
         },
         {
           "title": "MIT6_830F10_lec09.pdf",
@@ -4231,9 +4231,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 153000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/resources/mit6_830f10_lec09",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-22T02:59:19.002Z"
         },
         {
           "title": "MIT6_830F10_lec10.pdf",
@@ -4244,9 +4244,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 90000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/resources/mit6_830f10_lec10",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-22T02:59:19.002Z"
         },
         {
           "title": "MIT6_830F10_lec11.pdf",
@@ -4257,9 +4257,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 67000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/resources/mit6_830f10_lec11",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-22T02:59:19.002Z"
         },
         {
           "title": "MIT6_830F10_lec12.pdf",
@@ -4270,9 +4270,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 83000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/resources/mit6_830f10_lec12",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-22T02:59:19.002Z"
         },
         {
           "title": "MIT6_830F10_lec13.pdf",
@@ -4283,9 +4283,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 62000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/resources/mit6_830f10_lec13",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-22T02:59:19.002Z"
         },
         {
           "title": "MIT6_830F10_lec14.pdf",
@@ -4296,9 +4296,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 61000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/resources/mit6_830f10_lec14",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-22T02:59:19.002Z"
         },
         {
           "title": "MIT6_830F10_lec15.pdf",
@@ -4309,9 +4309,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 29000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/resources/mit6_830f10_lec15",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-22T02:59:19.002Z"
         },
         {
           "title": "MIT6_830F10_lec16.pdf",
@@ -4322,9 +4322,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 34000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/resources/mit6_830f10_lec16",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-22T02:59:19.002Z"
         },
         {
           "title": "MIT6_830F10_lec17.pdf",
@@ -4335,9 +4335,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 51000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/resources/mit6_830f10_lec17",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-22T02:59:19.002Z"
         },
         {
           "title": "MIT6_830F10_lec18.pdf",
@@ -4348,9 +4348,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 833000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/resources/mit6_830f10_lec18",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-22T02:59:19.002Z"
         },
         {
           "title": "MIT6_830F10_lec19.pdf",
@@ -4361,9 +4361,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 43000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/resources/mit6_830f10_lec19",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-22T02:59:19.002Z"
         },
         {
           "title": "MIT6_830F10_lec20.pdf",
@@ -4374,9 +4374,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 132000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/resources/mit6_830f10_lec20",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-22T02:59:19.002Z"
         },
         {
           "title": "MIT6_830F10_lec20b.pdf",
@@ -4387,9 +4387,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 203000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/resources/mit6_830f10_lec20b",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-22T02:59:19.002Z"
         },
         {
           "title": "MIT6_830F10_lab1.pdf",
@@ -4400,9 +4400,9 @@
           "sectionLabel": "Laboratory Assignments",
           "sizeBytes": 148000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/resources/mit6_830f10_lab1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-22T02:59:19.002Z"
         },
         {
           "title": "MIT6_830F10_lab2.pdf",

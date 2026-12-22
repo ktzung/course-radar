@@ -17,12 +17,12 @@
         "kind": "careers",
         "url": "https://10up.com/careers/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:14.624Z"
+        "at": "2026-12-22T02:58:13.578Z"
       }
     ],
     "notes": "đã thử: greenhouse:10up·cache·lỗi, lever:10up·cache·lỗi, ashby:10up·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -68,7 +68,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 5,
       "entry": 0,
@@ -103,8 +103,8 @@
     "careersUrl": "https://1password.com/careers",
     "blurb": "The world’s most-loved password manager.",
     "state": "hiring",
-    "stateReason": "62 tin đang mở trên ashby",
-    "rolesLive": 62,
+    "stateReason": "61 tin đang mở trên ashby",
+    "rolesLive": 61,
     "board": {
       "provider": "ashby",
       "slug": "1password",
@@ -117,6 +117,11 @@
     "evidence": [
       {
         "kind": "posting",
+        "url": "https://jobs.ashbyhq.com/1password/3f2190c2-e843-43a9-9037-dc6c46e67912",
+        "quote": "Senior Manager, Technical Talent Acquisition — Remote (United States | Canada)"
+      },
+      {
+        "kind": "posting",
         "url": "https://jobs.ashbyhq.com/1password/d91e63b2-abb3-4722-a1ec-280e81604b0b",
         "quote": "Account Executive, Enterprise — Future Opportunities (San Francisco, Chicago, New York) — United States"
       },
@@ -124,18 +129,13 @@
         "kind": "posting",
         "url": "https://jobs.ashbyhq.com/1password/4ff46f84-a5c9-4232-84b6-1dfa8e737148",
         "quote": "Sales Engineer (French) SMB — United Kingdom"
-      },
-      {
-        "kind": "posting",
-        "url": "https://jobs.ashbyhq.com/1password/42e39877-8c7c-4f18-9d42-336777df1de9",
-        "quote": "Principal Engineer, Product Engineering — Remote (United States | Canada)"
       }
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
-      "roles": 62,
+      "roles": 61,
       "entry": 6,
       "vnOpen": 0,
       "salary": 2,
@@ -165,12 +165,6 @@
           "group": "infra"
         },
         {
-          "id": "csharp",
-          "count": 7,
-          "label": "C#",
-          "group": "lang"
-        },
-        {
           "id": "testing",
           "count": 7,
           "label": "Testing/TDD",
@@ -181,6 +175,12 @@
           "count": 6,
           "label": "AWS",
           "group": "infra"
+        },
+        {
+          "id": "csharp",
+          "count": 6,
+          "label": "C#",
+          "group": "lang"
         },
         {
           "id": "cicd",
@@ -209,12 +209,12 @@
         "kind": "careers",
         "url": "https://att.jobs",
         "quote": "HTTP 0",
-        "at": "2026-12-21T00:52:19.886Z"
+        "at": "2026-12-22T02:58:17.692Z"
       }
     ],
     "notes": "đã thử: greenhouse:att·cache·lỗi, lever:att·cache·lỗi, ashby:att·cache·lỗi, greenhouse:at-t·cache·lỗi, lever:at-t·cache·lỗi, ashby:at-t·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -241,12 +241,12 @@
         "kind": "careers",
         "url": "https://www.toptal.com/developers",
         "quote": "HTTP 403",
-        "at": "2026-12-21T00:52:14.579Z"
+        "at": "2026-12-22T02:58:13.238Z"
       }
     ],
     "notes": "đã thử: greenhouse:adevait·cache·lỗi, lever:adevait·cache·lỗi, ashby:adevait·cache·lỗi, greenhouse:adeva·cache·lỗi, lever:adeva·cache·lỗi, ashby:adeva·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -262,8 +262,8 @@
     "careersUrl": "https://affirm.com/careers",
     "blurb": "financial technology company that offers point-of-sale financing options to consumers.",
     "state": "hiring",
-    "stateReason": "218 tin đang mở trên greenhouse",
-    "rolesLive": 218,
+    "stateReason": "212 tin đang mở trên greenhouse",
+    "rolesLive": 212,
     "board": {
       "provider": "greenhouse",
       "slug": "affirm",
@@ -292,52 +292,52 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
-      "roles": 218,
-      "entry": 30,
+      "roles": 212,
+      "entry": 29,
       "vnOpen": 0,
-      "salary": 130,
+      "salary": 126,
       "topSkills": [
         {
           "id": "async",
-          "count": 184,
+          "count": 179,
           "label": "Làm việc async",
           "group": "soft"
         },
         {
           "id": "python",
-          "count": 119,
+          "count": 117,
           "label": "Python",
           "group": "lang"
         },
         {
           "id": "ownership",
-          "count": 102,
+          "count": 99,
           "label": "Ownership/viết tài liệu",
           "group": "soft"
         },
         {
           "id": "kotlin",
-          "count": 89,
+          "count": 87,
           "label": "Kotlin",
           "group": "lang"
         },
         {
           "id": "aws",
-          "count": 80,
+          "count": 78,
           "label": "AWS",
           "group": "infra"
         },
         {
           "id": "kubernetes",
-          "count": 77,
+          "count": 75,
           "label": "Kubernetes",
           "group": "infra"
         },
         {
           "id": "mysql",
-          "count": 68,
+          "count": 66,
           "label": "MySQL",
           "group": "data"
         },
@@ -368,12 +368,12 @@
         "kind": "careers",
         "url": "https://agentfire.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:14.619Z"
+        "at": "2026-12-22T02:58:13.303Z"
       }
     ],
     "notes": "đã thử: greenhouse:agentfire·cache·lỗi, lever:agentfire·cache·lỗi, ashby:agentfire·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -409,7 +409,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -436,12 +436,12 @@
         "kind": "careers",
         "url": "https://airtreks.com/about",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:14.924Z"
+        "at": "2026-12-22T02:58:13.867Z"
       }
     ],
     "notes": "đã thử: greenhouse:airtreks·cache·lỗi, lever:airtreks·cache·lỗi, ashby:airtreks·cache·lỗi, greenhouse:about·cache·lỗi, lever:about·cache·lỗi, ashby:about·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -468,12 +468,12 @@
         "kind": "careers",
         "url": "https://alley.com/careers/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:16.698Z"
+        "at": "2026-12-22T02:58:13.948Z"
       }
     ],
     "notes": "đã thử: greenhouse:alley·cache·lỗi, lever:alley·cache·lỗi, ashby:alley·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -500,12 +500,12 @@
         "kind": "careers",
         "url": "https://arkency.com/join-our-team",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:17.459Z"
+        "at": "2026-12-22T02:58:15.223Z"
       }
     ],
     "notes": "đã thử: greenhouse:arkency·cache·lỗi, lever:arkency·cache·lỗi, ashby:arkency·cache·lỗi, greenhouse:join-our-team·cache·lỗi, lever:join-our-team·cache·lỗi, ashby:join-our-team·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -551,12 +551,12 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 16,
       "entry": 4,
       "vnOpen": 0,
-      "salary": 1,
+      "salary": 2,
       "topSkills": [
         {
           "id": "async",
@@ -636,7 +636,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 1,
       "entry": 0,
@@ -652,8 +652,8 @@
     "careersUrl": "https://assemblyai.com/careers",
     "blurb": "AI models to transcribe and understand speech.",
     "state": "hiring",
-    "stateReason": "20 tin đang mở trên greenhouse",
-    "rolesLive": 20,
+    "stateReason": "21 tin đang mở trên greenhouse",
+    "rolesLive": 21,
     "board": {
       "provider": "greenhouse",
       "slug": "assemblyai",
@@ -676,28 +676,28 @@
       },
       {
         "kind": "posting",
-        "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4765275005",
-        "quote": "Business Development Representative — San Francisco, Remote - New York"
+        "url": "https://job-boards.greenhouse.io/assemblyai/jobs/4766325005",
+        "quote": "Business Development Representative — London, Remote - New York"
       }
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
-      "roles": 20,
+      "roles": 21,
       "entry": 14,
       "vnOpen": 0,
-      "salary": 7,
+      "salary": 9,
       "topSkills": [
         {
           "id": "python",
-          "count": 8,
+          "count": 9,
           "label": "Python",
           "group": "lang"
         },
         {
           "id": "llm",
-          "count": 6,
+          "count": 8,
           "label": "LLM",
           "group": "ai"
         },
@@ -706,12 +706,6 @@
           "count": 4,
           "label": "Làm việc async",
           "group": "soft"
-        },
-        {
-          "id": "testing",
-          "count": 4,
-          "label": "Testing/TDD",
-          "group": "practice"
         },
         {
           "id": "aws",
@@ -726,16 +720,22 @@
           "group": "lang"
         },
         {
+          "id": "pytorch",
+          "count": 3,
+          "label": "PyTorch",
+          "group": "ai"
+        },
+        {
+          "id": "testing",
+          "count": 3,
+          "label": "Testing/TDD",
+          "group": "practice"
+        },
+        {
           "id": "typescript",
           "count": 3,
           "label": "TypeScript",
           "group": "lang"
-        },
-        {
-          "id": "azure",
-          "count": 2,
-          "label": "Azure",
-          "group": "infra"
         }
       ]
     }
@@ -758,12 +758,12 @@
         "kind": "careers",
         "url": "https://aurity.co/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:18.404Z"
+        "at": "2026-12-22T02:58:16.561Z"
       }
     ],
     "notes": "đã thử: greenhouse:aurity·cache·lỗi, lever:aurity·cache·lỗi, ashby:aurity·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -804,7 +804,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 2,
       "entry": 1,
@@ -833,8 +833,8 @@
     "careersUrl": "https://okta.com/company/careers",
     "blurb": "Zero-friction authentication and authorization for developers.",
     "state": "hiring",
-    "stateReason": "330 tin đang mở trên greenhouse",
-    "rolesLive": 330,
+    "stateReason": "338 tin đang mở trên greenhouse",
+    "rolesLive": 338,
     "board": {
       "provider": "greenhouse",
       "slug": "okta",
@@ -863,58 +863,58 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
-      "roles": 330,
+      "roles": 338,
       "entry": 26,
       "vnOpen": 0,
       "salary": 0,
       "topSkills": [
         {
           "id": "ml",
-          "count": 173,
+          "count": 177,
           "label": "Machine Learning",
           "group": "ai"
         },
         {
           "id": "aws",
-          "count": 135,
+          "count": 136,
           "label": "AWS",
           "group": "infra"
         },
         {
           "id": "security",
-          "count": 132,
+          "count": 135,
           "label": "Security",
           "group": "practice"
         },
         {
           "id": "testing",
-          "count": 82,
+          "count": 84,
           "label": "Testing/TDD",
           "group": "practice"
         },
         {
           "id": "java",
-          "count": 81,
+          "count": 83,
           "label": "Java",
           "group": "lang"
         },
         {
           "id": "cicd",
-          "count": 78,
+          "count": 77,
           "label": "CI/CD",
           "group": "infra"
         },
         {
           "id": "kubernetes",
-          "count": 70,
+          "count": 71,
           "label": "Kubernetes",
           "group": "infra"
         },
         {
           "id": "gcp",
-          "count": 65,
+          "count": 67,
           "label": "Google Cloud",
           "group": "infra"
         }
@@ -939,12 +939,12 @@
         "kind": "careers",
         "url": "https://authenticff.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:18.132Z"
+        "at": "2026-12-22T02:58:15.868Z"
       }
     ],
     "notes": "đã thử: greenhouse:authenticff·cache·lỗi, lever:authenticff·cache·lỗi, ashby:authenticff·cache·lỗi, greenhouse:authentic-f-f·cache·lỗi, lever:authentic-f-f·cache·lỗi, ashby:authentic-f-f·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -971,12 +971,12 @@
         "kind": "careers",
         "url": "https://automattic.com/work-with-us/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:18.271Z"
+        "at": "2026-12-22T02:58:16.481Z"
       }
     ],
     "notes": "đã thử: greenhouse:automattic·cache·lỗi, lever:automattic·cache·lỗi, ashby:automattic·cache·lỗi, greenhouse:work-with-us·cache·lỗi, lever:work-with-us·cache·lỗi, ashby:work-with-us·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -1003,12 +1003,12 @@
         "kind": "careers",
         "url": "https://www.avallain.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:19.282Z"
+        "at": "2026-12-22T02:58:16.922Z"
       }
     ],
     "notes": "đã thử: greenhouse:avallain·cache·lỗi, lever:avallain·cache·lỗi, ashby:avallain·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -1044,7 +1044,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -1071,12 +1071,12 @@
         "kind": "careers",
         "url": "https://www.axelerant.com/careers",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:20.977Z"
+        "at": "2026-12-22T02:58:18.014Z"
       }
     ],
     "notes": "đã thử: greenhouse:axelerant·cache·lỗi, lever:axelerant·cache·lỗi, ashby:axelerant·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -1103,12 +1103,12 @@
         "kind": "careers",
         "url": "https://www.bandlab.com/careers",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:19.750Z"
+        "at": "2026-12-22T02:58:17.542Z"
       }
     ],
     "notes": "đã thử: greenhouse:bandlab·cache·lỗi, lever:bandlab·cache·lỗi, ashby:bandlab·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -1135,12 +1135,12 @@
         "kind": "careers",
         "url": "https://baremetrics.com/about",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:19.485Z"
+        "at": "2026-12-22T02:58:17.053Z"
       }
     ],
     "notes": "đã thử: greenhouse:baremetrics·cache·lỗi, lever:baremetrics·cache·lỗi, ashby:baremetrics·cache·lỗi, greenhouse:about·cache·lỗi, lever:about·cache·lỗi, ashby:about·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -1167,12 +1167,12 @@
         "kind": "careers",
         "url": "https://basecamp.com/about",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:19.673Z"
+        "at": "2026-12-22T02:58:17.273Z"
       }
     ],
     "notes": "đã thử: greenhouse:basecamp·cache·lỗi, lever:basecamp·cache·lỗi, ashby:basecamp·cache·lỗi, greenhouse:about·cache·lỗi, lever:about·cache·lỗi, ashby:about·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -1218,7 +1218,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 16,
       "entry": 5,
@@ -1294,12 +1294,12 @@
         "kind": "careers",
         "url": "https://www.bebanjo.com/company/careers",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:20.537Z"
+        "at": "2026-12-22T02:58:18.271Z"
       }
     ],
     "notes": "đã thử: greenhouse:bebanjo·cache·lỗi, lever:bebanjo·cache·lỗi, ashby:bebanjo·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -1331,12 +1331,12 @@
         "kind": "careers",
         "url": "https://bilsteingroup.com/en/career/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:20.871Z"
+        "at": "2026-12-22T02:58:18.927Z"
       }
     ],
     "notes": "đã thử: greenhouse:bilsteingroup·cache·lỗi, lever:bilsteingroup·cache·lỗi, ashby:bilsteingroup·cache·lỗi, greenhouse:en·cache·lỗi, lever:en·cache·lỗi, ashby:en·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -1382,7 +1382,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 12,
       "entry": 1,
@@ -1447,8 +1447,8 @@
     "careersUrl": "https://blend.com/company/careers",
     "blurb": "Fintech.",
     "state": "hiring",
-    "stateReason": "8 tin đang mở trên greenhouse",
-    "rolesLive": 8,
+    "stateReason": "7 tin đang mở trên greenhouse",
+    "rolesLive": 7,
     "board": {
       "provider": "greenhouse",
       "slug": "blend",
@@ -1477,23 +1477,17 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
-      "roles": 8,
-      "entry": 3,
+      "roles": 7,
+      "entry": 2,
       "vnOpen": 0,
-      "salary": 8,
+      "salary": 7,
       "topSkills": [
         {
           "id": "a11y",
-          "count": 7,
+          "count": 6,
           "label": "Accessibility",
-          "group": "practice"
-        },
-        {
-          "id": "security",
-          "count": 3,
-          "label": "Security",
           "group": "practice"
         },
         {
@@ -1531,6 +1525,12 @@
           "count": 2,
           "label": "Node.js",
           "group": "backend"
+        },
+        {
+          "id": "postgres",
+          "count": 2,
+          "label": "PostgreSQL",
+          "group": "data"
         }
       ]
     }
@@ -1553,12 +1553,12 @@
         "kind": "careers",
         "url": "https://www.bluespark.com/careers/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:20.699Z"
+        "at": "2026-12-22T02:58:18.854Z"
       }
     ],
     "notes": "đã thử: greenhouse:bluespark·cache·lỗi, lever:bluespark·cache·lỗi, ashby:bluespark·cache·lỗi, greenhouse:bluespark-labs·cache·lỗi, lever:bluespark-labs·cache·lỗi, ashby:bluespark-labs·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -1585,12 +1585,12 @@
         "kind": "careers",
         "url": "https://www.smily.com/company/jobs",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:21.142Z"
+        "at": "2026-12-22T02:58:18.506Z"
       }
     ],
     "notes": "đã thử: greenhouse:smily·cache·lỗi, lever:smily·cache·lỗi, ashby:smily·cache·lỗi, greenhouse:bookingsync·cache·lỗi, lever:bookingsync·cache·lỗi, ashby:bookingsync·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -1636,7 +1636,7 @@
     ],
     "notes": "1 tin mở cho ứng viên VN/APAC/toàn cầu",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 5,
       "entry": 2,
@@ -1726,7 +1726,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 2,
       "entry": 0,
@@ -1772,12 +1772,12 @@
         "kind": "careers",
         "url": "https://bugfender.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:21.379Z"
+        "at": "2026-12-22T02:58:19.114Z"
       }
     ],
     "notes": "đã thử: greenhouse:bugfender·cache·lỗi, lever:bugfender·cache·lỗi, ashby:bugfender·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -1804,12 +1804,12 @@
         "kind": "careers",
         "url": "https://www.buttercloud.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:21.382Z"
+        "at": "2026-12-22T02:58:19.165Z"
       }
     ],
     "notes": "đã thử: greenhouse:buttercloud·cache·lỗi, lever:buttercloud·cache·lỗi, ashby:buttercloud·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -1855,7 +1855,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 3,
       "entry": 0,
@@ -1919,12 +1919,12 @@
         "kind": "careers",
         "url": "https://cadasta.org/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:21.372Z"
+        "at": "2026-12-22T02:58:19.210Z"
       }
     ],
     "notes": "đã thử: greenhouse:cadasta·cache·lỗi, lever:cadasta·cache·lỗi, ashby:cadasta·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -1940,8 +1940,8 @@
     "careersUrl": "https://calm.com/careers",
     "blurb": "improve your health and happiness.",
     "state": "hiring",
-    "stateReason": "3 tin đang mở trên greenhouse",
-    "rolesLive": 3,
+    "stateReason": "2 tin đang mở trên greenhouse",
+    "rolesLive": 2,
     "board": {
       "provider": "greenhouse",
       "slug": "calm",
@@ -1961,18 +1961,13 @@
         "kind": "posting",
         "url": "https://job-boards.greenhouse.io/calm/jobs/8941877002",
         "quote": "Senior Data Scientist - Retention & Lifecycle — US Remote, Remote, United States"
-      },
-      {
-        "kind": "posting",
-        "url": "https://job-boards.greenhouse.io/calm/jobs/8966813002",
-        "quote": "Senior Product Designer — Remote, United States"
       }
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
-      "roles": 3,
+      "roles": 2,
       "entry": 0,
       "vnOpen": 0,
       "salary": 0,
@@ -1984,28 +1979,10 @@
           "group": "data"
         },
         {
-          "id": "android",
-          "count": 1,
-          "label": "Android",
-          "group": "mobile"
-        },
-        {
           "id": "dbt",
           "count": 1,
           "label": "dbt",
           "group": "data"
-        },
-        {
-          "id": "figma",
-          "count": 1,
-          "label": "Figma",
-          "group": "design"
-        },
-        {
-          "id": "ios",
-          "count": 1,
-          "label": "iOS",
-          "group": "mobile"
         },
         {
           "id": "ml",
@@ -2024,6 +2001,12 @@
           "count": 1,
           "label": "SQL",
           "group": "lang"
+        },
+        {
+          "id": "testing",
+          "count": 1,
+          "label": "Testing/TDD",
+          "group": "practice"
         }
       ]
     }
@@ -2065,7 +2048,7 @@
     ],
     "notes": "144 tin mở cho ứng viên VN/APAC/toàn cầu",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 319,
       "entry": 12,
@@ -2160,7 +2143,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 6,
       "entry": 1,
@@ -2206,12 +2189,12 @@
         "kind": "careers",
         "url": "https://www.chef.io/careers",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:21.743Z"
+        "at": "2026-12-22T02:58:20.185Z"
       }
     ],
     "notes": "đã thử: greenhouse:chef·cache·lỗi, lever:chef·cache·lỗi, ashby:chef·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -2238,12 +2221,12 @@
         "kind": "careers",
         "url": "https://ciaobambino.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:21.703Z"
+        "at": "2026-12-22T02:58:19.865Z"
       }
     ],
     "notes": "đã thử: greenhouse:ciaobambino·cache·lỗi, lever:ciaobambino·cache·lỗi, ashby:ciaobambino·cache·lỗi, greenhouse:ciao-bambino·cache·lỗi, lever:ciao-bambino·cache·lỗi, ashby:ciao-bambino·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -2270,12 +2253,12 @@
         "kind": "careers",
         "url": "https://www.apica.io/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:23.031Z"
+        "at": "2026-12-22T02:58:20.819Z"
       }
     ],
     "notes": "đã thử: greenhouse:apica·cache·lỗi, lever:apica·cache·lỗi, ashby:apica·cache·lỗi, greenhouse:circonus·cache·lỗi, lever:circonus·cache·lỗi, ashby:circonus·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -2302,12 +2285,12 @@
         "kind": "careers",
         "url": "https://lumenalta.com/remote-jobs",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:22.886Z"
+        "at": "2026-12-22T02:58:20.773Z"
       }
     ],
     "notes": "đã thử: greenhouse:lumenalta·cache·lỗi, lever:lumenalta·cache·lỗi, ashby:lumenalta·cache·lỗi, greenhouse:clevertech·cache·lỗi, lever:clevertech·cache·lỗi, ashby:clevertech·cache·lỗi, greenhouse:remote-jobs·cache·lỗi, lever:remote-jobs·cache·lỗi, ashby:remote-jobs·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -2334,12 +2317,12 @@
         "kind": "careers",
         "url": "https://www.codeweavers.com/jobs",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:23.046Z"
+        "at": "2026-12-22T02:58:21.534Z"
       }
     ],
     "notes": "đã thử: greenhouse:codeweavers·cache·lỗi, lever:codeweavers·cache·lỗi, ashby:codeweavers·cache·lỗi, greenhouse:about·cache·lỗi, lever:about·cache·lỗi, ashby:about·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -2355,8 +2338,8 @@
     "careersUrl": "https://cloudbees.com/products/codeship",
     "blurb": "SaaS Continuous Delivery",
     "state": "hiring",
-    "stateReason": "22 tin đang mở trên ashby",
-    "rolesLive": 22,
+    "stateReason": "23 tin đang mở trên ashby",
+    "rolesLive": 23,
     "board": {
       "provider": "ashby",
       "slug": "cloudbees",
@@ -2369,6 +2352,11 @@
     "evidence": [
       {
         "kind": "posting",
+        "url": "https://jobs.ashbyhq.com/cloudbees/300a1b77-d025-48f9-8259-b62f077b50d5",
+        "quote": "Solutions Engineer - UAE & MEA Territories — United Arab Emirates"
+      },
+      {
+        "kind": "posting",
         "url": "https://jobs.ashbyhq.com/cloudbees/df6ed1cc-61d8-4097-95d6-474f9afa6a2e",
         "quote": "Account Executive - Federal — Remote - US"
       },
@@ -2376,69 +2364,64 @@
         "kind": "posting",
         "url": "https://jobs.ashbyhq.com/cloudbees/19e22835-8595-4041-a451-6db828843af4",
         "quote": "Security GRC Engineer — London"
-      },
-      {
-        "kind": "posting",
-        "url": "https://jobs.ashbyhq.com/cloudbees/48a24923-0657-4a11-a863-c33bf5d4d07f",
-        "quote": "Business Development Representative — Denver, CO"
       }
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
-      "roles": 22,
-      "entry": 9,
+      "roles": 23,
+      "entry": 10,
       "vnOpen": 0,
       "salary": 6,
       "topSkills": [
         {
           "id": "cicd",
-          "count": 22,
+          "count": 23,
           "label": "CI/CD",
           "group": "infra"
         },
         {
           "id": "security",
-          "count": 22,
+          "count": 23,
           "label": "Security",
           "group": "practice"
         },
         {
           "id": "testing",
-          "count": 22,
+          "count": 23,
           "label": "Testing/TDD",
           "group": "practice"
         },
         {
           "id": "aws",
-          "count": 11,
+          "count": 12,
           "label": "AWS",
           "group": "infra"
         },
         {
           "id": "kubernetes",
-          "count": 9,
+          "count": 10,
           "label": "Kubernetes",
           "group": "infra"
         },
         {
-          "id": "java",
-          "count": 7,
-          "label": "Java",
-          "group": "lang"
-        },
-        {
           "id": "docker",
-          "count": 6,
+          "count": 7,
           "label": "Docker",
           "group": "infra"
         },
         {
           "id": "gcp",
-          "count": 6,
+          "count": 7,
           "label": "Google Cloud",
           "group": "infra"
+        },
+        {
+          "id": "git",
+          "count": 7,
+          "label": "Git",
+          "group": "practice"
         }
       ]
     }
@@ -2475,7 +2458,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 2,
       "entry": 0,
@@ -2534,7 +2517,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 9,
       "entry": 1,
@@ -2610,12 +2593,12 @@
         "kind": "careers",
         "url": "https://www.continu.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:23.448Z"
+        "at": "2026-12-22T02:58:21.220Z"
       }
     ],
     "notes": "đã thử: greenhouse:continu·cache·lỗi, lever:continu·cache·lỗi, ashby:continu·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -2651,7 +2634,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -2678,12 +2661,12 @@
         "kind": "careers",
         "url": "https://crosscan.com/en/crosscan/jobs",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:25.860Z"
+        "at": "2026-12-22T02:58:24.403Z"
       }
     ],
     "notes": "đã thử: greenhouse:crosscan·cache·lỗi, lever:crosscan·cache·lỗi, ashby:crosscan·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -2710,12 +2693,12 @@
         "kind": "careers",
         "url": "https://app.crossover.com/x/marketplace/available-jobs",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:23.780Z"
+        "at": "2026-12-22T02:58:21.721Z"
       }
     ],
     "notes": "đã thử: greenhouse:app·cache·lỗi, lever:app·cache·lỗi, ashby:app·cache·lỗi, greenhouse:crossover·cache·lỗi, lever:crossover·cache·lỗi, ashby:crossover·cache·lỗi, greenhouse:marketplace·cache·lỗi, lever:marketplace·cache·lỗi, ashby:marketplace·cache·lỗi, greenhouse:available-jobs·cache·lỗi, lever:available-j",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -2731,8 +2714,8 @@
     "careersUrl": "https://customer.io/careers",
     "blurb": "Customer engagement platform. 100% remote and globally distributed team. Go, MySQL, Typescript, Ember, React, etc",
     "state": "hiring",
-    "stateReason": "14 tin đang mở trên greenhouse",
-    "rolesLive": 14,
+    "stateReason": "13 tin đang mở trên greenhouse",
+    "rolesLive": 13,
     "board": {
       "provider": "greenhouse",
       "slug": "customerio",
@@ -2761,30 +2744,18 @@
     ],
     "notes": "5 tin mở cho ứng viên VN/APAC/toàn cầu",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
-      "roles": 14,
+      "roles": 13,
       "entry": 3,
       "vnOpen": 5,
-      "salary": 9,
+      "salary": 8,
       "topSkills": [
         {
           "id": "async",
-          "count": 2,
+          "count": 1,
           "label": "Làm việc async",
           "group": "soft"
-        },
-        {
-          "id": "ownership",
-          "count": 2,
-          "label": "Ownership/viết tài liệu",
-          "group": "soft"
-        },
-        {
-          "id": "figma",
-          "count": 1,
-          "label": "Figma",
-          "group": "design"
         },
         {
           "id": "javascript",
@@ -2793,16 +2764,16 @@
           "group": "lang"
         },
         {
+          "id": "ownership",
+          "count": 1,
+          "label": "Ownership/viết tài liệu",
+          "group": "soft"
+        },
+        {
           "id": "snowflake",
           "count": 1,
           "label": "Snowflake",
           "group": "data"
-        },
-        {
-          "id": "testing",
-          "count": 1,
-          "label": "Testing/TDD",
-          "group": "practice"
         }
       ]
     }
@@ -2825,12 +2796,12 @@
         "kind": "careers",
         "url": "https://dnsimple.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:25.907Z"
+        "at": "2026-12-22T02:58:23.739Z"
       }
     ],
     "notes": "đã thử: greenhouse:dnsimple·cache·lỗi, lever:dnsimple·cache·lỗi, ashby:dnsimple·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -2857,12 +2828,12 @@
         "kind": "careers",
         "url": "https://www.datacose.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:25.083Z"
+        "at": "2026-12-22T02:58:22.581Z"
       }
     ],
     "notes": "đã thử: greenhouse:datacose·cache·lỗi, lever:datacose·cache·lỗi, ashby:datacose·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -2889,12 +2860,12 @@
         "kind": "careers",
         "url": "https://www.ibm.com/products/datastax",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:25.382Z"
+        "at": "2026-12-22T02:58:22.664Z"
       }
     ],
     "notes": "đã thử: greenhouse:datastax·cache·lỗi, lever:datastax·cache·lỗi, ashby:datastax·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -2910,8 +2881,8 @@
     "careersUrl": "https://careers.datadoghq.com",
     "blurb": "Easy to use and scalable monitoring systems for modern and dynamic infrastructure. Distributed team with offices in New York, Boston and Paris. Engineers based all around the world.",
     "state": "hiring",
-    "stateReason": "392 tin đang mở trên greenhouse",
-    "rolesLive": 392,
+    "stateReason": "395 tin đang mở trên greenhouse",
+    "rolesLive": 395,
     "board": {
       "provider": "greenhouse",
       "slug": "datadog",
@@ -2940,46 +2911,46 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
-      "roles": 392,
+      "roles": 395,
       "entry": 131,
       "vnOpen": 0,
       "salary": 3,
       "topSkills": [
         {
           "id": "observability",
-          "count": 391,
+          "count": 394,
           "label": "Observability",
           "group": "infra"
         },
         {
           "id": "security",
-          "count": 73,
+          "count": 77,
           "label": "Security",
           "group": "practice"
         },
         {
           "id": "kubernetes",
-          "count": 71,
+          "count": 72,
           "label": "Kubernetes",
           "group": "infra"
         },
         {
           "id": "aws",
-          "count": 60,
+          "count": 62,
           "label": "AWS",
           "group": "infra"
         },
         {
           "id": "azure",
-          "count": 59,
+          "count": 61,
           "label": "Azure",
           "group": "infra"
         },
         {
           "id": "gcp",
-          "count": 59,
+          "count": 61,
           "label": "Google Cloud",
           "group": "infra"
         },
@@ -2991,7 +2962,7 @@
         },
         {
           "id": "golang",
-          "count": 32,
+          "count": 30,
           "label": "Go",
           "group": "lang"
         }
@@ -3016,12 +2987,12 @@
         "kind": "careers",
         "url": "https://manifesto.co.uk/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:26.218Z"
+        "at": "2026-12-22T02:58:23.633Z"
       }
     ],
     "notes": "đã thử: greenhouse:manifesto·cache·lỗi, lever:manifesto·cache·lỗi, ashby:manifesto·cache·lỗi, greenhouse:deeson·cache·lỗi, lever:deeson·cache·lỗi, ashby:deeson·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -3048,12 +3019,12 @@
         "kind": "careers",
         "url": "https://www.digitalocean.com/careers",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:25.349Z"
+        "at": "2026-12-22T02:58:23.157Z"
       }
     ],
     "notes": "đã thử: greenhouse:digitalocean·cache·lỗi, lever:digitalocean·cache·lỗi, ashby:digitalocean·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -3080,12 +3051,12 @@
         "kind": "careers",
         "url": "https://www.discourse.org/team",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:25.622Z"
+        "at": "2026-12-22T02:58:23.349Z"
       }
     ],
     "notes": "đã thử: greenhouse:discourse·cache·lỗi, lever:discourse·cache·lỗi, ashby:discourse·cache·lỗi, greenhouse:team·cache·lỗi, lever:team·cache·lỗi, ashby:team·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -3131,7 +3102,7 @@
     ],
     "notes": "16 tin mở cho ứng viên VN/APAC/toàn cầu",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 400,
       "entry": 0,
@@ -3220,7 +3191,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 28,
       "entry": 4,
@@ -3296,12 +3267,12 @@
         "kind": "careers",
         "url": "https://www.todoist.com/careers",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:26.256Z"
+        "at": "2026-12-22T02:58:24.407Z"
       }
     ],
     "notes": "đã thử: greenhouse:doist·cache·lỗi, lever:doist·cache·lỗi, ashby:doist·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -3328,12 +3299,12 @@
         "kind": "careers",
         "url": "https://dotnetos.org/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:26.140Z"
+        "at": "2026-12-22T02:58:23.885Z"
       }
     ],
     "notes": "đã thử: greenhouse:dotnetos·cache·lỗi, lever:dotnetos·cache·lỗi, ashby:dotnetos·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -3379,7 +3350,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 14,
       "entry": 1,
@@ -3455,12 +3426,12 @@
         "kind": "careers",
         "url": "https://classic.drupal.org/association/careers",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:28.386Z"
+        "at": "2026-12-22T02:58:25.575Z"
       }
     ],
     "notes": "đã thử: greenhouse:assoc·cache·lỗi, lever:assoc·cache·lỗi, ashby:assoc·cache·lỗi, greenhouse:drupal-association·cache·lỗi, lever:drupal-association·cache·lỗi, ashby:drupal-association·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -3487,12 +3458,12 @@
         "kind": "careers",
         "url": "https://duckduckgo.com/duckduckgo-help-pages/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:26.756Z"
+        "at": "2026-12-22T02:58:24.451Z"
       }
     ],
     "notes": "đã thử: greenhouse:duckduckgo·cache·lỗi, lever:duckduckgo·cache·lỗi, ashby:duckduckgo·cache·lỗi, greenhouse:duckduckgo-help-pages·cache·lỗi, lever:duckduckgo-help-pages·cache·lỗi, ashby:duckduckgo-help-pages·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -3519,12 +3490,12 @@
         "kind": "careers",
         "url": "https://easycomtec.com/homeoffice/developer",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:26.667Z"
+        "at": "2026-12-22T02:58:25.034Z"
       }
     ],
     "notes": "đã thử: greenhouse:easycomtec·cache·lỗi, lever:easycomtec·cache·lỗi, ashby:easycomtec·cache·lỗi, greenhouse:easycommunicationtechnology·cache·lỗi, lever:easycommunicationtechnology·cache·lỗi, ashby:easycommunicationtechnology·cache·lỗi, greenhouse:homeoffice·cache·lỗi, lever:homeoffice·cache·lỗi, ashby:home",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -3540,8 +3511,8 @@
     "careersUrl": "https://elastic.co",
     "blurb": "Open source search & analytics",
     "state": "hiring",
-    "stateReason": "323 tin đang mở trên greenhouse",
-    "rolesLive": 323,
+    "stateReason": "329 tin đang mở trên greenhouse",
+    "rolesLive": 329,
     "board": {
       "provider": "greenhouse",
       "slug": "elastic",
@@ -3554,50 +3525,50 @@
     "evidence": [
       {
         "kind": "posting",
-        "url": "https://jobs.elastic.co/jobs?gh_jid=7768040",
-        "quote": "Account Executive Public Sector — Belgium"
-      },
-      {
-        "kind": "posting",
-        "url": "https://jobs.elastic.co/jobs?gh_jid=8244449",
-        "quote": "Analytics Engineer, HR Analytics — United States"
-      },
-      {
-        "kind": "posting",
         "url": "https://jobs.elastic.co/jobs?gh_jid=8429707",
         "quote": "Area Vice President, SLED — United States"
+      },
+      {
+        "kind": "posting",
+        "url": "https://jobs.elastic.co/jobs?gh_jid=8493942",
+        "quote": "Backend Software Engineer - Response Ops (Application Experience) — Spain, Italy"
+      },
+      {
+        "kind": "posting",
+        "url": "https://jobs.elastic.co/jobs?gh_jid=8501881",
+        "quote": "Backend Software Engineer - Response Ops (Application Experience) — Greece, Italy"
       }
     ],
     "notes": "37 tin mở cho ứng viên VN/APAC/toàn cầu",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
-      "roles": 323,
-      "entry": 67,
+      "roles": 329,
+      "entry": 64,
       "vnOpen": 37,
       "salary": 0,
       "topSkills": [
         {
           "id": "elastic",
-          "count": 323,
+          "count": 329,
           "label": "Elasticsearch",
           "group": "data"
         },
         {
           "id": "observability",
-          "count": 323,
+          "count": 329,
           "label": "Observability",
           "group": "infra"
         },
         {
           "id": "security",
-          "count": 320,
+          "count": 326,
           "label": "Security",
           "group": "practice"
         },
         {
           "id": "async",
-          "count": 138,
+          "count": 149,
           "label": "Làm việc async",
           "group": "soft"
         },
@@ -3609,19 +3580,19 @@
         },
         {
           "id": "cicd",
-          "count": 64,
+          "count": 65,
           "label": "CI/CD",
           "group": "infra"
         },
         {
           "id": "ownership",
-          "count": 52,
+          "count": 64,
           "label": "Ownership/viết tài liệu",
           "group": "soft"
         },
         {
           "id": "serverless",
-          "count": 43,
+          "count": 54,
           "label": "Serverless",
           "group": "infra"
         }
@@ -3646,12 +3617,12 @@
         "kind": "careers",
         "url": "https://www.eloquentix.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:27.884Z"
+        "at": "2026-12-22T02:58:24.973Z"
       }
     ],
     "notes": "đã thử: greenhouse:eloquentix·cache·lỗi, lever:eloquentix·cache·lỗi, ashby:eloquentix·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -3678,12 +3649,12 @@
         "kind": "careers",
         "url": "https://jobs.lever.co/envato-2",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:28.148Z"
+        "at": "2026-12-22T02:58:32.549Z"
       }
     ],
     "notes": "đã thử: greenhouse:envato·cache·lỗi, lever:envato·cache·lỗi, ashby:envato·cache·lỗi, greenhouse:about·cache·lỗi, lever:about·cache·lỗi, ashby:about·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -3719,7 +3690,7 @@
     ],
     "notes": "1 tin mở cho ứng viên VN/APAC/toàn cầu",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 1,
       "entry": 0,
@@ -3753,12 +3724,12 @@
         "kind": "careers",
         "url": "https://careers.etsy.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:28.232Z"
+        "at": "2026-12-22T02:58:25.826Z"
       }
     ],
     "notes": "đã thử: greenhouse:etsy·cache·lỗi, lever:etsy·cache·lỗi, ashby:etsy·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -3785,12 +3756,12 @@
         "kind": "careers",
         "url": "https://www.exportdata.io/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:28.345Z"
+        "at": "2026-12-22T02:58:25.808Z"
       }
     ],
     "notes": "đã thử: greenhouse:exportdata·cache·lỗi, lever:exportdata·cache·lỗi, ashby:exportdata·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -3817,12 +3788,12 @@
         "kind": "careers",
         "url": "https://factorial.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:28.776Z"
+        "at": "2026-12-22T02:58:26.445Z"
       }
     ],
     "notes": "đã thử: greenhouse:factorialhr·cache·lỗi, lever:factorialhr·cache·lỗi, ashby:factorialhr·cache·lỗi, greenhouse:factorial·cache·lỗi, lever:factorial·cache·lỗi, ashby:factorial·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -3849,12 +3820,12 @@
         "kind": "careers",
         "url": "https://feeld.co/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:28.570Z"
+        "at": "2026-12-22T02:58:26.606Z"
       }
     ],
     "notes": "đã thử: greenhouse:feeld·cache·lỗi, lever:feeld·cache·lỗi, ashby:feeld·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -3881,12 +3852,12 @@
         "kind": "careers",
         "url": "https://maropost.com/products/merchandising-cloud",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:28.818Z"
+        "at": "2026-12-22T02:58:26.335Z"
       }
     ],
     "notes": "đã thử: greenhouse:findify·cache·lỗi, lever:findify·cache·lỗi, ashby:findify·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -3932,7 +3903,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 20,
       "entry": 10,
@@ -4027,7 +3998,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 4,
       "entry": 0,
@@ -4054,12 +4025,12 @@
         "kind": "careers",
         "url": "https://www.giantswarm.io/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:29.354Z"
+        "at": "2026-12-22T02:58:27.354Z"
       }
     ],
     "notes": "đã thử: greenhouse:giantswarm·cache·lỗi, lever:giantswarm·cache·lỗi, ashby:giantswarm·cache·lỗi, greenhouse:giant-swarm·cache·lỗi, lever:giant-swarm·cache·lỗi, ashby:giant-swarm·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -4086,12 +4057,12 @@
         "kind": "careers",
         "url": "https://gigster.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:29.256Z"
+        "at": "2026-12-22T02:58:27.266Z"
       }
     ],
     "notes": "đã thử: greenhouse:gigster·cache·lỗi, lever:gigster·cache·lỗi, ashby:gigster·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -4118,12 +4089,12 @@
         "kind": "careers",
         "url": "https://github.com/github-outreach/careers-site-unavailable",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:30.352Z"
+        "at": "2026-12-22T02:58:28.060Z"
       }
     ],
     "notes": "đã thử: greenhouse:github·cache·lỗi, lever:github·cache·lỗi, ashby:github·cache·lỗi, greenhouse:careers-home·cache·lỗi, lever:careers-home·cache·lỗi, ashby:careers-home·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -4139,8 +4110,8 @@
     "careersUrl": "https://about.gitlab.com/jobs",
     "blurb": "Competitor to GitHub.",
     "state": "hiring",
-    "stateReason": "228 tin đang mở trên greenhouse",
-    "rolesLive": 228,
+    "stateReason": "230 tin đang mở trên greenhouse",
+    "rolesLive": 230,
     "board": {
       "provider": "greenhouse",
       "slug": "gitlab",
@@ -4169,58 +4140,58 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
-      "roles": 228,
+      "roles": 230,
       "entry": 17,
       "vnOpen": 0,
       "salary": 0,
       "topSkills": [
         {
           "id": "async",
-          "count": 82,
+          "count": 84,
           "label": "Làm việc async",
           "group": "soft"
         },
         {
-          "id": "cicd",
-          "count": 72,
-          "label": "CI/CD",
-          "group": "infra"
-        },
-        {
           "id": "security",
-          "count": 70,
+          "count": 75,
           "label": "Security",
           "group": "practice"
         },
         {
+          "id": "cicd",
+          "count": 74,
+          "label": "CI/CD",
+          "group": "infra"
+        },
+        {
           "id": "git",
-          "count": 50,
+          "count": 51,
           "label": "Git",
           "group": "practice"
         },
         {
           "id": "testing",
-          "count": 40,
+          "count": 41,
           "label": "Testing/TDD",
           "group": "practice"
         },
         {
           "id": "kubernetes",
-          "count": 33,
+          "count": 36,
           "label": "Kubernetes",
           "group": "infra"
         },
         {
           "id": "english",
-          "count": 31,
+          "count": 34,
           "label": "Giao tiếp tiếng Anh",
           "group": "soft"
         },
         {
           "id": "ruby",
-          "count": 31,
+          "count": 33,
           "label": "Ruby",
           "group": "lang"
         }
@@ -4254,7 +4225,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -4281,12 +4252,12 @@
         "kind": "careers",
         "url": "https://gitee.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:33.422Z"
+        "at": "2026-12-22T02:58:33.363Z"
       }
     ],
     "notes": "đã thử: greenhouse:gitee·cache·lỗi, lever:gitee·cache·lỗi, ashby:gitee·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -4332,7 +4303,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 10,
       "entry": 1,
@@ -4427,7 +4398,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 3,
       "entry": 1,
@@ -4503,12 +4474,12 @@
         "kind": "careers",
         "url": "https://groovehq.com/about",
         "quote": "HTTP 0",
-        "at": "2026-12-21T00:52:30.213Z"
+        "at": "2026-12-22T02:58:28.590Z"
       }
     ],
     "notes": "đã thử: greenhouse:groovehq·cache·lỗi, lever:groovehq·cache·lỗi, ashby:groovehq·cache·lỗi, greenhouse:about·cache·lỗi, lever:about·cache·lỗi, ashby:about·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -4535,12 +4506,12 @@
         "kind": "careers",
         "url": "https://www.getharvest.com/careers",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:31.026Z"
+        "at": "2026-12-22T02:58:28.960Z"
       }
     ],
     "notes": "đã thử: greenhouse:getharvest·cache·lỗi, lever:getharvest·cache·lỗi, ashby:getharvest·cache·lỗi, greenhouse:harvest·cache·lỗi, lever:harvest·cache·lỗi, ashby:harvest·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -4567,12 +4538,12 @@
         "kind": "careers",
         "url": "https://hashicorp.com/careers",
         "quote": "HTTP 429",
-        "at": "2026-12-21T00:52:32.194Z"
+        "at": "2026-12-22T02:58:30.365Z"
       }
     ],
     "notes": "đã thử: greenhouse:hashicorp·cache·lỗi, lever:hashicorp·cache·lỗi, ashby:hashicorp·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -4599,12 +4570,12 @@
         "kind": "careers",
         "url": "https://www.hatica.io/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:30.848Z"
+        "at": "2026-12-22T02:58:29.285Z"
       }
     ],
     "notes": "đã thử: greenhouse:hatica·cache·lỗi, lever:hatica·cache·lỗi, ashby:hatica·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -4631,12 +4602,12 @@
         "kind": "careers",
         "url": "https://www.headspin.io/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:29.300Z"
+        "at": "2026-12-22T02:58:28.412Z"
       }
     ],
     "notes": "đã thử: greenhouse:headspin·cache·lỗi, lever:headspin·cache·lỗi, ashby:headspin·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -4663,12 +4634,12 @@
         "kind": "careers",
         "url": "https://www.heap.io/careers/jobs",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:31.266Z"
+        "at": "2026-12-22T02:58:29.478Z"
       }
     ],
     "notes": "đã thử: greenhouse:heap·cache·lỗi, lever:heap·cache·lỗi, ashby:heap·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -4714,7 +4685,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 29,
       "entry": 0,
@@ -4779,7 +4750,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 8,
       "entry": 2,
@@ -4831,12 +4802,12 @@
         "kind": "careers",
         "url": "https://www.heroku.com/careers/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:32.085Z"
+        "at": "2026-12-22T02:58:30.675Z"
       }
     ],
     "notes": "đã thử: greenhouse:heroku·cache·lỗi, lever:heroku·cache·lỗi, ashby:heroku·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -4863,12 +4834,12 @@
         "kind": "careers",
         "url": "https://www.honeybadger.io/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:32.179Z"
+        "at": "2026-12-22T02:58:30.497Z"
       }
     ],
     "notes": "đã thử: greenhouse:honeybadger·cache·lỗi, lever:honeybadger·cache·lỗi, ashby:honeybadger·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -4895,12 +4866,12 @@
         "kind": "careers",
         "url": "https://contentsquare.com/careers/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:32.436Z"
+        "at": "2026-12-22T02:58:30.702Z"
       }
     ],
     "notes": "đã thử: greenhouse:hotjar·cache·lỗi, lever:hotjar·cache·lỗi, ashby:hotjar·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -4927,12 +4898,12 @@
         "kind": "careers",
         "url": "https://www.igalia.com/about/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:33.922Z"
+        "at": "2026-12-22T02:58:32.834Z"
       }
     ],
     "notes": "đã thử: greenhouse:igalia·cache·lỗi, lever:igalia·cache·lỗi, ashby:igalia·cache·lỗi, greenhouse:about·cache·lỗi, lever:about·cache·lỗi, ashby:about·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -4959,12 +4930,12 @@
         "kind": "careers",
         "url": "https://miro.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:34.865Z"
+        "at": "2026-12-22T02:58:34.787Z"
       }
     ],
     "notes": "đã thử: greenhouse:invisionapp·cache·lỗi, lever:invisionapp·cache·lỗi, ashby:invisionapp·cache·lỗi, greenhouse:invision·cache·lỗi, lever:invision·cache·lỗi, ashby:invision·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -4991,12 +4962,12 @@
         "kind": "careers",
         "url": "https://incsub.com/careers/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:32.643Z"
+        "at": "2026-12-22T02:58:31.291Z"
       }
     ],
     "notes": "đã thử: greenhouse:incsub·cache·lỗi, lever:incsub·cache·lỗi, ashby:incsub·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -5023,12 +4994,12 @@
         "kind": "careers",
         "url": "https://innostax.com/",
         "quote": "HTTP 403",
-        "at": "2026-12-21T00:52:33.362Z"
+        "at": "2026-12-22T02:58:32.654Z"
       }
     ],
     "notes": "đã thử: greenhouse:innostax·cache·lỗi, lever:innostax·cache·lỗi, ashby:innostax·cache·lỗi, greenhouse:innostax-tech-llc·cache·lỗi, lever:innostax-tech-llc·cache·lỗi, ashby:innostax-tech-llc·cache·lỗi, greenhouse:innostax-tech·cache·lỗi, lever:innostax-tech·cache·lỗi, ashby:innostax-tech·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -5055,12 +5026,12 @@
         "kind": "careers",
         "url": "https://syde.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:32.945Z"
+        "at": "2026-12-22T02:58:31.563Z"
       }
     ],
     "notes": "đã thử: greenhouse:syde·cache·lỗi, lever:syde·cache·lỗi, ashby:syde·cache·lỗi, greenhouse:inpsyde-gmbh·cache·lỗi, lever:inpsyde-gmbh·cache·lỗi, ashby:inpsyde-gmbh·cache·lỗi, greenhouse:inpsyde·cache·lỗi, lever:inpsyde·cache·lỗi, ashby:inpsyde·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -5087,12 +5058,12 @@
         "kind": "careers",
         "url": "https://inn.users.membersuite.com/community/career-center/browse-jobs/allJobs/allCities/allStates",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:32.934Z"
+        "at": "2026-12-22T02:58:32.311Z"
       }
     ],
     "notes": "đã thử: greenhouse:inn·cache·lỗi, lever:inn·cache·lỗi, ashby:inn·cache·lỗi, greenhouse:institute-for-nonprofit-news·cache·lỗi, lever:institute-for-nonprofit-news·cache·lỗi, ashby:institute-for-nonprofit-news·cache·lỗi, greenhouse:community·cache·lỗi, lever:community·cache·lỗi, ashby:community·cache·lỗi, gre",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -5108,8 +5079,8 @@
     "careersUrl": "https://instructure.com/about/careers",
     "blurb": "We make software that makes people smarter.",
     "state": "hiring",
-    "stateReason": "53 tin đang mở trên ashby",
-    "rolesLive": 53,
+    "stateReason": "51 tin đang mở trên ashby",
+    "rolesLive": 51,
     "board": {
       "provider": "ashby",
       "slug": "instructure",
@@ -5138,9 +5109,9 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
-      "roles": 53,
+      "roles": 51,
       "entry": 10,
       "vnOpen": 0,
       "salary": 27,
@@ -5153,13 +5124,13 @@
         },
         {
           "id": "aws",
-          "count": 7,
+          "count": 6,
           "label": "AWS",
           "group": "infra"
         },
         {
           "id": "security",
-          "count": 7,
+          "count": 6,
           "label": "Security",
           "group": "practice"
         },
@@ -5214,12 +5185,12 @@
         "kind": "careers",
         "url": "https://www.intellum.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:33.749Z"
+        "at": "2026-12-22T02:58:32.843Z"
       }
     ],
     "notes": "đã thử: greenhouse:intellum·cache·lỗi, lever:intellum·cache·lỗi, ashby:intellum·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -5246,12 +5217,12 @@
         "kind": "careers",
         "url": "https://www.intevity.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:33.391Z"
+        "at": "2026-12-22T02:58:32.698Z"
       }
     ],
     "notes": "đã thử: greenhouse:intevity·cache·lỗi, lever:intevity·cache·lỗi, ashby:intevity·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -5287,7 +5258,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -5314,12 +5285,12 @@
         "kind": "careers",
         "url": "https://www.isostech.com/careers",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:34.158Z"
+        "at": "2026-12-22T02:58:33.367Z"
       }
     ],
     "notes": "đã thử: greenhouse:isos-technology·cache·lỗi, lever:isos-technology·cache·lỗi, ashby:isos-technology·cache·lỗi, greenhouse:isos·cache·lỗi, lever:isos·cache·lỗi, ashby:isos·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -5346,12 +5317,12 @@
         "kind": "careers",
         "url": "https://iterative.notion.site/Iterative-ai-is-Hiring-852cb978129645e1906e2c9a878a4d22",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:33.781Z"
+        "at": "2026-12-22T02:58:33.140Z"
       }
     ],
     "notes": "đã thử: greenhouse:iterative·cache·lỗi, lever:iterative·cache·lỗi, ashby:iterative·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -5397,7 +5368,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 15,
       "entry": 2,
@@ -5476,7 +5447,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -5503,12 +5474,12 @@
         "kind": "careers",
         "url": "https://judge.me/",
         "quote": "HTTP 403",
-        "at": "2026-12-21T00:52:35.125Z"
+        "at": "2026-12-22T02:58:34.649Z"
       }
     ],
     "notes": "đã thử: greenhouse:judge·cache·lỗi, lever:judge·cache·lỗi, ashby:judge·cache·lỗi, greenhouse:judge-me·cache·lỗi, lever:judge-me·cache·lỗi, ashby:judge-me·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -5544,7 +5515,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -5590,7 +5561,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 5,
       "entry": 0,
@@ -5669,7 +5640,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 1,
       "entry": 1,
@@ -5722,7 +5693,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 4,
       "entry": 0,
@@ -5798,12 +5769,12 @@
         "kind": "careers",
         "url": "https://jobs.solarwinds.com",
         "quote": "HTTP 0",
-        "at": "2026-12-21T00:52:35.030Z"
+        "at": "2026-12-22T02:58:34.789Z"
       }
     ],
     "notes": "đã thử: greenhouse:librato·cache·lỗi, lever:librato·cache·lỗi, ashby:librato·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -5830,12 +5801,12 @@
         "kind": "careers",
         "url": "https://www.linaro.org/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:35.381Z"
+        "at": "2026-12-22T02:58:35.050Z"
       }
     ],
     "notes": "đã thử: greenhouse:linaro·cache·lỗi, lever:linaro·cache·lỗi, ashby:linaro·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -5862,12 +5833,12 @@
         "kind": "careers",
         "url": "https://lincolnloop.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:35.645Z"
+        "at": "2026-12-22T02:58:35.334Z"
       }
     ],
     "notes": "đã thử: greenhouse:lincolnloop·cache·lỗi, lever:lincolnloop·cache·lỗi, ashby:lincolnloop·cache·lỗi, greenhouse:lincoln-loop·cache·lỗi, lever:lincoln-loop·cache·lỗi, ashby:lincoln-loop·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -5894,12 +5865,12 @@
         "kind": "careers",
         "url": "https://www.livechat.com/careers/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:36.288Z"
+        "at": "2026-12-22T02:58:35.956Z"
       }
     ],
     "notes": "đã thử: greenhouse:livechat·cache·lỗi, lever:livechat·cache·lỗi, ashby:livechat·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -5915,8 +5886,8 @@
     "careersUrl": "https://grouponcareers.com",
     "blurb": "Company-wide support for teams of experienced, remote developers. Lots of autonomy.",
     "state": "hiring",
-    "stateReason": "23 tin đang mở trên greenhouse",
-    "rolesLive": 23,
+    "stateReason": "21 tin đang mở trên greenhouse",
+    "rolesLive": 21,
     "board": {
       "provider": "greenhouse",
       "slug": "groupon",
@@ -5945,16 +5916,16 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
-      "roles": 23,
+      "roles": 21,
       "entry": 4,
       "vnOpen": 0,
-      "salary": 3,
+      "salary": 2,
       "topSkills": [
         {
           "id": "english",
-          "count": 11,
+          "count": 10,
           "label": "Giao tiếp tiếng Anh",
           "group": "soft"
         },
@@ -6021,12 +5992,12 @@
         "kind": "careers",
         "url": "https://logit.io/about-us/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:36.039Z"
+        "at": "2026-12-22T02:58:35.527Z"
       }
     ],
     "notes": "đã thử: greenhouse:logit·cache·lỗi, lever:logit·cache·lỗi, ashby:logit·cache·lỗi, greenhouse:logit-io·cache·lỗi, lever:logit-io·cache·lỗi, ashby:logit-io·cache·lỗi, greenhouse:about-us·cache·lỗi, lever:about-us·cache·lỗi, ashby:about-us·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -6053,12 +6024,12 @@
         "kind": "careers",
         "url": "https://lullabot.com/jobs",
         "quote": "HTTP 0",
-        "at": "2026-12-21T00:52:36.256Z"
+        "at": "2026-12-22T02:58:35.723Z"
       }
     ],
     "notes": "đã thử: greenhouse:lullabot·cache·lỗi, lever:lullabot·cache·lỗi, ashby:lullabot·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -6085,12 +6056,12 @@
         "kind": "careers",
         "url": "https://modlr.co/au/home",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:38.542Z"
+        "at": "2026-12-22T02:58:37.972Z"
       }
     ],
     "notes": "đã thử: greenhouse:modlr·cache·lỗi, lever:modlr·cache·lỗi, ashby:modlr·cache·lỗi, greenhouse:au·cache·lỗi, lever:au·cache·lỗi, ashby:au·cache·lỗi, greenhouse:home·cache·lỗi, lever:home·cache·lỗi, ashby:home·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -6117,12 +6088,12 @@
         "kind": "careers",
         "url": "https://www.mailerlite.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:36.406Z"
+        "at": "2026-12-22T02:58:35.750Z"
       }
     ],
     "notes": "đã thử: greenhouse:mailerlite·cache·lỗi, lever:mailerlite·cache·lỗi, ashby:mailerlite·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -6149,12 +6120,12 @@
         "kind": "careers",
         "url": "https://maintainer.io/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:36.628Z"
+        "at": "2026-12-22T02:58:38.941Z"
       }
     ],
     "notes": "đã thử: greenhouse:maintainer·cache·lỗi, lever:maintainer·cache·lỗi, ashby:maintainer·cache·lỗi, greenhouse:maintainer-mountaineer·cache·lỗi, lever:maintainer-mountaineer·cache·lỗi, ashby:maintainer-mountaineer·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -6170,8 +6141,8 @@
     "careersUrl": "https://mapbox.com/careers",
     "blurb": "Map integration tools for various platforms.",
     "state": "hiring",
-    "stateReason": "31 tin đang mở trên ashby",
-    "rolesLive": 31,
+    "stateReason": "33 tin đang mở trên ashby",
+    "rolesLive": 33,
     "board": {
       "provider": "ashby",
       "slug": "mapbox",
@@ -6200,12 +6171,12 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
-      "roles": 31,
+      "roles": 33,
       "entry": 12,
       "vnOpen": 0,
-      "salary": 16,
+      "salary": 18,
       "topSkills": [
         {
           "id": "english",
@@ -6276,12 +6247,12 @@
         "kind": "careers",
         "url": "https://mariadb.com/about-us/careers",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:36.826Z"
+        "at": "2026-12-22T02:58:35.925Z"
       }
     ],
     "notes": "đã thử: greenhouse:mariadb·cache·lỗi, lever:mariadb·cache·lỗi, ashby:mariadb·cache·lỗi, greenhouse:about-us·cache·lỗi, lever:about-us·cache·lỗi, ashby:about-us·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -6308,12 +6279,12 @@
         "kind": "careers",
         "url": "https://marsbased.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:36.777Z"
+        "at": "2026-12-22T02:58:36.214Z"
       }
     ],
     "notes": "đã thử: greenhouse:marsbased·cache·lỗi, lever:marsbased·cache·lỗi, ashby:marsbased·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -6340,12 +6311,12 @@
         "kind": "careers",
         "url": "https://www.getmaxim.ai/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:37.069Z"
+        "at": "2026-12-22T02:58:36.412Z"
       }
     ],
     "notes": "đã thử: greenhouse:getmaxim·cache·lỗi, lever:getmaxim·cache·lỗi, ashby:getmaxim·cache·lỗi, greenhouse:maxim·cache·lỗi, lever:maxim·cache·lỗi, ashby:maxim·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -6372,12 +6343,12 @@
         "kind": "careers",
         "url": "https://meetedgar.com/careers",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:36.929Z"
+        "at": "2026-12-22T02:58:36.358Z"
       }
     ],
     "notes": "đã thử: greenhouse:meetedgar·cache·lỗi, lever:meetedgar·cache·lỗi, ashby:meetedgar·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -6404,12 +6375,12 @@
         "kind": "careers",
         "url": "https://www.devinsight.ai/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:37.966Z"
+        "at": "2026-12-22T02:58:37.090Z"
       }
     ],
     "notes": "đã thử: greenhouse:devinsight·cache·lỗi, lever:devinsight·cache·lỗi, ashby:devinsight·cache·lỗi, greenhouse:merico·cache·lỗi, lever:merico·cache·lỗi, ashby:merico·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -6436,12 +6407,12 @@
         "kind": "careers",
         "url": "https://www.metacareers.com/jobsearch/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:37.728Z"
+        "at": "2026-12-22T02:58:37.773Z"
       }
     ],
     "notes": "đã thử: greenhouse:metacareers·cache·lỗi, lever:metacareers·cache·lỗi, ashby:metacareers·cache·lỗi, greenhouse:meta·cache·lỗi, lever:meta·cache·lỗi, ashby:meta·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -6477,7 +6448,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -6504,12 +6475,12 @@
         "kind": "careers",
         "url": "https://www.thoughtspot.com/careers",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:38.475Z"
+        "at": "2026-12-22T02:58:38.714Z"
       }
     ],
     "notes": "đã thử: greenhouse:thoughtspot·cache·lỗi, lever:thoughtspot·cache·lỗi, ashby:thoughtspot·cache·lỗi, greenhouse:mode-analytic·cache·lỗi, lever:mode-analytic·cache·lỗi, ashby:mode-analytic·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -6525,8 +6496,8 @@
     "careersUrl": "https://tri.be/careers",
     "blurb": "A digital agency with a modern twist. All freelancers. All experts.",
     "state": "hiring",
-    "stateReason": "55 tin đang mở trên lever",
-    "rolesLive": 55,
+    "stateReason": "56 tin đang mở trên lever",
+    "rolesLive": 56,
     "board": {
       "provider": "lever",
       "slug": "tri",
@@ -6555,16 +6526,16 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
-      "roles": 55,
+      "roles": 56,
       "entry": 44,
       "vnOpen": 0,
       "salary": 0,
       "topSkills": [
         {
           "id": "ml",
-          "count": 27,
+          "count": 28,
           "label": "Machine Learning",
           "group": "ai"
         },
@@ -6632,7 +6603,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 19,
       "entry": 0,
@@ -6708,12 +6679,12 @@
         "kind": "careers",
         "url": "https://www.mosalingua.com/en/jobs/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:41.910Z"
+        "at": "2026-12-22T02:58:41.624Z"
       }
     ],
     "notes": "đã thử: greenhouse:mosalingua·cache·lỗi, lever:mosalingua·cache·lỗi, ashby:mosalingua·cache·lỗi, greenhouse:en·cache·lỗi, lever:en·cache·lỗi, ashby:en·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -6729,8 +6700,8 @@
     "careersUrl": "https://mozilla.org/en-US/careers/listings",
     "blurb": "Firefox has a 'Remote' option under it's location searchbar",
     "state": "hiring",
-    "stateReason": "152 tin đang mở trên greenhouse",
-    "rolesLive": 152,
+    "stateReason": "156 tin đang mở trên greenhouse",
+    "rolesLive": 156,
     "board": {
       "provider": "greenhouse",
       "slug": "mozilla",
@@ -6748,21 +6719,21 @@
       },
       {
         "kind": "posting",
-        "url": "https://job-boards.greenhouse.io/mozilla/jobs/8417094",
-        "quote": "Certificate Authority Program Steward — Remote Canada, Remote Germany"
+        "url": "https://job-boards.greenhouse.io/mozilla/jobs/8417097",
+        "quote": "Certificate Authority Program Steward — Remote Netherlands, Remote Germany"
       },
       {
         "kind": "posting",
-        "url": "https://job-boards.greenhouse.io/mozilla/jobs/8417069",
-        "quote": "Certificate Authority Program Steward — Remote France, Remote Germany"
+        "url": "https://job-boards.greenhouse.io/mozilla/jobs/8417078",
+        "quote": "Certificate Authority Program Steward — Remote Belgium, Remote Germany"
       }
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
-      "roles": 152,
-      "entry": 5,
+      "roles": 156,
+      "entry": 3,
       "vnOpen": 0,
       "salary": 0,
       "topSkills": [
@@ -6780,39 +6751,39 @@
         },
         {
           "id": "security",
-          "count": 55,
+          "count": 62,
           "label": "Security",
           "group": "practice"
         },
         {
-          "id": "async",
-          "count": 36,
-          "label": "Làm việc async",
-          "group": "soft"
-        },
-        {
           "id": "python",
-          "count": 36,
+          "count": 35,
           "label": "Python",
           "group": "lang"
         },
         {
+          "id": "async",
+          "count": 33,
+          "label": "Làm việc async",
+          "group": "soft"
+        },
+        {
           "id": "sql",
-          "count": 30,
+          "count": 29,
           "label": "SQL",
           "group": "lang"
+        },
+        {
+          "id": "english",
+          "count": 25,
+          "label": "Giao tiếp tiếng Anh",
+          "group": "soft"
         },
         {
           "id": "testing",
           "count": 23,
           "label": "Testing/TDD",
           "group": "practice"
-        },
-        {
-          "id": "rust",
-          "count": 22,
-          "label": "Rust",
-          "group": "lang"
         }
       ]
     }
@@ -6854,7 +6825,7 @@
     ],
     "notes": "4 tin mở cho ứng viên VN/APAC/toàn cầu",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 19,
       "entry": 3,
@@ -6949,7 +6920,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 6,
       "entry": 0,
@@ -6989,12 +6960,12 @@
         "kind": "careers",
         "url": "https://www.netlandish.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:39.183Z"
+        "at": "2026-12-22T02:58:39.082Z"
       }
     ],
     "notes": "đã thử: greenhouse:netlandish·cache·lỗi, lever:netlandish·cache·lỗi, ashby:netlandish·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -7021,12 +6992,12 @@
         "kind": "careers",
         "url": "https://www.invicti.com/careers",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:39.611Z"
+        "at": "2026-12-22T02:58:39.347Z"
       }
     ],
     "notes": "đã thử: greenhouse:invicti·cache·lỗi, lever:invicti·cache·lỗi, ashby:invicti·cache·lỗi, greenhouse:netsparker·cache·lỗi, lever:netsparker·cache·lỗi, ashby:netsparker·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -7053,12 +7024,12 @@
         "kind": "careers",
         "url": "https://www.ninjacat.io/company/about-us",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:39.900Z"
+        "at": "2026-12-22T02:58:39.468Z"
       }
     ],
     "notes": "đã thử: greenhouse:ninjacat·cache·lỗi, lever:ninjacat·cache·lỗi, ashby:ninjacat·cache·lỗi, greenhouse:about-us·cache·lỗi, lever:about-us·cache·lỗi, ashby:about-us·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -7085,12 +7056,12 @@
         "kind": "careers",
         "url": "https://niteo.co/careers/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:39.806Z"
+        "at": "2026-12-22T02:58:39.313Z"
       }
     ],
     "notes": "đã thử: greenhouse:niteo·cache·lỗi, lever:niteo·cache·lỗi, ashby:niteo·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -7117,12 +7088,12 @@
         "kind": "careers",
         "url": "https://nodesource.com/about",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:40.158Z"
+        "at": "2026-12-22T02:58:39.449Z"
       }
     ],
     "notes": "đã thử: greenhouse:nodesource·cache·lỗi, lever:nodesource·cache·lỗi, ashby:nodesource·cache·lỗi, greenhouse:about·cache·lỗi, lever:about·cache·lỗi, ashby:about·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -7149,12 +7120,12 @@
         "kind": "careers",
         "url": "https://nozbe.com/careers",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:40.633Z"
+        "at": "2026-12-22T02:58:40.288Z"
       }
     ],
     "notes": "đã thử: greenhouse:nozbe·cache·lỗi, lever:nozbe·cache·lỗi, ashby:nozbe·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -7181,12 +7152,12 @@
         "kind": "careers",
         "url": "https://www.olark.com/jobs",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:40.177Z"
+        "at": "2026-12-22T02:58:39.861Z"
       }
     ],
     "notes": "đã thử: greenhouse:olark·cache·lỗi, lever:olark·cache·lỗi, ashby:olark·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -7213,12 +7184,12 @@
         "kind": "careers",
         "url": "https://opencraft.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:40.522Z"
+        "at": "2026-12-22T02:58:40.348Z"
       }
     ],
     "notes": "đã thử: greenhouse:opencraft·cache·lỗi, lever:opencraft·cache·lỗi, ashby:opencraft·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -7245,12 +7216,12 @@
         "kind": "careers",
         "url": "https://parknav.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:41.040Z"
+        "at": "2026-12-22T02:58:40.759Z"
       }
     ],
     "notes": "đã thử: greenhouse:parknav·cache·lỗi, lever:parknav·cache·lỗi, ashby:parknav·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -7277,12 +7248,12 @@
         "kind": "careers",
         "url": "https://www.parse.ly/careers/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:41.513Z"
+        "at": "2026-12-22T02:58:40.926Z"
       }
     ],
     "notes": "đã thử: greenhouse:parse·cache·lỗi, lever:parse·cache·lỗi, ashby:parse·cache·lỗi, greenhouse:parsely·cache·lỗi, lever:parsely·cache·lỗi, ashby:parsely·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -7309,12 +7280,12 @@
         "kind": "careers",
         "url": "https://particular.net/careers",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:41.180Z"
+        "at": "2026-12-22T02:58:40.919Z"
       }
     ],
     "notes": "đã thử: greenhouse:particular·cache·lỗi, lever:particular·cache·lỗi, ashby:particular·cache·lỗi, greenhouse:particular-software-nservicebus·cache·lỗi, lever:particular-software-nservicebus·cache·lỗi, ashby:particular-software-nservicebus·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -7350,7 +7321,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -7377,12 +7348,12 @@
         "kind": "careers",
         "url": "https://www.paylocity.com/careers/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:41.634Z"
+        "at": "2026-12-22T02:58:40.827Z"
       }
     ],
     "notes": "đã thử: greenhouse:paylocity·cache·lỗi, lever:paylocity·cache·lỗi, ashby:paylocity·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -7409,12 +7380,12 @@
         "kind": "careers",
         "url": "https://www.peakforce.dev/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:42.090Z"
+        "at": "2026-12-22T02:58:42.113Z"
       }
     ],
     "notes": "đã thử: greenhouse:peakforce·cache·lỗi, lever:peakforce·cache·lỗi, ashby:peakforce·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -7460,7 +7431,7 @@
     ],
     "notes": "2 tin mở cho ứng viên VN/APAC/toàn cầu",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 37,
       "entry": 1,
@@ -7555,7 +7526,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 22,
       "entry": 5,
@@ -7631,12 +7602,12 @@
         "kind": "careers",
         "url": "https://www.precisionnutrition.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:43.044Z"
+        "at": "2026-12-22T02:58:41.434Z"
       }
     ],
     "notes": "đã thử: greenhouse:precisionnutrition·cache·lỗi, lever:precisionnutrition·cache·lỗi, ashby:precisionnutrition·cache·lỗi, greenhouse:precision-nutrition·cache·lỗi, lever:precision-nutrition·cache·lỗi, ashby:precision-nutrition·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -7663,12 +7634,12 @@
         "kind": "careers",
         "url": "https://www.previousnext.com.au/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:45.222Z"
+        "at": "2026-12-22T02:58:44.153Z"
       }
     ],
     "notes": "đã thử: greenhouse:previousnext·cache·lỗi, lever:previousnext·cache·lỗi, ashby:previousnext·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -7695,12 +7666,12 @@
         "kind": "careers",
         "url": "https://www.prezly.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:42.649Z"
+        "at": "2026-12-22T02:58:41.897Z"
       }
     ],
     "notes": "đã thử: greenhouse:prezly·cache·lỗi, lever:prezly·cache·lỗi, ashby:prezly·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -7727,12 +7698,12 @@
         "kind": "careers",
         "url": "https://www.profinda.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:44.631Z"
+        "at": "2026-12-22T02:58:43.431Z"
       }
     ],
     "notes": "đã thử: greenhouse:profinda·cache·lỗi, lever:profinda·cache·lỗi, ashby:profinda·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -7759,12 +7730,12 @@
         "kind": "careers",
         "url": "https://prodperfect.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:43.023Z"
+        "at": "2026-12-22T02:58:42.101Z"
       }
     ],
     "notes": "đã thử: greenhouse:prodperfect·cache·lỗi, lever:prodperfect·cache·lỗi, ashby:prodperfect·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -7791,12 +7762,12 @@
         "kind": "careers",
         "url": "https://prosopo.io/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:43.709Z"
+        "at": "2026-12-22T02:58:43.063Z"
       }
     ],
     "notes": "đã thử: greenhouse:prosopo·cache·lỗi, lever:prosopo·cache·lỗi, ashby:prosopo·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -7842,7 +7813,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 7,
       "entry": 3,
@@ -7927,7 +7898,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -7954,12 +7925,12 @@
         "kind": "careers",
         "url": "https://www.redhat.com/en/jobs",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:43.947Z"
+        "at": "2026-12-22T02:58:43.327Z"
       }
     ],
     "notes": "đã thử: greenhouse:redhat·cache·lỗi, lever:redhat·cache·lỗi, ashby:redhat·cache·lỗi, greenhouse:red-hat·cache·lỗi, lever:red-hat·cache·lỗi, ashby:red-hat·cache·lỗi, greenhouse:en·cache·lỗi, lever:en·cache·lỗi, ashby:en·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -8005,7 +7976,7 @@
     ],
     "notes": "4 tin mở cho ứng viên VN/APAC/toàn cầu",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 4,
       "entry": 0,
@@ -8039,12 +8010,12 @@
         "kind": "careers",
         "url": "https://relevantbits.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:44.065Z"
+        "at": "2026-12-22T02:58:43.438Z"
       }
     ],
     "notes": "đã thử: greenhouse:relevantbits·cache·lỗi, lever:relevantbits·cache·lỗi, ashby:relevantbits·cache·lỗi, greenhouse:relevant-bits·cache·lỗi, lever:relevant-bits·cache·lỗi, ashby:relevant-bits·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -8080,7 +8051,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 1,
       "entry": 0,
@@ -8114,12 +8085,12 @@
         "kind": "careers",
         "url": "https://riak.com/careers",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:44.634Z"
+        "at": "2026-12-22T02:58:44.084Z"
       }
     ],
     "notes": "đã thử: greenhouse:riak·cache·lỗi, lever:riak·cache·lỗi, ashby:riak·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -8146,12 +8117,12 @@
         "kind": "careers",
         "url": "https://www.flexera.com/about-us/careers",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:44.850Z"
+        "at": "2026-12-22T02:58:43.836Z"
       }
     ],
     "notes": "đã thử: greenhouse:flexera·cache·lỗi, lever:flexera·cache·lỗi, ashby:flexera·cache·lỗi, greenhouse:rightscale·cache·lỗi, lever:rightscale·cache·lỗi, ashby:rightscale·cache·lỗi, greenhouse:about-us·cache·lỗi, lever:about-us·cache·lỗi, ashby:about-us·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -8178,12 +8149,12 @@
         "kind": "careers",
         "url": "https://sangoma.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:44.948Z"
+        "at": "2026-12-22T02:58:44.248Z"
       }
     ],
     "notes": "đã thử: greenhouse:sangoma·cache·lỗi, lever:sangoma·cache·lỗi, ashby:sangoma·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -8229,7 +8200,7 @@
     ],
     "notes": "16 tin mở cho ứng viên VN/APAC/toàn cầu",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 16,
       "entry": 0,
@@ -8305,12 +8276,12 @@
         "kind": "careers",
         "url": "https://serpapi.com/team",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:45.028Z"
+        "at": "2026-12-22T02:58:44.301Z"
       }
     ],
     "notes": "đã thử: greenhouse:serpapi·cache·lỗi, lever:serpapi·cache·lỗi, ashby:serpapi·cache·lỗi, greenhouse:team·cache·lỗi, lever:team·cache·lỗi, ashby:team·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -8356,7 +8327,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 4,
       "entry": 0,
@@ -8404,7 +8375,7 @@
     ],
     "notes": "1 tin mở cho ứng viên VN/APAC/toàn cầu",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 2,
       "entry": 0,
@@ -8453,7 +8424,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -8480,12 +8451,12 @@
         "kind": "careers",
         "url": "https://getshogun.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:46.272Z"
+        "at": "2026-12-22T02:58:45.604Z"
       }
     ],
     "notes": "đã thử: greenhouse:getshogun·cache·lỗi, lever:getshogun·cache·lỗi, ashby:getshogun·cache·lỗi, greenhouse:shogun·cache·lỗi, lever:shogun·cache·lỗi, ashby:shogun·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -8521,7 +8492,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -8548,12 +8519,12 @@
         "kind": "careers",
         "url": "https://www.sketch.com/about-us/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:45.892Z"
+        "at": "2026-12-22T02:58:45.140Z"
       }
     ],
     "notes": "đã thử: greenhouse:sketch·cache·lỗi, lever:sketch·cache·lỗi, ashby:sketch·cache·lỗi, greenhouse:about-us·cache·lỗi, lever:about-us·cache·lỗi, ashby:about-us·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -8580,12 +8551,12 @@
         "kind": "careers",
         "url": "https://softwaremill.com/join-us/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:47.095Z"
+        "at": "2026-12-22T02:58:46.560Z"
       }
     ],
     "notes": "đã thử: greenhouse:softwaremill·cache·lỗi, lever:softwaremill·cache·lỗi, ashby:softwaremill·cache·lỗi, greenhouse:join-us·cache·lỗi, lever:join-us·cache·lỗi, ashby:join-us·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -8612,12 +8583,12 @@
         "kind": "careers",
         "url": "https://downtownmusic.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:47.474Z"
+        "at": "2026-12-22T02:58:46.947Z"
       }
     ],
     "notes": "đã thử: greenhouse:songspace·cache·lỗi, lever:songspace·cache·lỗi, ashby:songspace·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -8644,12 +8615,12 @@
         "kind": "careers",
         "url": "https://soshace.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:46.561Z"
+        "at": "2026-12-22T02:58:45.467Z"
       }
     ],
     "notes": "đã thử: greenhouse:soshace·cache·lỗi, lever:soshace·cache·lỗi, ashby:soshace·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -8695,7 +8666,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 8,
       "entry": 2,
@@ -8780,7 +8751,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 1,
       "entry": 0,
@@ -8796,8 +8767,8 @@
     "careersUrl": "https://block.xyz/careers/jobs?businessUnits%5B%5D=square",
     "blurb": "Square helps millions of sellers run their business-from secure credit card processing to point of sale solutions. Products: Square and Cash App.",
     "state": "hiring",
-    "stateReason": "178 tin đang mở trên greenhouse",
-    "rolesLive": 178,
+    "stateReason": "174 tin đang mở trên greenhouse",
+    "rolesLive": 174,
     "board": {
       "provider": "greenhouse",
       "slug": "block",
@@ -8820,22 +8791,22 @@
       },
       {
         "kind": "posting",
-        "url": "https://block.xyz/careers/jobs/5490210008?gh_jid=5490210008",
+        "url": "https://block.xyz/careers/jobs/5317296008?gh_jid=5317296008",
         "quote": "Account Manager, SMB — Sydney, Australia, AU - NSW - Remote"
       }
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
-      "roles": 178,
+      "roles": 174,
       "entry": 50,
       "vnOpen": 0,
-      "salary": 18,
+      "salary": 19,
       "topSkills": [
         {
           "id": "security",
-          "count": 47,
+          "count": 46,
           "label": "Security",
           "group": "practice"
         },
@@ -8847,7 +8818,7 @@
         },
         {
           "id": "testing",
-          "count": 30,
+          "count": 31,
           "label": "Testing/TDD",
           "group": "practice"
         },
@@ -8864,15 +8835,15 @@
           "group": "infra"
         },
         {
-          "id": "sql",
+          "id": "python",
           "count": 20,
-          "label": "SQL",
+          "label": "Python",
           "group": "lang"
         },
         {
-          "id": "python",
-          "count": 19,
-          "label": "Python",
+          "id": "sql",
+          "count": 20,
+          "label": "SQL",
           "group": "lang"
         },
         {
@@ -8911,7 +8882,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -8952,7 +8923,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 2,
       "entry": 1,
@@ -9017,28 +8988,28 @@
     ],
     "notes": "1 tin mở cho ứng viên VN/APAC/toàn cầu",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 400,
-      "entry": 147,
+      "entry": 146,
       "vnOpen": 1,
       "salary": 1,
       "topSkills": [
         {
           "id": "ownership",
-          "count": 96,
+          "count": 94,
           "label": "Ownership/viết tài liệu",
           "group": "soft"
         },
         {
           "id": "english",
-          "count": 66,
+          "count": 69,
           "label": "Giao tiếp tiếng Anh",
           "group": "soft"
         },
         {
           "id": "sql",
-          "count": 66,
+          "count": 64,
           "label": "SQL",
           "group": "lang"
         },
@@ -9050,7 +9021,7 @@
         },
         {
           "id": "blockchain",
-          "count": 23,
+          "count": 22,
           "label": "Blockchain",
           "group": "domain"
         },
@@ -9068,7 +9039,7 @@
         },
         {
           "id": "aws",
-          "count": 17,
+          "count": 16,
           "label": "AWS",
           "group": "infra"
         }
@@ -9093,12 +9064,12 @@
         "kind": "careers",
         "url": "http://static.styleseat.com/jobs/index.html",
         "quote": "HTTP 0",
-        "at": "2026-12-21T00:52:47.872Z"
+        "at": "2026-12-22T02:58:46.941Z"
       }
     ],
     "notes": "đã thử: greenhouse:static·cache·lỗi, lever:static·cache·lỗi, ashby:static·cache·lỗi, greenhouse:styleseat·cache·lỗi, lever:styleseat·cache·lỗi, ashby:styleseat·cache·lỗi, greenhouse:index-html·cache·lỗi, lever:index-html·cache·lỗi, ashby:index-html·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -9125,12 +9096,12 @@
         "kind": "careers",
         "url": "https://superorbital.io/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:49.080Z"
+        "at": "2026-12-22T02:58:48.407Z"
       }
     ],
     "notes": "đã thử: greenhouse:superorbital·cache·lỗi, lever:superorbital·cache·lỗi, ashby:superorbital·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -9157,12 +9128,12 @@
         "kind": "careers",
         "url": "https://surevine.com/careers",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:48.626Z"
+        "at": "2026-12-22T02:58:47.674Z"
       }
     ],
     "notes": "đã thử: greenhouse:surevine·cache·lỗi, lever:surevine·cache·lỗi, ashby:surevine·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -9189,12 +9160,12 @@
         "kind": "careers",
         "url": "https://catalyte.wd1.myworkdayjobs.com/catalyte",
         "quote": "HTTP 429",
-        "at": "2026-12-21T00:52:49.622Z"
+        "at": "2026-12-22T02:58:48.571Z"
       }
     ],
     "notes": "đã thử: greenhouse:catalyte·cache·lỗi, lever:catalyte·cache·lỗi, ashby:catalyte·cache·lỗi, greenhouse:surge·cache·lỗi, lever:surge·cache·lỗi, ashby:surge·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -9240,7 +9211,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 3,
       "entry": 0,
@@ -9275,8 +9246,8 @@
     "careersUrl": "https://sysdig.com/careers/open-positions",
     "blurb": null,
     "state": "hiring",
-    "stateReason": "33 tin đang mở trên lever",
-    "rolesLive": 33,
+    "stateReason": "32 tin đang mở trên lever",
+    "rolesLive": 32,
     "board": {
       "provider": "lever",
       "slug": "sysdig",
@@ -9305,16 +9276,16 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
-      "roles": 33,
+      "roles": 32,
       "entry": 3,
       "vnOpen": 0,
       "salary": 0,
       "topSkills": [
         {
           "id": "security",
-          "count": 33,
+          "count": 32,
           "label": "Security",
           "group": "practice"
         },
@@ -9351,12 +9322,12 @@
         "kind": "careers",
         "url": "https://www.ted.com/about/our-organization/jobs-at-ted",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:50.040Z"
+        "at": "2026-12-22T02:58:49.219Z"
       }
     ],
     "notes": "đã thử: greenhouse:ted·cache·lỗi, lever:ted·cache·lỗi, ashby:ted·cache·lỗi, greenhouse:about·cache·lỗi, lever:about·cache·lỗi, ashby:about·cache·lỗi, greenhouse:our-organization·cache·lỗi, lever:our-organization·cache·lỗi, ashby:our-organization·cache·lỗi, greenhouse:jobs-at-ted·cache·lỗi, lever:jobs-at-ted",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -9372,8 +9343,8 @@
     "careersUrl": "https://trmlabs.com/careers",
     "blurb": null,
     "state": "hiring",
-    "stateReason": "80 tin đang mở trên ashby",
-    "rolesLive": 80,
+    "stateReason": "82 tin đang mở trên ashby",
+    "rolesLive": 82,
     "board": {
       "provider": "ashby",
       "slug": "trm-labs",
@@ -9402,12 +9373,12 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
-      "roles": 80,
+      "roles": 82,
       "entry": 9,
       "vnOpen": 0,
-      "salary": 45,
+      "salary": 46,
       "topSkills": [
         {
           "id": "blockchain",
@@ -9417,13 +9388,13 @@
         },
         {
           "id": "python",
-          "count": 29,
+          "count": 30,
           "label": "Python",
           "group": "lang"
         },
         {
           "id": "async",
-          "count": 25,
+          "count": 26,
           "label": "Làm việc async",
           "group": "soft"
         },
@@ -9440,22 +9411,22 @@
           "group": "practice"
         },
         {
+          "id": "observability",
+          "count": 12,
+          "label": "Observability",
+          "group": "infra"
+        },
+        {
           "id": "llm",
           "count": 11,
           "label": "LLM",
           "group": "ai"
         },
         {
-          "id": "observability",
-          "count": 11,
-          "label": "Observability",
-          "group": "infra"
-        },
-        {
-          "id": "bigquery",
-          "count": 8,
-          "label": "BigQuery",
-          "group": "data"
+          "id": "security",
+          "count": 9,
+          "label": "Security",
+          "group": "practice"
         }
       ]
     }
@@ -9478,12 +9449,12 @@
         "kind": "careers",
         "url": "https://www.taskade.com/contact",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:49.417Z"
+        "at": "2026-12-22T02:58:48.032Z"
       }
     ],
     "notes": "đã thử: greenhouse:taskade·cache·lỗi, lever:taskade·cache·lỗi, ashby:taskade·cache·lỗi, greenhouse:contact·cache·lỗi, lever:contact·cache·lỗi, ashby:contact·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -9510,12 +9481,12 @@
         "kind": "careers",
         "url": "https://www.taxjar.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:49.593Z"
+        "at": "2026-12-22T02:58:49.124Z"
       }
     ],
     "notes": "đã thử: greenhouse:taxjar·cache·lỗi, lever:taxjar·cache·lỗi, ashby:taxjar·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -9561,7 +9532,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 8,
       "entry": 0,
@@ -9631,12 +9602,12 @@
         "kind": "careers",
         "url": "https://teamed.io",
         "quote": "HTTP 0",
-        "at": "2026-12-21T00:53:19.318Z"
+        "at": "2026-12-22T02:59:18.418Z"
       }
     ],
     "notes": "đã thử: greenhouse:teamed·cache·lỗi, lever:teamed·cache·lỗi, ashby:teamed·cache·lỗi, greenhouse:teamed-io·cache·lỗi, lever:teamed-io·cache·lỗi, ashby:teamed-io·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -9663,12 +9634,12 @@
         "kind": "careers",
         "url": "https://www.tesera.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:49.980Z"
+        "at": "2026-12-22T02:58:49.850Z"
       }
     ],
     "notes": "đã thử: greenhouse:tesera·cache·lỗi, lever:tesera·cache·lỗi, ashby:tesera·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -9695,12 +9666,12 @@
         "kind": "careers",
         "url": "https://testgrid.io/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:29.342Z"
+        "at": "2026-12-22T02:58:27.358Z"
       }
     ],
     "notes": "đã thử: greenhouse:testgrid·cache·lỗi, lever:testgrid·cache·lỗi, ashby:testgrid·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -9727,12 +9698,12 @@
         "kind": "careers",
         "url": "https://thegrid.io/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:50.217Z"
+        "at": "2026-12-22T02:58:49.487Z"
       }
     ],
     "notes": "đã thử: greenhouse:thegrid·cache·lỗi, lever:thegrid·cache·lỗi, ashby:thegrid·cache·lỗi, greenhouse:the-grid·cache·lỗi, lever:the-grid·cache·lỗi, ashby:the-grid·cache·lỗi, greenhouse:grid·cache·lỗi, lever:grid·cache·lỗi, ashby:grid·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -9748,8 +9719,8 @@
     "careersUrl": "https://thermeon.com/vacancies",
     "blurb": "Car rental software - 100% remote technical team",
     "state": "hiring",
-    "stateReason": "26 tin đang mở trên lever",
-    "rolesLive": 26,
+    "stateReason": "25 tin đang mở trên lever",
+    "rolesLive": 25,
     "board": {
       "provider": "lever",
       "slug": "vacancies",
@@ -9778,9 +9749,9 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
-      "roles": 26,
+      "roles": 25,
       "entry": 0,
       "vnOpen": 0,
       "salary": 0,
@@ -9873,7 +9844,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 3,
       "entry": 0,
@@ -9949,12 +9920,12 @@
         "kind": "careers",
         "url": "https://www.timedoctor.com/about",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:50.956Z"
+        "at": "2026-12-22T02:58:50.028Z"
       }
     ],
     "notes": "đã thử: greenhouse:timedoctor·cache·lỗi, lever:timedoctor·cache·lỗi, ashby:timedoctor·cache·lỗi, greenhouse:about·cache·lỗi, lever:about·cache·lỗi, ashby:about·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -9981,12 +9952,12 @@
         "kind": "careers",
         "url": "https://toggl.com/jobs",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:50.935Z"
+        "at": "2026-12-22T02:58:50.432Z"
       }
     ],
     "notes": "đã thử: ashby:toggl·cache·lỗi, greenhouse:toggl·cache·lỗi, lever:toggl·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -10002,8 +9973,8 @@
     "careersUrl": "https://toptal.com/careers",
     "blurb": "100% remote development company, solving worldwide talent shortage",
     "state": "hiring",
-    "stateReason": "20 tin đang mở trên lever",
-    "rolesLive": 20,
+    "stateReason": "17 tin đang mở trên lever",
+    "rolesLive": 17,
     "board": {
       "provider": "lever",
       "slug": "toptal",
@@ -10017,39 +9988,33 @@
       {
         "kind": "posting",
         "url": "https://jobs.lever.co/toptal/08cc2f67-7c10-442b-85cb-323d6855a0fa",
-        "quote": "Chief Technology Officer — Canada, Europe, Central America, South America"
-      },
-      {
-        "kind": "posting",
-        "url": "https://jobs.lever.co/toptal/42bc9758-5d92-4ec6-84c1-a4b6c02848fe",
-        "quote": "Chief Technology Officer - US-Based — United States"
+        "quote": "Chief Technology Officer — Anywhere, Global Remote"
       },
       {
         "kind": "posting",
         "url": "https://jobs.lever.co/toptal/dcf45cae-016d-4f3c-a88d-6ec822af39fe",
         "quote": "Client Advisor — Canada, Central America, South America"
+      },
+      {
+        "kind": "posting",
+        "url": "https://jobs.lever.co/toptal/14cdeac3-9087-4216-b223-0a7b293a7a22",
+        "quote": "Enterprise Sales Development Representative — Canada"
       }
     ],
-    "notes": null,
+    "notes": "2 tin mở cho ứng viên VN/APAC/toàn cầu",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
-      "roles": 20,
+      "roles": 17,
       "entry": 2,
-      "vnOpen": 0,
+      "vnOpen": 2,
       "salary": 0,
       "topSkills": [
         {
           "id": "english",
-          "count": 20,
+          "count": 17,
           "label": "Giao tiếp tiếng Anh",
           "group": "soft"
-        },
-        {
-          "id": "react",
-          "count": 4,
-          "label": "React",
-          "group": "frontend"
         },
         {
           "id": "aws",
@@ -10086,6 +10051,12 @@
           "count": 2,
           "label": "Observability",
           "group": "infra"
+        },
+        {
+          "id": "react",
+          "count": 2,
+          "label": "React",
+          "group": "frontend"
         }
       ]
     }
@@ -10108,12 +10079,12 @@
         "kind": "careers",
         "url": "https://www.tortugabackpacks.com/pages/careers",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:51.817Z"
+        "at": "2026-12-22T02:58:50.661Z"
       }
     ],
     "notes": "đã thử: greenhouse:tortugabackpacks·cache·lỗi, lever:tortugabackpacks·cache·lỗi, ashby:tortugabackpacks·cache·lỗi, greenhouse:tortuga-backpacks·cache·lỗi, lever:tortuga-backpacks·cache·lỗi, ashby:tortuga-backpacks·cache·lỗi, greenhouse:pages·cache·lỗi, lever:pages·cache·lỗi, ashby:pages·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -10140,12 +10111,12 @@
         "kind": "careers",
         "url": "https://transloadit.com/jobs/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:52.016Z"
+        "at": "2026-12-22T02:58:51.278Z"
       }
     ],
     "notes": "đã thử: greenhouse:transloadit·cache·lỗi, lever:transloadit·cache·lỗi, ashby:transloadit·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -10172,12 +10143,12 @@
         "kind": "careers",
         "url": "https://www.atlassian.com/company/careers",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:52.263Z"
+        "at": "2026-12-22T02:58:51.111Z"
       }
     ],
     "notes": "đã thử: greenhouse:trello·cache·lỗi, lever:trello·cache·lỗi, ashby:trello·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -10213,7 +10184,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -10229,8 +10200,8 @@
     "careersUrl": "https://truelogic.io/careers",
     "blurb": "Outsourcing company focused on Latin America talent for US companies",
     "state": "hiring",
-    "stateReason": "74 tin đang mở trên ashby",
-    "rolesLive": 74,
+    "stateReason": "60 tin đang mở trên ashby",
+    "rolesLive": 60,
     "board": {
       "provider": "ashby",
       "slug": "truelogic",
@@ -10259,40 +10230,40 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
-      "roles": 74,
-      "entry": 27,
+      "roles": 60,
+      "entry": 17,
       "vnOpen": 0,
       "salary": 0,
       "topSkills": [
         {
           "id": "english",
-          "count": 47,
+          "count": 35,
           "label": "Giao tiếp tiếng Anh",
           "group": "soft"
         },
         {
-          "id": "testing",
-          "count": 26,
-          "label": "Testing/TDD",
-          "group": "practice"
-        },
-        {
           "id": "python",
-          "count": 25,
+          "count": 24,
           "label": "Python",
           "group": "lang"
         },
         {
+          "id": "testing",
+          "count": 24,
+          "label": "Testing/TDD",
+          "group": "practice"
+        },
+        {
           "id": "azure",
-          "count": 23,
+          "count": 21,
           "label": "Azure",
           "group": "infra"
         },
         {
           "id": "cicd",
-          "count": 21,
+          "count": 19,
           "label": "CI/CD",
           "group": "infra"
         },
@@ -10304,15 +10275,15 @@
         },
         {
           "id": "gcp",
-          "count": 17,
+          "count": 15,
           "label": "Google Cloud",
           "group": "infra"
         },
         {
-          "id": "aws",
-          "count": 14,
-          "label": "AWS",
-          "group": "infra"
+          "id": "csharp",
+          "count": 12,
+          "label": "C#",
+          "group": "lang"
         }
       ]
     }
@@ -10335,12 +10306,12 @@
         "kind": "careers",
         "url": "https://tyk.io/tyk-current-vacancies/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:52.950Z"
+        "at": "2026-12-22T02:58:52.100Z"
       }
     ],
     "notes": "đã thử: greenhouse:tyk·cache·lỗi, lever:tyk·cache·lỗi, ashby:tyk·cache·lỗi, greenhouse:current-vacancies·cache·lỗi, lever:current-vacancies·cache·lỗi, ashby:current-vacancies·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -10367,12 +10338,12 @@
         "kind": "careers",
         "url": "https://vidalingua.com/amaze",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:53.249Z"
+        "at": "2026-12-22T02:58:52.251Z"
       }
     ],
     "notes": "đã thử: greenhouse:vidalingua·cache·lỗi, lever:vidalingua·cache·lỗi, ashby:vidalingua·cache·lỗi, greenhouse:amaze-php·cache·lỗi, lever:amaze-php·cache·lỗi, ashby:amaze-php·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -10399,12 +10370,12 @@
         "kind": "careers",
         "url": "https://waterlilypond.co.uk",
         "quote": "HTTP 0",
-        "at": "2026-12-21T00:52:52.952Z"
+        "at": "2026-12-22T02:58:51.782Z"
       }
     ],
     "notes": "đã thử: greenhouse:waterlilypond·cache·lỗi, lever:waterlilypond·cache·lỗi, ashby:waterlilypond·cache·lỗi, greenhouse:water-lily-pond·cache·lỗi, lever:water-lily-pond·cache·lỗi, ashby:water-lily-pond·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -10445,7 +10416,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 2,
       "entry": 0,
@@ -10498,8 +10469,8 @@
     "careersUrl": "https://wikimediafoundation.org/about/jobs",
     "blurb": null,
     "state": "hiring",
-    "stateReason": "14 tin đang mở trên greenhouse",
-    "rolesLive": 14,
+    "stateReason": "15 tin đang mở trên greenhouse",
+    "rolesLive": 15,
     "board": {
       "provider": "greenhouse",
       "slug": "wikimedia",
@@ -10517,20 +10488,20 @@
       },
       {
         "kind": "posting",
-        "url": "https://job-boards.greenhouse.io/wikimedia/jobs/8357083",
-        "quote": "Election Liaison (Contract) — Remote"
+        "url": "https://job-boards.greenhouse.io/wikimedia/jobs/8506527",
+        "quote": "Data Scientist II, Community Growth — Remote"
       },
       {
         "kind": "posting",
-        "url": "https://job-boards.greenhouse.io/wikimedia/jobs/8346045",
-        "quote": "Group Product Manager, Data Platforms — Remote"
+        "url": "https://job-boards.greenhouse.io/wikimedia/jobs/8357083",
+        "quote": "Election Liaison (Contract) — Remote"
       }
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
-      "roles": 14,
+      "roles": 15,
       "entry": 1,
       "vnOpen": 0,
       "salary": 1,
@@ -10543,7 +10514,7 @@
         },
         {
           "id": "english",
-          "count": 4,
+          "count": 5,
           "label": "Giao tiếp tiếng Anh",
           "group": "soft"
         },
@@ -10552,6 +10523,12 @@
           "count": 3,
           "label": "Kubernetes",
           "group": "infra"
+        },
+        {
+          "id": "python",
+          "count": 3,
+          "label": "Python",
+          "group": "lang"
         },
         {
           "id": "security",
@@ -10576,12 +10553,6 @@
           "count": 2,
           "label": "Linux",
           "group": "infra"
-        },
-        {
-          "id": "observability",
-          "count": 2,
-          "label": "Observability",
-          "group": "infra"
         }
       ]
     }
@@ -10604,12 +10575,12 @@
         "kind": "careers",
         "url": "https://www.ynab.com/careers",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:53.763Z"
+        "at": "2026-12-22T02:58:52.834Z"
       }
     ],
     "notes": "đã thử: greenhouse:ynab·cache·lỗi, lever:ynab·cache·lỗi, ashby:ynab·cache·lỗi, greenhouse:you-need-a-budget·cache·lỗi, lever:you-need-a-budget·cache·lỗi, ashby:you-need-a-budget·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -10636,12 +10607,12 @@
         "kind": "careers",
         "url": "https://zamphyr.com/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:54.315Z"
+        "at": "2026-12-22T02:58:53.822Z"
       }
     ],
     "notes": "đã thử: greenhouse:zamphyr·cache·lỗi, lever:zamphyr·cache·lỗi, ashby:zamphyr·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -10682,7 +10653,7 @@
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 2,
       "entry": 1,
@@ -10747,8 +10718,8 @@
     "careersUrl": "https://ziprecruiter.com/careers",
     "blurb": "Perl/Catalyst shop that has some of the best Perl devs working remotely.",
     "state": "hiring",
-    "stateReason": "48 tin đang mở trên greenhouse",
-    "rolesLive": 48,
+    "stateReason": "39 tin đang mở trên greenhouse",
+    "rolesLive": 39,
     "board": {
       "provider": "greenhouse",
       "slug": "ziprecruiter",
@@ -10771,22 +10742,22 @@
       },
       {
         "kind": "posting",
-        "url": "https://job-boards.greenhouse.io/ziprecruiter/jobs/8360745",
-        "quote": "Engineering Manager, Big Data, Job Understanding — Remote, Santa Monica"
+        "url": "https://job-boards.greenhouse.io/ziprecruiter/jobs/8346607",
+        "quote": "Engineering Manager, Big Data, Job Understanding — Santa Monica, CA, Remote, Santa Monica"
       }
     ],
     "notes": null,
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
-      "roles": 48,
-      "entry": 16,
+      "roles": 39,
+      "entry": 8,
       "vnOpen": 0,
       "salary": 33,
       "topSkills": [
         {
           "id": "android",
-          "count": 47,
+          "count": 38,
           "label": "Android",
           "group": "mobile"
         },
@@ -10853,12 +10824,12 @@
         "kind": "careers",
         "url": "https://www.amazee.io/careers/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:17.817Z"
+        "at": "2026-12-22T02:58:15.397Z"
       }
     ],
     "notes": "đã thử: greenhouse:amazee·cache·lỗi, lever:amazee·cache·lỗi, ashby:amazee·cache·lỗi, greenhouse:amazee-io·cache·lỗi, lever:amazee-io·cache·lỗi, ashby:amazee-io·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -10885,12 +10856,12 @@
         "kind": "careers",
         "url": "https://www.ironin.it/careers",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:34.252Z"
+        "at": "2026-12-22T02:58:33.547Z"
       }
     ],
     "notes": "đã thử: greenhouse:ironin-it·cache·lỗi, lever:ironin-it·cache·lỗi, ashby:ironin-it·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -10917,12 +10888,12 @@
         "kind": "careers",
         "url": "https://www.journy.io/about-us",
         "quote": "HTTP 403",
-        "at": "2026-12-21T00:52:34.892Z"
+        "at": "2026-12-22T02:58:33.933Z"
       }
     ],
     "notes": "đã thử: greenhouse:journy·cache·lỗi, lever:journy·cache·lỗi, ashby:journy·cache·lỗi, greenhouse:journy-io·cache·lỗi, lever:journy-io·cache·lỗi, ashby:journy-io·cache·lỗi, greenhouse:about-us·cache·lỗi, lever:about-us·cache·lỗi, ashby:about-us·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -10949,12 +10920,12 @@
         "kind": "careers",
         "url": "https://log.dog/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:36.043Z"
+        "at": "2026-12-22T02:58:35.626Z"
       }
     ],
     "notes": "đã thử: greenhouse:log·cache·lỗi, lever:log·cache·lỗi, ashby:log·cache·lỗi, greenhouse:log-dog·cache·lỗi, lever:log-dog·cache·lỗi, ashby:log-dog·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -10981,12 +10952,12 @@
         "kind": "careers",
         "url": "https://madewithlove.com/about/careers/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:37.786Z"
+        "at": "2026-12-22T02:58:36.892Z"
       }
     ],
     "notes": "đã thử: greenhouse:madewithlove·cache·lỗi, lever:madewithlove·cache·lỗi, ashby:madewithlove·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -11013,12 +10984,12 @@
         "kind": "careers",
         "url": "https://onthegosystems.com/jobs/",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:40.637Z"
+        "at": "2026-12-22T02:58:40.206Z"
       }
     ],
     "notes": "đã thử: greenhouse:onthegosystems·cache·lỗi, lever:onthegosystems·cache·lỗi, ashby:onthegosystems·cache·lỗi, greenhouse:onthego-systems·cache·lỗi, lever:onthego-systems·cache·lỗi, ashby:onthego-systems·cache·lỗi, greenhouse:onthego·cache·lỗi, lever:onthego·cache·lỗi, ashby:onthego·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
@@ -11045,12 +11016,12 @@
         "kind": "careers",
         "url": "https://wemake.services/meta",
         "quote": "HTTP 200",
-        "at": "2026-12-21T00:52:53.703Z"
+        "at": "2026-12-22T02:58:52.973Z"
       }
     ],
     "notes": "đã thử: greenhouse:wemake·cache·lỗi, lever:wemake·cache·lỗi, ashby:wemake·cache·lỗi, greenhouse:wemake-services·cache·lỗi, lever:wemake-services·cache·lỗi, ashby:wemake-services·cache·lỗi, greenhouse:meta·cache·lỗi, lever:meta·cache·lỗi, ashby:meta·cache·lỗi",
     "firstSeen": "2026-12-12T11:22:31.723Z",
-    "lastSeen": "2026-12-21T00:52:14.177Z",
+    "lastSeen": "2026-12-22T02:58:12.919Z",
     "metrics": {
       "roles": 0,
       "entry": 0,
