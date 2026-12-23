@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T02:59:19.002Z",
+  "generatedAt": "2026-12-23T01:55:49.861Z",
   "source": {
     "id": "mit-ocw",
     "name": "MIT OpenCourseWare",
@@ -32,7 +32,7 @@
     "pdf": 3319,
     "slides": 2,
     "bytes": 2203104000,
-    "verified": 205,
+    "verified": 224,
     "dropped": 0,
     "kinds": {
       "notes": 2421,
@@ -3765,8 +3765,8 @@
       },
       "totalDocuments": 36,
       "truncated": true,
-      "verifiedCount": 6,
-      "checkedCount": 6,
+      "verifiedCount": 24,
+      "checkedCount": 24,
       "documents": [
         {
           "title": "Lab 0",
@@ -3855,9 +3855,9 @@
           "sectionLabel": "Exams",
           "sizeBytes": 569000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_final_2007",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-23T01:55:49.861Z"
         },
         {
           "title": "Final, Fall 2008",
@@ -3868,9 +3868,9 @@
           "sectionLabel": "Exams",
           "sizeBytes": 555000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_final_2008",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-23T01:55:49.861Z"
         },
         {
           "title": "Final, Fall 2009",
@@ -3881,9 +3881,9 @@
           "sectionLabel": "Exams",
           "sizeBytes": 506000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_final_2009",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-23T01:55:49.861Z"
         },
         {
           "title": "Final, Fall 2010",
@@ -3894,9 +3894,9 @@
           "sectionLabel": "Exams",
           "sizeBytes": 780000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_final_2010",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-23T01:55:49.861Z"
         },
         {
           "title": "Quiz 1, Fall 2007",
@@ -3907,9 +3907,9 @@
           "sectionLabel": "Exams",
           "sizeBytes": 317000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_quiz1_2007",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-23T01:55:49.861Z"
         },
         {
           "title": "Quiz 1, Fall 2008",
@@ -3920,9 +3920,9 @@
           "sectionLabel": "Exams",
           "sizeBytes": 231000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_quiz1_2008",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-23T01:55:49.861Z"
         },
         {
           "title": "Quiz 1, Fall 2009",
@@ -3933,9 +3933,9 @@
           "sectionLabel": "Exams",
           "sizeBytes": 287000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_quiz1_2009",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-23T01:55:49.861Z"
         },
         {
           "title": "Quiz 1, Fall 2010",
@@ -3946,9 +3946,9 @@
           "sectionLabel": "Exams",
           "sizeBytes": 212000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_quiz1_2010",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-23T01:55:49.861Z"
         },
         {
           "title": "Quiz 2, Fall 2007",
@@ -3959,9 +3959,9 @@
           "sectionLabel": "Exams",
           "sizeBytes": 273000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_quiz2_2007",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-23T01:55:49.861Z"
         },
         {
           "title": "Quiz 2, Fall 2008",
@@ -3972,9 +3972,9 @@
           "sectionLabel": "Exams",
           "sizeBytes": 215000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_quiz2_2008",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-23T01:55:49.861Z"
         },
         {
           "title": "Quiz 2, Fall 2009",
@@ -3985,9 +3985,9 @@
           "sectionLabel": "Exams",
           "sizeBytes": 312000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_quiz2_2009",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-23T01:55:49.861Z"
         },
         {
           "title": "Quiz 2, Fall 2010",
@@ -3998,9 +3998,9 @@
           "sectionLabel": "Exams",
           "sizeBytes": 360000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_quiz2_2010",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-23T01:55:49.861Z"
         },
         {
           "title": "Quiz 3, Fall 2007",
@@ -4011,9 +4011,9 @@
           "sectionLabel": "Exams",
           "sizeBytes": 392000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_quiz3_2007",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-23T01:55:49.861Z"
         },
         {
           "title": "Quiz 3, Fall 2008",
@@ -4024,9 +4024,9 @@
           "sectionLabel": "Exams",
           "sizeBytes": 546000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_quiz3_2008",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-23T01:55:49.861Z"
         },
         {
           "title": "Quiz 3, Fall 2009",
@@ -4037,9 +4037,9 @@
           "sectionLabel": "Exams",
           "sizeBytes": 797000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_quiz3_2009",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-23T01:55:49.861Z"
         },
         {
           "title": "Quiz 3, Fall 2010",
@@ -4050,9 +4050,9 @@
           "sectionLabel": "Exams",
           "sizeBytes": 293000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_quiz3_2010",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-23T01:55:49.861Z"
         },
         {
           "title": "Quiz 4, Fall 2007",
@@ -4063,9 +4063,9 @@
           "sectionLabel": "Exams",
           "sizeBytes": 324000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_quiz4_2007",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-23T01:55:49.861Z"
         },
         {
           "title": "Quiz 4, Fall 2008",
@@ -4076,9 +4076,9 @@
           "sectionLabel": "Exams",
           "sizeBytes": 319000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-034-artificial-intelligence-fall-2010/resources/mit6_034f10_quiz4_2008",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-23T01:55:49.861Z"
         }
       ]
     },
@@ -4102,8 +4102,8 @@
       },
       "totalDocuments": 35,
       "truncated": true,
-      "verifiedCount": 23,
-      "checkedCount": 23,
+      "verifiedCount": 24,
+      "checkedCount": 24,
       "documents": [
         {
           "title": "MIT6_830F10_lec01.pdf",
@@ -4413,9 +4413,9 @@
           "sectionLabel": "Laboratory Assignments",
           "sizeBytes": 128000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-830-database-systems-fall-2010/resources/mit6_830f10_lab2",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-23T01:55:49.861Z"
         }
       ]
     },
