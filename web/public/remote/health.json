@@ -1,7 +1,7 @@
 {
   "hiring": 71,
-  "noRoles": 8,
-  "unverifiable": 150,
+  "noRoles": 6,
+  "unverifiable": 152,
   "deadOrRenamed": 3,
   "unchecked": 0,
   "deadOrRenamedList": [
@@ -41,19 +41,7 @@
         "detected": true
       },
       "reason": "bảng greenhouse/aha đang trống",
-      "lastSeen": "2026-12-23T01:54:39.646Z"
-    },
-    {
-      "id": "coursera",
-      "name": "Coursera",
-      "board": {
-        "provider": "greenhouse",
-        "slug": "coursera",
-        "url": "https://boards.greenhouse.io/coursera",
-        "detected": true
-      },
-      "reason": "bảng greenhouse/coursera đang trống",
-      "lastSeen": "2026-12-23T01:54:39.646Z"
+      "lastSeen": "2026-12-24T02:08:26.921Z"
     },
     {
       "id": "gitbook",
@@ -65,19 +53,7 @@
         "detected": true
       },
       "reason": "bảng ashby/gitbook đang trống",
-      "lastSeen": "2026-12-23T01:54:39.646Z"
-    },
-    {
-      "id": "keepsafe",
-      "name": "Keepsafe",
-      "board": {
-        "provider": "lever",
-        "slug": "keepsafe",
-        "url": "https://jobs.lever.co/keepsafe",
-        "detected": true
-      },
-      "reason": "bảng lever/keepsafe đang trống",
-      "lastSeen": "2026-12-23T01:54:39.646Z"
+      "lastSeen": "2026-12-24T02:08:26.921Z"
     },
     {
       "id": "mixmax",
@@ -89,7 +65,7 @@
         "detected": true
       },
       "reason": "bảng greenhouse/mixmax đang trống",
-      "lastSeen": "2026-12-23T01:54:39.646Z"
+      "lastSeen": "2026-12-24T02:08:26.921Z"
     },
     {
       "id": "signal",
@@ -101,7 +77,7 @@
         "detected": true
       },
       "reason": "bảng lever/signal đang trống",
-      "lastSeen": "2026-12-23T01:54:39.646Z"
+      "lastSeen": "2026-12-24T02:08:26.921Z"
     },
     {
       "id": "stackexchange",
@@ -113,7 +89,7 @@
         "detected": true
       },
       "reason": "bảng greenhouse/stackexchange đang trống",
-      "lastSeen": "2026-12-23T01:54:39.646Z"
+      "lastSeen": "2026-12-24T02:08:26.921Z"
     },
     {
       "id": "tribe",
@@ -125,7 +101,7 @@
         "detected": true
       },
       "reason": "bảng ashby/tribe-xyz đang trống",
-      "lastSeen": "2026-12-23T01:54:39.646Z"
+      "lastSeen": "2026-12-24T02:08:26.921Z"
     }
   ],
   "unverifiableList": [
@@ -352,6 +328,14 @@
       "notes": "đã thử: greenhouse:continu·cache·lỗi, lever:continu·cache·lỗi, ashby:continu·cache·lỗi",
       "status": 200,
       "finalHost": "continu.com"
+    },
+    {
+      "id": "coursera",
+      "name": "Coursera",
+      "reason": "lần kiểm trước có bảng greenhouse/coursera, hôm nay không đọc lại được",
+      "notes": null,
+      "status": 200,
+      "finalHost": "careers.coursera.com"
     },
     {
       "id": "crosscan",
@@ -722,6 +706,14 @@
       "finalHost": "judge.me"
     },
     {
+      "id": "keepsafe",
+      "name": "Keepsafe",
+      "reason": "lần kiểm trước có bảng lever/keepsafe, hôm nay không đọc lại được",
+      "notes": null,
+      "status": 200,
+      "finalHost": "getkeepsafe.com"
+    },
+    {
       "id": "librato",
       "name": "Librato",
       "reason": "robots.txt không cho phép quét",
@@ -1072,22 +1064,6 @@
       "notes": "đã thử: greenhouse:serpapi·cache·lỗi, lever:serpapi·cache·lỗi, ashby:serpapi·cache·lỗi, greenhouse:team·cache·lỗi, lever:team·cache·lỗi, ashby:team·cache·lỗi",
       "status": 200,
       "finalHost": "serpapi.com"
-    },
-    {
-      "id": "shiphero",
-      "name": "Shiphero",
-      "reason": "dùng breezy (chỉ có liên kết, API không đọc được)",
-      "notes": null,
-      "status": 200,
-      "finalHost": "shiphero.breezy.hr"
-    },
-    {
-      "id": "shogun",
-      "name": "Shogun",
-      "reason": "không đọc được bảng việc làm (greenhouse:getshogun·cache·lỗi, lever:getshogun·cache·lỗi, ashby:getshogun·cache·lỗi, greenhouse:shogun·cache·lỗi, lever:shogun·cache·lỗi, ashby:shogun·cache·lỗi)",
-      "notes": "đã thử: greenhouse:getshogun·cache·lỗi, lever:getshogun·cache·lỗi, ashby:getshogun·cache·lỗi, greenhouse:shogun·cache·lỗi, lever:shogun·cache·lỗi, ashby:shogun·cache·lỗi",
-      "status": 200,
-      "finalHost": "getshogun.com"
     }
   ],
   "boardProviders": [
@@ -1112,6 +1088,6 @@
       "count": 2
     }
   ],
-  "salariesDisclosed": 426,
-  "vnOpenRoles": 236
+  "salariesDisclosed": 413,
+  "vnOpenRoles": 242
 }

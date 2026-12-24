@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:55:49.861Z",
+  "generatedAt": "2026-12-24T02:09:35.408Z",
   "source": {
     "id": "mit-ocw",
     "name": "MIT OpenCourseWare",
@@ -32,7 +32,7 @@
     "pdf": 3319,
     "slides": 2,
     "bytes": 2203104000,
-    "verified": 224,
+    "verified": 248,
     "dropped": 0,
     "kinds": {
       "notes": 2421,
@@ -2756,8 +2756,8 @@
       },
       "totalDocuments": 41,
       "truncated": true,
-      "verifiedCount": 0,
-      "checkedCount": 0,
+      "verifiedCount": 24,
+      "checkedCount": 24,
       "documents": [
         {
           "title": "Approximaion Algorithms: MAXCUT",
@@ -2768,9 +2768,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 201000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-854j-advanced-algorithms-fall-2008/resources/lec18",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-24T02:09:35.408Z"
         },
         {
           "title": "Fibonacci heaps",
@@ -2781,9 +2781,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 258000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-854j-advanced-algorithms-fall-2008/resources/lec1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-24T02:09:35.408Z"
         },
         {
           "title": "Goldberg-Tarjan Min-Cost Circulation Algorithm",
@@ -2794,9 +2794,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 123000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-854j-advanced-algorithms-fall-2008/resources/lec4",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-24T02:09:35.408Z"
         },
         {
           "title": "Lecture 10",
@@ -2807,9 +2807,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 183000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-854j-advanced-algorithms-fall-2008/resources/lec10",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-24T02:09:35.408Z"
         },
         {
           "title": "Lecture 11",
@@ -2820,9 +2820,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 118000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-854j-advanced-algorithms-fall-2008/resources/lec11",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-24T02:09:35.408Z"
         },
         {
           "title": "Lecture 12 - Ellipsoid algorithm",
@@ -2833,9 +2833,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 286000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-854j-advanced-algorithms-fall-2008/resources/lec12",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-24T02:09:35.408Z"
         },
         {
           "title": "Lecture 13",
@@ -2846,9 +2846,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 173000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-854j-advanced-algorithms-fall-2008/resources/lec13",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-24T02:09:35.408Z"
         },
         {
           "title": "Lecture 14",
@@ -2859,9 +2859,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 189000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-854j-advanced-algorithms-fall-2008/resources/lec14",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-24T02:09:35.408Z"
         },
         {
           "title": "Lecture 15: Interior Point Algorithms for Conic Programming",
@@ -2872,9 +2872,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 265000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-854j-advanced-algorithms-fall-2008/resources/lec15",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-24T02:09:35.408Z"
         },
         {
           "title": "Lecture 16: Approximation Algorithms",
@@ -2885,9 +2885,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 128000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-854j-advanced-algorithms-fall-2008/resources/lec16",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-24T02:09:35.408Z"
         },
         {
           "title": "Lecture 17: Approximation algorithms (facility location)",
@@ -2898,9 +2898,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 128000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-854j-advanced-algorithms-fall-2008/resources/lec17",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-24T02:09:35.408Z"
         },
         {
           "title": "Lecture 18",
@@ -2911,9 +2911,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 120000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-854j-advanced-algorithms-fall-2008/resources/lecture18",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-24T02:09:35.408Z"
         },
         {
           "title": "Lecture 19",
@@ -2924,9 +2924,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 150000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-854j-advanced-algorithms-fall-2008/resources/lec19",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-24T02:09:35.408Z"
         },
         {
           "title": "Lecture 21: Convex Hull in R2 and Small-d LP’s",
@@ -2937,9 +2937,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 223000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-854j-advanced-algorithms-fall-2008/resources/lec21",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-24T02:09:35.408Z"
         },
         {
           "title": "Lecture 22",
@@ -2950,9 +2950,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 140000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-854j-advanced-algorithms-fall-2008/resources/lec22",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-24T02:09:35.408Z"
         },
         {
           "title": "Lecture 23",
@@ -2963,9 +2963,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 236000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-854j-advanced-algorithms-fall-2008/resources/lec23",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-24T02:09:35.408Z"
         },
         {
           "title": "Lecture 3",
@@ -2976,9 +2976,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 213000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-854j-advanced-algorithms-fall-2008/resources/lec3",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-24T02:09:35.408Z"
         },
         {
           "title": "Lecture 5",
@@ -2989,9 +2989,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 178000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-854j-advanced-algorithms-fall-2008/resources/lec5",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-24T02:09:35.408Z"
         },
         {
           "title": "Lecture 6 - Splay Trees",
@@ -3002,9 +3002,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 236000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-854j-advanced-algorithms-fall-2008/resources/lec6",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-24T02:09:35.408Z"
         },
         {
           "title": "Lecture 7 - Dynamic Trees",
@@ -3015,9 +3015,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 98000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-854j-advanced-algorithms-fall-2008/resources/lec7",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-24T02:09:35.408Z"
         },
         {
           "title": "Lecture 8",
@@ -3028,9 +3028,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 194000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-854j-advanced-algorithms-fall-2008/resources/lec8",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-24T02:09:35.408Z"
         },
         {
           "title": "Lecture 9",
@@ -3041,9 +3041,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 167000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-854j-advanced-algorithms-fall-2008/resources/lec9",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-24T02:09:35.408Z"
         },
         {
           "title": "Network Flows",
@@ -3054,9 +3054,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 409000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-854j-advanced-algorithms-fall-2008/resources/lec2",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-24T02:09:35.408Z"
         },
         {
           "title": "Problem Set 1",
@@ -3067,9 +3067,9 @@
           "sectionLabel": "Problem Sets",
           "sizeBytes": 68000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-854j-advanced-algorithms-fall-2008/resources/ps1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-24T02:09:35.408Z"
         }
       ]
     },
