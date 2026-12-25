@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T02:09:35.408Z",
+  "generatedAt": "2026-12-25T02:03:18.335Z",
   "source": {
     "id": "mit-ocw",
     "name": "MIT OpenCourseWare",
@@ -32,7 +32,7 @@
     "pdf": 3319,
     "slides": 2,
     "bytes": 2203104000,
-    "verified": 248,
+    "verified": 272,
     "dropped": 0,
     "kinds": {
       "notes": 2421,
@@ -1747,8 +1747,8 @@
       },
       "totalDocuments": 52,
       "truncated": true,
-      "verifiedCount": 0,
-      "checkedCount": 0,
+      "verifiedCount": 24,
+      "checkedCount": 24,
       "documents": [
         {
           "title": "lec1.pdf",
@@ -1759,9 +1759,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 109000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/resources/lec1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-25T02:03:18.335Z"
         },
         {
           "title": "lec10.pdf",
@@ -1772,9 +1772,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 192000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/resources/lec10",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-25T02:03:18.335Z"
         },
         {
           "title": "lec11.pdf",
@@ -1785,9 +1785,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 161000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/resources/lec11",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-25T02:03:18.335Z"
         },
         {
           "title": "lec12.pdf",
@@ -1798,9 +1798,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 177000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/resources/lec12",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-25T02:03:18.335Z"
         },
         {
           "title": "lec13.pdf",
@@ -1811,9 +1811,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 199000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/resources/lec13",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-25T02:03:18.335Z"
         },
         {
           "title": "lec14.pdf",
@@ -1824,9 +1824,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 144000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/resources/lec14",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-25T02:03:18.335Z"
         },
         {
           "title": "lec15.pdf",
@@ -1837,9 +1837,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 347000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/resources/lec15",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-25T02:03:18.335Z"
         },
         {
           "title": "lec16.pdf",
@@ -1850,9 +1850,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 243000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/resources/lec16",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-25T02:03:18.335Z"
         },
         {
           "title": "lec17.pdf",
@@ -1863,9 +1863,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 176000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/resources/lec17",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-25T02:03:18.335Z"
         },
         {
           "title": "lec18.pdf",
@@ -1876,9 +1876,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 163000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/resources/lec18",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-25T02:03:18.335Z"
         },
         {
           "title": "lec19.pdf",
@@ -1889,9 +1889,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 164000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/resources/lec19",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-25T02:03:18.335Z"
         },
         {
           "title": "lec2.pdf",
@@ -1902,9 +1902,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 120000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/resources/lec2",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-25T02:03:18.335Z"
         },
         {
           "title": "lec20.pdf",
@@ -1915,9 +1915,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 150000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/resources/lec20",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-25T02:03:18.335Z"
         },
         {
           "title": "lec21.pdf",
@@ -1928,9 +1928,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 355000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/resources/lec21",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-25T02:03:18.335Z"
         },
         {
           "title": "lec22.pdf",
@@ -1941,9 +1941,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 183000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/resources/lec22",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-25T02:03:18.335Z"
         },
         {
           "title": "lec23.pdf",
@@ -1954,9 +1954,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 147000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/resources/lec23",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-25T02:03:18.335Z"
         },
         {
           "title": "lec3.pdf",
@@ -1967,9 +1967,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 131000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/resources/lec3",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-25T02:03:18.335Z"
         },
         {
           "title": "lec4.pdf",
@@ -1980,9 +1980,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 166000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/resources/lec4",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-25T02:03:18.335Z"
         },
         {
           "title": "lec5.pdf",
@@ -1993,9 +1993,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 214000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/resources/lec5",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-25T02:03:18.335Z"
         },
         {
           "title": "lec6.pdf",
@@ -2006,9 +2006,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 157000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/resources/lec6",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-25T02:03:18.335Z"
         },
         {
           "title": "lec7.pdf",
@@ -2019,9 +2019,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 180000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/resources/lec7",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-25T02:03:18.335Z"
         },
         {
           "title": "lec8.pdf",
@@ -2032,9 +2032,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 133000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/resources/lec8",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-25T02:03:18.335Z"
         },
         {
           "title": "lec9.pdf",
@@ -2045,9 +2045,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 172000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/resources/lec9",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-25T02:03:18.335Z"
         },
         {
           "title": "hw1.pdf",
@@ -2058,9 +2058,9 @@
           "sectionLabel": "Problem Sets",
           "sizeBytes": 108000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-867-machine-learning-fall-2006/resources/hw1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-25T02:03:18.335Z"
         }
       ]
     },
