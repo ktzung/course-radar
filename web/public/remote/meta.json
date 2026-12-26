@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-25T02:03:17.729Z",
-  "nextUpdateAt": "2026-12-25T22:00:00.000Z",
+  "generatedAt": "2026-12-26T01:58:59.892Z",
+  "nextUpdateAt": "2026-12-26T22:00:00.000Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "source": {
     "name": "awesome-remote-job",
@@ -14,10 +14,10 @@
     "noRoles": 6,
     "unverifiable": 152,
     "deadOrRenamed": 3,
-    "roles": 3828,
+    "roles": 3825,
     "rolesWithSalary": 416,
     "rolesOpenToVn": 243,
-    "entryRoles": 662,
+    "entryRoles": 661,
     "boardsResolved": 86
   },
   "facets": {
@@ -40,12 +40,12 @@
       {
         "id": "mid",
         "label": "Mid-level",
-        "count": 327
+        "count": 326
       },
       {
         "id": "senior",
         "label": "Senior",
-        "count": 753
+        "count": 752
       },
       {
         "id": "staff",
@@ -65,12 +65,12 @@
       {
         "id": "manager",
         "label": "Manager",
-        "count": 805
+        "count": 806
       },
       {
         "id": "director",
         "label": "Director",
-        "count": 240
+        "count": 238
       },
       {
         "id": "executive",
@@ -87,7 +87,7 @@
       {
         "id": "engineering",
         "label": "Kỹ thuật phần mềm",
-        "count": 1475
+        "count": 1474
       },
       {
         "id": "sales",
@@ -97,7 +97,7 @@
       {
         "id": "other",
         "label": "Khác",
-        "count": 339
+        "count": 338
       },
       {
         "id": "marketing",
@@ -142,7 +142,7 @@
       {
         "id": "people",
         "label": "Nhân sự",
-        "count": 47
+        "count": 46
       },
       {
         "id": "project",
@@ -223,15 +223,15 @@
         "count": 341
       },
       {
-        "id": "ml",
-        "label": "Machine Learning",
-        "group": "ai",
-        "count": 335
-      },
-      {
         "id": "linux",
         "label": "Linux",
         "group": "infra",
+        "count": 334
+      },
+      {
+        "id": "ml",
+        "label": "Machine Learning",
+        "group": "ai",
         "count": 334
       },
       {
@@ -280,7 +280,7 @@
         "id": "llm",
         "label": "LLM",
         "group": "ai",
-        "count": 201
+        "count": 199
       },
       {
         "id": "postgres",
@@ -421,14 +421,14 @@
     ]
   },
   "lastRun": {
-    "id": "run_1798164141983",
-    "startedAt": "2026-12-25T02:02:21.983Z",
-    "finishedAt": "2026-12-25T02:03:17.557Z",
+    "id": "run_1798250277284",
+    "startedAt": "2026-12-26T01:57:57.284Z",
+    "finishedAt": "2026-12-26T01:58:59.746Z",
     "mode": "scan",
     "companiesSeen": 232,
-    "postingsTotal": 3829,
-    "postingsNew": 18,
-    "postingsGone": 1319,
+    "postingsTotal": 3826,
+    "postingsNew": 0,
+    "postingsGone": 1322,
     "errors": 152
   },
   "caveats": [
