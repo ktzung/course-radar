@@ -480,49 +480,6 @@
       ]
     },
     {
-      "id": "ml",
-      "label": "Machine Learning",
-      "group": "ai",
-      "count": 335,
-      "entryCount": 64,
-      "levels": {
-        "senior": 100,
-        "unknown": 27,
-        "manager": 67,
-        "mid": 17,
-        "junior": 14,
-        "staff": 59,
-        "director": 9,
-        "principal": 8,
-        "new_grad": 4,
-        "intern": 29,
-        "lead": 1
-      },
-      "families": {
-        "engineering": 170,
-        "sales": 44,
-        "data": 38,
-        "other": 29
-      },
-      "samples": [
-        {
-          "title": "Senior Data Scientist",
-          "company": "15Five",
-          "url": "https://jobs.lever.co/15five/efe2feb2-4d8d-4ad5-bc01-5a0c3ab526be"
-        },
-        {
-          "title": "Analyst, Early Career (Full Stack)",
-          "company": "Affirm",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/8039471003"
-        },
-        {
-          "title": "Analytics Manager, Full Stack",
-          "company": "Affirm",
-          "url": "https://job-boards.greenhouse.io/affirm/jobs/8039111003"
-        }
-      ]
-    },
-    {
       "id": "linux",
       "label": "Linux",
       "group": "infra",
@@ -561,6 +518,49 @@
           "title": "Senior Database Reliability Engineer (DBRE)",
           "company": "Auth0",
           "url": "https://okta.com/company/careers/job-listing?gh_jid=7617976"
+        }
+      ]
+    },
+    {
+      "id": "ml",
+      "label": "Machine Learning",
+      "group": "ai",
+      "count": 334,
+      "entryCount": 63,
+      "levels": {
+        "senior": 100,
+        "unknown": 27,
+        "manager": 67,
+        "mid": 16,
+        "junior": 14,
+        "staff": 59,
+        "director": 9,
+        "principal": 8,
+        "new_grad": 4,
+        "intern": 29,
+        "lead": 1
+      },
+      "families": {
+        "engineering": 170,
+        "sales": 44,
+        "data": 38,
+        "other": 29
+      },
+      "samples": [
+        {
+          "title": "Senior Data Scientist",
+          "company": "15Five",
+          "url": "https://jobs.lever.co/15five/efe2feb2-4d8d-4ad5-bc01-5a0c3ab526be"
+        },
+        {
+          "title": "Analyst, Early Career (Full Stack)",
+          "company": "Affirm",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8039471003"
+        },
+        {
+          "title": "Analytics Manager, Full Stack",
+          "company": "Affirm",
+          "url": "https://job-boards.greenhouse.io/affirm/jobs/8039111003"
         }
       ]
     },
@@ -866,12 +866,12 @@
       "id": "llm",
       "label": "LLM",
       "group": "ai",
-      "count": 201,
+      "count": 199,
       "entryCount": 29,
       "levels": {
         "manager": 31,
         "senior": 63,
-        "director": 11,
+        "director": 9,
         "staff": 17,
         "lead": 3,
         "junior": 9,
@@ -882,7 +882,7 @@
         "intern": 7
       },
       "families": {
-        "engineering": 122,
+        "engineering": 120,
         "sales": 20,
         "marketing": 12,
         "data": 10
@@ -2008,7 +2008,7 @@
       "id": "snowflake",
       "label": "Snowflake",
       "group": "data",
-      "count": 59,
+      "count": 57,
       "entryCount": 6,
       "levels": {
         "manager": 10,
@@ -2016,13 +2016,13 @@
         "senior": 24,
         "staff": 6,
         "principal": 1,
-        "director": 5,
         "junior": 1,
+        "director": 3,
         "mid": 5,
         "unknown": 4
       },
       "families": {
-        "engineering": 34,
+        "engineering": 32,
         "data": 9,
         "finance": 5,
         "marketing": 3
@@ -3068,7 +3068,7 @@
     {
       "id": "engineering",
       "label": "Kỹ thuật phần mềm",
-      "count": 1475,
+      "count": 1474,
       "companies": 56,
       "levels": {
         "intern": 19,
@@ -3079,8 +3079,8 @@
         "staff": 245,
         "principal": 90,
         "lead": 148,
-        "manager": 201,
-        "director": 28,
+        "manager": 202,
+        "director": 26,
         "executive": 2,
         "unknown": 169
       },
@@ -3255,14 +3255,14 @@
     {
       "id": "other",
       "label": "Khác",
-      "count": 339,
+      "count": 338,
       "companies": 38,
       "levels": {
         "intern": 24,
         "new_grad": 1,
         "junior": 9,
         "mid": 12,
-        "senior": 18,
+        "senior": 17,
         "staff": 15,
         "principal": 2,
         "lead": 41,
@@ -4081,11 +4081,11 @@
     {
       "id": "people",
       "label": "Nhân sự",
-      "count": 47,
+      "count": 46,
       "companies": 17,
       "levels": {
         "junior": 4,
-        "mid": 3,
+        "mid": 2,
         "senior": 7,
         "principal": 1,
         "lead": 5,
@@ -4155,15 +4155,15 @@
           "count": 2
         },
         {
-          "id": "ml",
-          "label": "Machine Learning",
-          "group": "ai",
-          "count": 1
-        },
-        {
           "id": "csharp",
           "label": "C#",
           "group": "lang",
+          "count": 1
+        },
+        {
+          "id": "tableau",
+          "label": "Tableau",
+          "group": "data",
           "count": 1
         }
       ]
@@ -4580,7 +4580,7 @@
     {
       "id": "mid",
       "label": "Mid-level",
-      "count": 327,
+      "count": 326,
       "companies": 33,
       "topSkills": [
         {
@@ -4660,7 +4660,7 @@
     {
       "id": "senior",
       "label": "Senior",
-      "count": 753,
+      "count": 752,
       "companies": 53,
       "topSkills": [
         {
@@ -4980,7 +4980,7 @@
     {
       "id": "manager",
       "label": "Manager",
-      "count": 805,
+      "count": 806,
       "companies": 54,
       "topSkills": [
         {
@@ -5060,7 +5060,7 @@
     {
       "id": "director",
       "label": "Director",
-      "count": 240,
+      "count": 238,
       "companies": 36,
       "topSkills": [
         {
@@ -5106,12 +5106,6 @@
           "count": 12
         },
         {
-          "id": "llm",
-          "label": "LLM",
-          "group": "ai",
-          "count": 11
-        },
-        {
           "id": "gcp",
           "label": "Google Cloud",
           "group": "infra",
@@ -5133,6 +5127,12 @@
           "id": "python",
           "label": "Python",
           "group": "lang",
+          "count": 9
+        },
+        {
+          "id": "llm",
+          "label": "LLM",
+          "group": "ai",
           "count": 9
         }
       ]
@@ -5325,15 +5325,15 @@
     },
     {
       "id": "data",
-      "count": 1214,
+      "count": 1212,
       "skills": 13,
       "entry": 195
     },
     {
       "id": "ai",
-      "count": 657,
+      "count": 654,
       "skills": 7,
-      "entry": 110
+      "entry": 109
     },
     {
       "id": "backend",

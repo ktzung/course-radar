@@ -41,7 +41,7 @@
         "detected": true
       },
       "reason": "bảng greenhouse/aha đang trống",
-      "lastSeen": "2026-12-25T02:02:21.976Z"
+      "lastSeen": "2026-12-26T01:57:57.261Z"
     },
     {
       "id": "gitbook",
@@ -53,7 +53,7 @@
         "detected": true
       },
       "reason": "bảng ashby/gitbook đang trống",
-      "lastSeen": "2026-12-25T02:02:21.976Z"
+      "lastSeen": "2026-12-26T01:57:57.261Z"
     },
     {
       "id": "mixmax",
@@ -65,7 +65,7 @@
         "detected": true
       },
       "reason": "bảng greenhouse/mixmax đang trống",
-      "lastSeen": "2026-12-25T02:02:21.976Z"
+      "lastSeen": "2026-12-26T01:57:57.261Z"
     },
     {
       "id": "signal",
@@ -77,7 +77,7 @@
         "detected": true
       },
       "reason": "bảng lever/signal đang trống",
-      "lastSeen": "2026-12-25T02:02:21.976Z"
+      "lastSeen": "2026-12-26T01:57:57.261Z"
     },
     {
       "id": "stackexchange",
@@ -89,7 +89,7 @@
         "detected": true
       },
       "reason": "bảng greenhouse/stackexchange đang trống",
-      "lastSeen": "2026-12-25T02:02:21.976Z"
+      "lastSeen": "2026-12-26T01:57:57.261Z"
     },
     {
       "id": "tribe",
@@ -101,7 +101,7 @@
         "detected": true
       },
       "reason": "bảng ashby/tribe-xyz đang trống",
-      "lastSeen": "2026-12-25T02:02:21.976Z"
+      "lastSeen": "2026-12-26T01:57:57.261Z"
     }
   ],
   "unverifiableList": [

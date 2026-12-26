@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T02:03:18.335Z",
+  "generatedAt": "2026-12-26T01:59:00.344Z",
   "source": {
     "id": "mit-ocw",
     "name": "MIT OpenCourseWare",
@@ -32,7 +32,7 @@
     "pdf": 3319,
     "slides": 2,
     "bytes": 2203104000,
-    "verified": 272,
+    "verified": 296,
     "dropped": 0,
     "kinds": {
       "notes": 2421,
@@ -5784,8 +5784,8 @@
       },
       "totalDocuments": 25,
       "truncated": true,
-      "verifiedCount": 0,
-      "checkedCount": 0,
+      "verifiedCount": 24,
+      "checkedCount": 24,
       "documents": [
         {
           "title": "lec01.pdf",
@@ -5796,9 +5796,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 706000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-864-advanced-natural-language-processing-fall-2005/resources/lec01",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-26T01:59:00.344Z"
         },
         {
           "title": "lec07.pdf",
@@ -5809,9 +5809,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 275000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-864-advanced-natural-language-processing-fall-2005/resources/lec07",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-26T01:59:00.344Z"
         },
         {
           "title": "lec08.pdf",
@@ -5822,9 +5822,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 224000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-864-advanced-natural-language-processing-fall-2005/resources/lec08",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-26T01:59:00.344Z"
         },
         {
           "title": "lec09.pdf",
@@ -5835,9 +5835,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 354000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-864-advanced-natural-language-processing-fall-2005/resources/lec09",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-26T01:59:00.344Z"
         },
         {
           "title": "lec10.pdf",
@@ -5848,9 +5848,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 282000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-864-advanced-natural-language-processing-fall-2005/resources/lec10",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-26T01:59:00.344Z"
         },
         {
           "title": "lec11.pdf",
@@ -5861,9 +5861,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 237000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-864-advanced-natural-language-processing-fall-2005/resources/lec11",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-26T01:59:00.344Z"
         },
         {
           "title": "lec12.pdf",
@@ -5874,9 +5874,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 249000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-864-advanced-natural-language-processing-fall-2005/resources/lec12",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-26T01:59:00.344Z"
         },
         {
           "title": "lec13.pdf",
@@ -5887,9 +5887,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 4000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-864-advanced-natural-language-processing-fall-2005/resources/lec13",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-26T01:59:00.344Z"
         },
         {
           "title": "lec14.pdf",
@@ -5900,9 +5900,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 257000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-864-advanced-natural-language-processing-fall-2005/resources/lec14",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-26T01:59:00.344Z"
         },
         {
           "title": "lec15.pdf",
@@ -5913,9 +5913,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 180000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-864-advanced-natural-language-processing-fall-2005/resources/lec15",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-26T01:59:00.344Z"
         },
         {
           "title": "lec16.pdf",
@@ -5926,9 +5926,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 307000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-864-advanced-natural-language-processing-fall-2005/resources/lec16",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-26T01:59:00.344Z"
         },
         {
           "title": "lec17.pdf",
@@ -5939,9 +5939,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 246000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-864-advanced-natural-language-processing-fall-2005/resources/lec17",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-26T01:59:00.344Z"
         },
         {
           "title": "lec17b.pdf",
@@ -5952,9 +5952,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 1000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-864-advanced-natural-language-processing-fall-2005/resources/lec17b",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-26T01:59:00.344Z"
         },
         {
           "title": "lec18.pdf",
@@ -5965,9 +5965,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 419000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-864-advanced-natural-language-processing-fall-2005/resources/lec18",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-26T01:59:00.344Z"
         },
         {
           "title": "lec19.pdf",
@@ -5978,9 +5978,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 292000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-864-advanced-natural-language-processing-fall-2005/resources/lec19",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-26T01:59:00.344Z"
         },
         {
           "title": "lec2.pdf",
@@ -5991,9 +5991,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 405000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-864-advanced-natural-language-processing-fall-2005/resources/lec2",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-26T01:59:00.344Z"
         },
         {
           "title": "lec20.pdf",
@@ -6004,9 +6004,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 367000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-864-advanced-natural-language-processing-fall-2005/resources/lec20",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-26T01:59:00.344Z"
         },
         {
           "title": "lec21.pdf",
@@ -6017,9 +6017,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 248000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-864-advanced-natural-language-processing-fall-2005/resources/lec21",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-26T01:59:00.344Z"
         },
         {
           "title": "lec22.pdf",
@@ -6030,9 +6030,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 250000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-864-advanced-natural-language-processing-fall-2005/resources/lec22",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-26T01:59:00.344Z"
         },
         {
           "title": "lec23.pdf",
@@ -6043,9 +6043,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 211000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-864-advanced-natural-language-processing-fall-2005/resources/lec23",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-26T01:59:00.344Z"
         },
         {
           "title": "lec25.pdf",
@@ -6056,9 +6056,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 241000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-864-advanced-natural-language-processing-fall-2005/resources/lec25",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-26T01:59:00.344Z"
         },
         {
           "title": "lec3.pdf",
@@ -6069,9 +6069,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 262000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-864-advanced-natural-language-processing-fall-2005/resources/lec3",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-26T01:59:00.344Z"
         },
         {
           "title": "lec4.pdf",
@@ -6082,9 +6082,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 286000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-864-advanced-natural-language-processing-fall-2005/resources/lec4",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-26T01:59:00.344Z"
         },
         {
           "title": "lec5.pdf",
@@ -6095,9 +6095,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 356000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-864-advanced-natural-language-processing-fall-2005/resources/lec5",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-26T01:59:00.344Z"
         }
       ]
     },
