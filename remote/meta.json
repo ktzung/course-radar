@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-26T01:58:59.892Z",
-  "nextUpdateAt": "2026-12-26T22:00:00.000Z",
+  "generatedAt": "2026-12-27T01:09:48.376Z",
+  "nextUpdateAt": "2026-12-27T22:00:00.000Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "source": {
     "name": "awesome-remote-job",
@@ -14,7 +14,7 @@
     "noRoles": 6,
     "unverifiable": 152,
     "deadOrRenamed": 3,
-    "roles": 3825,
+    "roles": 3824,
     "rolesWithSalary": 416,
     "rolesOpenToVn": 243,
     "entryRoles": 661,
@@ -50,7 +50,7 @@
       {
         "id": "staff",
         "label": "Staff",
-        "count": 323
+        "count": 322
       },
       {
         "id": "principal",
@@ -87,7 +87,7 @@
       {
         "id": "engineering",
         "label": "Kỹ thuật phần mềm",
-        "count": 1474
+        "count": 1473
       },
       {
         "id": "sales",
@@ -166,7 +166,7 @@
         "id": "security",
         "label": "Security",
         "group": "practice",
-        "count": 1158
+        "count": 1157
       },
       {
         "id": "english",
@@ -232,7 +232,7 @@
         "id": "ml",
         "label": "Machine Learning",
         "group": "ai",
-        "count": 334
+        "count": 333
       },
       {
         "id": "sql",
@@ -408,11 +408,11 @@
       },
       {
         "id": "lever",
-        "count": 17
+        "count": 16
       },
       {
         "id": "workable",
-        "count": 4
+        "count": 5
       },
       {
         "id": "breezy",
@@ -421,14 +421,14 @@
     ]
   },
   "lastRun": {
-    "id": "run_1798250277284",
-    "startedAt": "2026-12-26T01:57:57.284Z",
-    "finishedAt": "2026-12-26T01:58:59.746Z",
+    "id": "run_1798333695245",
+    "startedAt": "2026-12-27T01:08:15.245Z",
+    "finishedAt": "2026-12-27T01:09:48.210Z",
     "mode": "scan",
     "companiesSeen": 232,
-    "postingsTotal": 3826,
+    "postingsTotal": 3825,
     "postingsNew": 0,
-    "postingsGone": 1322,
+    "postingsGone": 1323,
     "errors": 152
   },
   "caveats": [
