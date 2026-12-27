@@ -48,13 +48,13 @@
       "id": "security",
       "label": "Security",
       "group": "practice",
-      "count": 1158,
+      "count": 1157,
       "entryCount": 152,
       "levels": {
         "principal": 87,
         "senior": 277,
         "manager": 256,
-        "staff": 135,
+        "staff": 134,
         "director": 42,
         "junior": 60,
         "unknown": 122,
@@ -65,7 +65,7 @@
         "intern": 2
       },
       "families": {
-        "engineering": 712,
+        "engineering": 711,
         "sales": 217,
         "product": 60,
         "other": 47
@@ -525,7 +525,7 @@
       "id": "ml",
       "label": "Machine Learning",
       "group": "ai",
-      "count": 334,
+      "count": 333,
       "entryCount": 63,
       "levels": {
         "senior": 100,
@@ -533,7 +533,7 @@
         "manager": 67,
         "mid": 16,
         "junior": 14,
-        "staff": 59,
+        "staff": 58,
         "director": 9,
         "principal": 8,
         "new_grad": 4,
@@ -541,7 +541,7 @@
         "lead": 1
       },
       "families": {
-        "engineering": 170,
+        "engineering": 169,
         "sales": 44,
         "data": 38,
         "other": 29
@@ -3068,7 +3068,7 @@
     {
       "id": "engineering",
       "label": "Kỹ thuật phần mềm",
-      "count": 1474,
+      "count": 1473,
       "companies": 56,
       "levels": {
         "intern": 19,
@@ -3076,7 +3076,7 @@
         "junior": 66,
         "mid": 73,
         "senior": 432,
-        "staff": 245,
+        "staff": 244,
         "principal": 90,
         "lead": 148,
         "manager": 202,
@@ -3089,7 +3089,7 @@
           "id": "security",
           "label": "Security",
           "group": "practice",
-          "count": 712
+          "count": 711
         },
         {
           "id": "observability",
@@ -4740,14 +4740,14 @@
     {
       "id": "staff",
       "label": "Staff",
-      "count": 323,
+      "count": 322,
       "companies": 30,
       "topSkills": [
         {
           "id": "security",
           "label": "Security",
           "group": "practice",
-          "count": 135
+          "count": 134
         },
         {
           "id": "observability",
@@ -4795,7 +4795,7 @@
           "id": "ml",
           "label": "Machine Learning",
           "group": "ai",
-          "count": 59
+          "count": 58
         },
         {
           "id": "javascript",
@@ -5313,7 +5313,7 @@
     },
     {
       "id": "practice",
-      "count": 2169,
+      "count": 2168,
       "skills": 5,
       "entry": 275
     },
@@ -5331,7 +5331,7 @@
     },
     {
       "id": "ai",
-      "count": 654,
+      "count": 653,
       "skills": 7,
       "entry": 109
     },

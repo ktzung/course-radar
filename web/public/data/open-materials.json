@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T01:59:00.344Z",
+  "generatedAt": "2026-12-27T01:09:48.949Z",
   "source": {
     "id": "mit-ocw",
     "name": "MIT OpenCourseWare",
@@ -32,7 +32,7 @@
     "pdf": 3319,
     "slides": 2,
     "bytes": 2203104000,
-    "verified": 296,
+    "verified": 336,
     "dropped": 0,
     "kinds": {
       "notes": 2421,
@@ -2083,8 +2083,8 @@
       },
       "totalDocuments": 51,
       "truncated": true,
-      "verifiedCount": 0,
-      "checkedCount": 0,
+      "verifiedCount": 19,
+      "checkedCount": 19,
       "documents": [
         {
           "title": "n1.pdf",
@@ -2095,9 +2095,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 97000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-856j-randomized-algorithms-fall-2002/resources/n1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "n10.pdf",
@@ -2108,9 +2108,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 121000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-856j-randomized-algorithms-fall-2002/resources/n10",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "n11.pdf",
@@ -2121,9 +2121,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 122000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-856j-randomized-algorithms-fall-2002/resources/n11",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "n12.pdf",
@@ -2134,9 +2134,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 138000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-856j-randomized-algorithms-fall-2002/resources/n12",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "n13.pdf",
@@ -2147,9 +2147,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 119000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-856j-randomized-algorithms-fall-2002/resources/n13",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "n14.pdf",
@@ -2160,9 +2160,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 43000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-856j-randomized-algorithms-fall-2002/resources/n14",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "n15.pdf",
@@ -2173,9 +2173,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 104000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-856j-randomized-algorithms-fall-2002/resources/n15",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "n16.pdf",
@@ -2186,9 +2186,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 90000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-856j-randomized-algorithms-fall-2002/resources/n16",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "n17.pdf",
@@ -2199,9 +2199,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 109000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-856j-randomized-algorithms-fall-2002/resources/n17",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "n18.pdf",
@@ -2212,9 +2212,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 84000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-856j-randomized-algorithms-fall-2002/resources/n18",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "n19.pdf",
@@ -2225,9 +2225,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 120000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-856j-randomized-algorithms-fall-2002/resources/n19",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "n2.pdf",
@@ -2238,9 +2238,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 88000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-856j-randomized-algorithms-fall-2002/resources/n2",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "n20.pdf",
@@ -2251,9 +2251,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 107000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-856j-randomized-algorithms-fall-2002/resources/n20",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "n21.pdf",
@@ -2264,9 +2264,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 99000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-856j-randomized-algorithms-fall-2002/resources/n21",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "n22.pdf",
@@ -2277,9 +2277,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 120000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-856j-randomized-algorithms-fall-2002/resources/n22",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "n23.pdf",
@@ -2290,9 +2290,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 106000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-856j-randomized-algorithms-fall-2002/resources/n23",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "n24.pdf",
@@ -2303,9 +2303,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 87000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-856j-randomized-algorithms-fall-2002/resources/n24",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "n25.pdf",
@@ -2316,9 +2316,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 122000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-856j-randomized-algorithms-fall-2002/resources/n25",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "n3.pdf",
@@ -2329,9 +2329,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 87000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-856j-randomized-algorithms-fall-2002/resources/n3",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "n4.pdf",
@@ -4776,8 +4776,8 @@
       },
       "totalDocuments": 33,
       "truncated": true,
-      "verifiedCount": 0,
-      "checkedCount": 0,
+      "verifiedCount": 21,
+      "checkedCount": 21,
       "documents": [
         {
           "title": "adaptiveproc.pdf",
@@ -4788,9 +4788,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 510000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-825-techniques-in-artificial-intelligence-sma-5504-fall-2002/resources/adaptiveproc",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "Lecture10FinalPart1.pdf",
@@ -4801,9 +4801,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 741000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-825-techniques-in-artificial-intelligence-sma-5504-fall-2002/resources/lecture10finalpart1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "Lecture11FinalPart1.pdf",
@@ -4814,9 +4814,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 601000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-825-techniques-in-artificial-intelligence-sma-5504-fall-2002/resources/lecture11finalpart1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "Lecture12FinalPart1.pdf",
@@ -4827,9 +4827,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 586000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-825-techniques-in-artificial-intelligence-sma-5504-fall-2002/resources/lecture12finalpart1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "Lecture13FinalPart1.pdf",
@@ -4840,9 +4840,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 384000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-825-techniques-in-artificial-intelligence-sma-5504-fall-2002/resources/lecture13finalpart1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "Lecture14FinalPart1.pdf",
@@ -4853,9 +4853,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 440000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-825-techniques-in-artificial-intelligence-sma-5504-fall-2002/resources/lecture14finalpart1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "Lecture15FinalPart1.pdf",
@@ -4866,9 +4866,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 479000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-825-techniques-in-artificial-intelligence-sma-5504-fall-2002/resources/lecture15finalpart1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "Lecture16FinalPart1.pdf",
@@ -4879,9 +4879,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 599000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-825-techniques-in-artificial-intelligence-sma-5504-fall-2002/resources/lecture16finalpart1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "Lecture17FinalPart1.pdf",
@@ -4892,9 +4892,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 429000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-825-techniques-in-artificial-intelligence-sma-5504-fall-2002/resources/lecture17finalpart1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "Lecture18FinalPart1.pdf",
@@ -4905,9 +4905,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 410000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-825-techniques-in-artificial-intelligence-sma-5504-fall-2002/resources/lecture18finalpart1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "Lecture19FinalPart1.pdf",
@@ -4918,9 +4918,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 460000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-825-techniques-in-artificial-intelligence-sma-5504-fall-2002/resources/lecture19finalpart1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "Lecture1Final.pdf",
@@ -4931,9 +4931,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 281000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-825-techniques-in-artificial-intelligence-sma-5504-fall-2002/resources/lecture1final",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "Lecture20FinalPart1.pdf",
@@ -4944,9 +4944,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 393000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-825-techniques-in-artificial-intelligence-sma-5504-fall-2002/resources/lecture20finalpart1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "Lecture22Final.pdf",
@@ -4957,9 +4957,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 177000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-825-techniques-in-artificial-intelligence-sma-5504-fall-2002/resources/lecture22final",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "Lecture3Final.pdf",
@@ -4970,9 +4970,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 285000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-825-techniques-in-artificial-intelligence-sma-5504-fall-2002/resources/lecture3final",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "Lecture4RevisedPart1.pdf",
@@ -4983,9 +4983,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 1000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-825-techniques-in-artificial-intelligence-sma-5504-fall-2002/resources/lecture4revisedpart1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "Lecture5FinalPart1Save.pdf",
@@ -4996,9 +4996,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 862000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-825-techniques-in-artificial-intelligence-sma-5504-fall-2002/resources/lecture5finalpart1save",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "Lecture7FinalPart1.pdf",
@@ -5009,9 +5009,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 791000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-825-techniques-in-artificial-intelligence-sma-5504-fall-2002/resources/lecture7finalpart1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "Lecture8FinalPart1.pdf",
@@ -5022,9 +5022,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 620000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-825-techniques-in-artificial-intelligence-sma-5504-fall-2002/resources/lecture8finalpart1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "Lecture9Final.pdf",
@@ -5035,9 +5035,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 151000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-825-techniques-in-artificial-intelligence-sma-5504-fall-2002/resources/lecture9final",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "No Slide Title",
@@ -5048,9 +5048,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 490000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-825-techniques-in-artificial-intelligence-sma-5504-fall-2002/resources/lecture2final",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-27T01:09:48.949Z"
         },
         {
           "title": "hwk3.pdf",
