@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T01:09:48.949Z",
+  "generatedAt": "2026-12-28T01:53:39.921Z",
   "source": {
     "id": "mit-ocw",
     "name": "MIT OpenCourseWare",
@@ -32,7 +32,7 @@
     "pdf": 3319,
     "slides": 2,
     "bytes": 2203104000,
-    "verified": 336,
+    "verified": 344,
     "dropped": 0,
     "kinds": {
       "notes": 2421,
@@ -2083,8 +2083,8 @@
       },
       "totalDocuments": 51,
       "truncated": true,
-      "verifiedCount": 19,
-      "checkedCount": 19,
+      "verifiedCount": 24,
+      "checkedCount": 24,
       "documents": [
         {
           "title": "n1.pdf",
@@ -2342,9 +2342,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 100000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-856j-randomized-algorithms-fall-2002/resources/n4",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-28T01:53:39.921Z"
         },
         {
           "title": "n5.pdf",
@@ -2355,9 +2355,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 133000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-856j-randomized-algorithms-fall-2002/resources/n5",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-28T01:53:39.921Z"
         },
         {
           "title": "n6.pdf",
@@ -2368,9 +2368,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 142000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-856j-randomized-algorithms-fall-2002/resources/n6",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-28T01:53:39.921Z"
         },
         {
           "title": "n7.pdf",
@@ -2381,9 +2381,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 122000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-856j-randomized-algorithms-fall-2002/resources/n7",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-28T01:53:39.921Z"
         },
         {
           "title": "n8.pdf",
@@ -2394,9 +2394,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 75000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-856j-randomized-algorithms-fall-2002/resources/n8",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-28T01:53:39.921Z"
         }
       ]
     },
@@ -4776,8 +4776,8 @@
       },
       "totalDocuments": 33,
       "truncated": true,
-      "verifiedCount": 21,
-      "checkedCount": 21,
+      "verifiedCount": 24,
+      "checkedCount": 24,
       "documents": [
         {
           "title": "adaptiveproc.pdf",
@@ -5061,9 +5061,9 @@
           "sectionLabel": "Programming Assignments",
           "sizeBytes": 86000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-825-techniques-in-artificial-intelligence-sma-5504-fall-2002/resources/hwk3",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-28T01:53:39.921Z"
         },
         {
           "title": "proj1b.pdf",
@@ -5074,9 +5074,9 @@
           "sectionLabel": "Programming Assignments",
           "sizeBytes": 236000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-825-techniques-in-artificial-intelligence-sma-5504-fall-2002/resources/proj1b",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-28T01:53:39.921Z"
         },
         {
           "title": "proj1c.pdf",
@@ -5087,9 +5087,9 @@
           "sectionLabel": "Programming Assignments",
           "sizeBytes": 101000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-825-techniques-in-artificial-intelligence-sma-5504-fall-2002/resources/proj1c",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-28T01:53:39.921Z"
         }
       ]
     },
