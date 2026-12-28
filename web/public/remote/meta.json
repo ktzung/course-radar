@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-27T01:09:48.376Z",
-  "nextUpdateAt": "2026-12-27T22:00:00.000Z",
+  "generatedAt": "2026-12-28T01:53:39.462Z",
+  "nextUpdateAt": "2026-12-28T22:00:00.000Z",
   "timezone": "Asia/Ho_Chi_Minh",
   "source": {
     "name": "awesome-remote-job",
@@ -14,8 +14,8 @@
     "noRoles": 6,
     "unverifiable": 152,
     "deadOrRenamed": 3,
-    "roles": 3824,
-    "rolesWithSalary": 416,
+    "roles": 3823,
+    "rolesWithSalary": 417,
     "rolesOpenToVn": 243,
     "entryRoles": 661,
     "boardsResolved": 86
@@ -45,7 +45,7 @@
       {
         "id": "senior",
         "label": "Senior",
-        "count": 752
+        "count": 751
       },
       {
         "id": "staff",
@@ -65,7 +65,7 @@
       {
         "id": "manager",
         "label": "Manager",
-        "count": 806
+        "count": 805
       },
       {
         "id": "director",
@@ -80,14 +80,14 @@
       {
         "id": "unknown",
         "label": "Chưa rõ",
-        "count": 626
+        "count": 627
       }
     ],
     "families": [
       {
         "id": "engineering",
         "label": "Kỹ thuật phần mềm",
-        "count": 1473
+        "count": 1471
       },
       {
         "id": "sales",
@@ -112,7 +112,7 @@
       {
         "id": "operations",
         "label": "Vận hành",
-        "count": 119
+        "count": 120
       },
       {
         "id": "product",
@@ -160,13 +160,13 @@
         "id": "observability",
         "label": "Observability",
         "group": "infra",
-        "count": 1186
+        "count": 1184
       },
       {
         "id": "security",
         "label": "Security",
         "group": "practice",
-        "count": 1157
+        "count": 1156
       },
       {
         "id": "english",
@@ -202,7 +202,7 @@
         "id": "aws",
         "label": "AWS",
         "group": "infra",
-        "count": 497
+        "count": 495
       },
       {
         "id": "cicd",
@@ -220,7 +220,7 @@
         "id": "elastic",
         "label": "Elasticsearch",
         "group": "data",
-        "count": 341
+        "count": 340
       },
       {
         "id": "linux",
@@ -244,25 +244,25 @@
         "id": "gcp",
         "label": "Google Cloud",
         "group": "infra",
-        "count": 270
+        "count": 268
       },
       {
         "id": "golang",
         "label": "Go",
         "group": "lang",
-        "count": 256
+        "count": 255
       },
       {
         "id": "azure",
         "label": "Azure",
         "group": "infra",
-        "count": 238
+        "count": 236
       },
       {
         "id": "java",
         "label": "Java",
         "group": "lang",
-        "count": 237
+        "count": 236
       },
       {
         "id": "javascript",
@@ -340,7 +340,7 @@
         "id": "kotlin",
         "label": "Kotlin",
         "group": "lang",
-        "count": 122
+        "count": 121
       },
       {
         "id": "csharp",
@@ -421,14 +421,14 @@
     ]
   },
   "lastRun": {
-    "id": "run_1798333695245",
-    "startedAt": "2026-12-27T01:08:15.245Z",
-    "finishedAt": "2026-12-27T01:09:48.210Z",
+    "id": "run_1798422754386",
+    "startedAt": "2026-12-28T01:52:34.386Z",
+    "finishedAt": "2026-12-28T01:53:39.323Z",
     "mode": "scan",
     "companiesSeen": 232,
-    "postingsTotal": 3825,
-    "postingsNew": 0,
-    "postingsGone": 1323,
+    "postingsTotal": 3824,
+    "postingsNew": 2,
+    "postingsGone": 1326,
     "errors": 152
   },
   "caveats": [
