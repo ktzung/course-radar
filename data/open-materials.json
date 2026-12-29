@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T01:53:39.921Z",
+  "generatedAt": "2026-12-29T04:07:18.687Z",
   "source": {
     "id": "mit-ocw",
     "name": "MIT OpenCourseWare",
@@ -32,7 +32,7 @@
     "pdf": 3319,
     "slides": 2,
     "bytes": 2203104000,
-    "verified": 344,
+    "verified": 380,
     "dropped": 0,
     "kinds": {
       "notes": 2421,
@@ -2419,8 +2419,8 @@
       },
       "totalDocuments": 49,
       "truncated": true,
-      "verifiedCount": 0,
-      "checkedCount": 0,
+      "verifiedCount": 13,
+      "checkedCount": 13,
       "documents": [
         {
           "title": "6.S897 Machine Learning for Healtchare, Lecture 4: Risk Stratification",
@@ -2431,9 +2431,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 1000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/mit6_s897s19_lec4",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "6.S897 Machine Learning for Healthcare, Lec 5: Risk Stratification Part 2",
@@ -2444,9 +2444,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 2000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/mit6_s897s19_lec5",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "6.S897 Machine Learning for Healthcare, Lecture 1 Notes",
@@ -2457,9 +2457,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 367000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/mit6_s897s19_lec1note",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "6.S897 Machine Learning for Healthcare, Lecture 1: What makes healthcare unique?",
@@ -2483,9 +2483,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 1000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/mit6_s897s19_lec10note",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "6.S897 Machine Learning for Healthcare, Lecture 11 Notes",
@@ -2496,9 +2496,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 467000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/mit6_s897s19_lec11note",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "6.S897 Machine Learning for Healthcare, Lecture 11: Differential Diagnosis",
@@ -2509,9 +2509,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 2000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/mit6_s897s19_lec11",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "6.S897 Machine Learning for Healthcare, Lecture 12 Notes",
@@ -2522,9 +2522,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 413000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/mit6_s897s19_lec12note",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "6.S897 Machine Learning for Healthcare, Lecture 12: Machine Learning for Pathology",
@@ -2535,9 +2535,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 6000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/mit6_s897s19_lec12",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "6.S897 Machine Learning for Healthcare, Lecture 13: Machine Learning for Mammography",
@@ -2548,9 +2548,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 2000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/mit6_s897s19_lec13",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "6.S897 Machine Learning for Healthcare, Lecture 14 Notes",
@@ -2561,9 +2561,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 400000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/mit6_s897s19_lec14note",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "6.S897 Machine Learning for Healthcare, Lecture 14: Causal Inference Part 1",
@@ -2574,9 +2574,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 2000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/mit6_s897s19_lec14",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "6.S897 Machine Learning for Healthcare, Lecture 15 Notes",
@@ -2587,9 +2587,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 344000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/mit6_s897s19_lec15note",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "6.S897 Machine Learning for Healthcare, Lecture 15: Causal Inference Part 2",
@@ -2600,9 +2600,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 870000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/mit6_s897s19_lec15",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "6.S897 Machine Learning for Healthcare, Lecture 16 Notes",
@@ -6122,8 +6122,8 @@
       },
       "totalDocuments": 23,
       "truncated": false,
-      "verifiedCount": 0,
-      "checkedCount": 0,
+      "verifiedCount": 23,
+      "checkedCount": 23,
       "documents": [
         {
           "title": "processparam.pdf",
@@ -6134,9 +6134,9 @@
           "sectionLabel": "Problem Sets",
           "sizeBytes": 40000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-374-analysis-and-design-of-digital-integrated-circuits-fall-2003/resources/processparam",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "ps1_faq.pdf",
@@ -6147,9 +6147,9 @@
           "sectionLabel": "Problem Sets",
           "sizeBytes": 25000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-374-analysis-and-design-of-digital-integrated-circuits-fall-2003/resources/ps1_faq",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "ps1.pdf",
@@ -6160,9 +6160,9 @@
           "sectionLabel": "Problem Sets",
           "sizeBytes": 86000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-374-analysis-and-design-of-digital-integrated-circuits-fall-2003/resources/ps1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "ps2_03a.pdf",
@@ -6173,9 +6173,9 @@
           "sectionLabel": "Problem Sets",
           "sizeBytes": 54000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-374-analysis-and-design-of-digital-integrated-circuits-fall-2003/resources/ps2_03a",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "ps2faq.pdf",
@@ -6186,9 +6186,9 @@
           "sectionLabel": "Problem Sets",
           "sizeBytes": 57000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-374-analysis-and-design-of-digital-integrated-circuits-fall-2003/resources/ps2faq",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "ps3_03.pdf",
@@ -6199,9 +6199,9 @@
           "sectionLabel": "Problem Sets",
           "sizeBytes": 86000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-374-analysis-and-design-of-digital-integrated-circuits-fall-2003/resources/ps3_03",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "ps3_faq.pdf",
@@ -6212,9 +6212,9 @@
           "sectionLabel": "Problem Sets",
           "sizeBytes": 21000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-374-analysis-and-design-of-digital-integrated-circuits-fall-2003/resources/ps3_faq",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "ps4_03.pdf",
@@ -6225,9 +6225,9 @@
           "sectionLabel": "Problem Sets",
           "sizeBytes": 65000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-374-analysis-and-design-of-digital-integrated-circuits-fall-2003/resources/ps4_03",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "ps4_faq.pdf",
@@ -6238,9 +6238,9 @@
           "sectionLabel": "Problem Sets",
           "sizeBytes": 27000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-374-analysis-and-design-of-digital-integrated-circuits-fall-2003/resources/ps4_faq",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "ps5_03.pdf",
@@ -6251,9 +6251,9 @@
           "sectionLabel": "Problem Sets",
           "sizeBytes": 117000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-374-analysis-and-design-of-digital-integrated-circuits-fall-2003/resources/ps5_03",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "quiz03_1.pdf",
@@ -6264,9 +6264,9 @@
           "sectionLabel": "Exams",
           "sizeBytes": 115000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-374-analysis-and-design-of-digital-integrated-circuits-fall-2003/resources/quiz03_1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "quiz03_2.pdf",
@@ -6277,9 +6277,9 @@
           "sectionLabel": "Exams",
           "sizeBytes": 151000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-374-analysis-and-design-of-digital-integrated-circuits-fall-2003/resources/quiz03_2",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "cadtutorial_03.pdf",
@@ -6290,9 +6290,9 @@
           "sectionLabel": "Readings",
           "sizeBytes": 209000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-374-analysis-and-design-of-digital-integrated-circuits-fall-2003/resources/cadtutorial_03",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "hspice02.pdf",
@@ -6303,9 +6303,9 @@
           "sectionLabel": "Readings",
           "sizeBytes": 27000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-374-analysis-and-design-of-digital-integrated-circuits-fall-2003/resources/hspice02",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "inv_tut.pdf",
@@ -6316,9 +6316,9 @@
           "sectionLabel": "Readings",
           "sizeBytes": 21000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-374-analysis-and-design-of-digital-integrated-circuits-fall-2003/resources/inv_tut",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "magic_03.pdf",
@@ -6329,9 +6329,9 @@
           "sectionLabel": "Readings",
           "sizeBytes": 53000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-374-analysis-and-design-of-digital-integrated-circuits-fall-2003/resources/magic_03",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "guidelines.pdf",
@@ -6342,9 +6342,9 @@
           "sectionLabel": "Projects",
           "sizeBytes": 77000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-374-analysis-and-design-of-digital-integrated-circuits-fall-2003/resources/guidelines",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "technicalsummary.pdf",
@@ -6355,9 +6355,9 @@
           "sectionLabel": "Projects",
           "sizeBytes": 14000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-374-analysis-and-design-of-digital-integrated-circuits-fall-2003/resources/technicalsummary",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "ps1_03_sol.pdf",
@@ -6368,9 +6368,9 @@
           "sectionLabel": "Problem Set Solutions",
           "sizeBytes": 419000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-374-analysis-and-design-of-digital-integrated-circuits-fall-2003/resources/ps1_03_sol",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "ps2_03_sola.pdf",
@@ -6381,9 +6381,9 @@
           "sectionLabel": "Problem Set Solutions",
           "sizeBytes": 121000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-374-analysis-and-design-of-digital-integrated-circuits-fall-2003/resources/ps2_03_sola",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "ps3_03_sol.pdf",
@@ -6394,9 +6394,9 @@
           "sectionLabel": "Problem Set Solutions",
           "sizeBytes": 292000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-374-analysis-and-design-of-digital-integrated-circuits-fall-2003/resources/ps3_03_sol",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "ps4_03_sol.pdf",
@@ -6407,9 +6407,9 @@
           "sectionLabel": "Problem Set Solutions",
           "sizeBytes": 446000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-374-analysis-and-design-of-digital-integrated-circuits-fall-2003/resources/ps4_03_sol",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         },
         {
           "title": "ps5_03_sol.pdf",
@@ -6420,9 +6420,9 @@
           "sectionLabel": "Problem Set Solutions",
           "sizeBytes": 172000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-374-analysis-and-design-of-digital-integrated-circuits-fall-2003/resources/ps5_03_sol",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-29T04:07:18.687Z"
         }
       ]
     },
