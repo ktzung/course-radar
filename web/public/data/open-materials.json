@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T04:07:18.687Z",
+  "generatedAt": "2026-12-30T02:23:19.352Z",
   "source": {
     "id": "mit-ocw",
     "name": "MIT OpenCourseWare",
@@ -32,7 +32,7 @@
     "pdf": 3319,
     "slides": 2,
     "bytes": 2203104000,
-    "verified": 380,
+    "verified": 395,
     "dropped": 0,
     "kinds": {
       "notes": 2421,
@@ -2419,8 +2419,8 @@
       },
       "totalDocuments": 49,
       "truncated": true,
-      "verifiedCount": 13,
-      "checkedCount": 13,
+      "verifiedCount": 24,
+      "checkedCount": 24,
       "documents": [
         {
           "title": "6.S897 Machine Learning for Healtchare, Lecture 4: Risk Stratification",
@@ -2470,9 +2470,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 2000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/mit6_s897s19_lec1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-30T02:23:19.352Z"
         },
         {
           "title": "6.S897 Machine Learning for Healthcare, Lecture 10 Notes",
@@ -2613,9 +2613,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 538000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/mit6_s897s19_lec16note",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-30T02:23:19.352Z"
         },
         {
           "title": "6.S897 Machine Learning for Healthcare, Lecture 16: Reinforcement Learning, Part 1",
@@ -2626,9 +2626,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 787000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/mit6_s897s19_lec16",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-30T02:23:19.352Z"
         },
         {
           "title": "6.S897 Machine Learning for Healthcare, Lecture 17 Notes",
@@ -2639,9 +2639,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 454000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/mit6_s897s19_lec17note",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-30T02:23:19.352Z"
         },
         {
           "title": "6.S897 Machine Learning for Healthcare, Lecture 17: Evaluating Dynamic Treatment Strategies",
@@ -2652,9 +2652,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 568000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/mit6_s897s19_lec17",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-30T02:23:19.352Z"
         },
         {
           "title": "6.S897 Machine Learning for Healthcare, Lecture 18 Notes",
@@ -2665,9 +2665,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 417000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/mit6_s897s19_lec18note",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-30T02:23:19.352Z"
         },
         {
           "title": "6.S897 Machine Learning for Healthcare, Lecture 18: Disease Progression & Subtyping, Part 1",
@@ -2678,9 +2678,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 970000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/mit6_s897s19_lec18",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-30T02:23:19.352Z"
         },
         {
           "title": "6.S897 Machine Learning for Healthcare, Lecture 19 Notes",
@@ -2691,9 +2691,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 535000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/mit6_s897s19_lec19note",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-30T02:23:19.352Z"
         },
         {
           "title": "6.S897 Machine Learning for Healthcare, Lecture 19: Disease progression modeling & subtyping, Part 2",
@@ -2704,9 +2704,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 2000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/mit6_s897s19_lec19",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-30T02:23:19.352Z"
         },
         {
           "title": "6.S897 Machine Learning for Healthcare, Lecture 2 Notes",
@@ -2717,9 +2717,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 559000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/mit6_s897s19_lec2note",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-30T02:23:19.352Z"
         },
         {
           "title": "6.S897 Machine Learning for Healthcare, Lecture 2: Overview of Clinical Care",
@@ -2730,9 +2730,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 3000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-s897-machine-learning-for-healthcare-spring-2019/resources/mit6_s897s19_lec2",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-30T02:23:19.352Z"
         }
       ]
     },
@@ -4439,8 +4439,8 @@
       },
       "totalDocuments": 33,
       "truncated": true,
-      "verifiedCount": 0,
-      "checkedCount": 0,
+      "verifiedCount": 4,
+      "checkedCount": 4,
       "documents": [
         {
           "title": "Network and Computer Security, Lecture 01",
@@ -4451,9 +4451,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 192000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/resources/mit6_857s14_lec01",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-30T02:23:19.352Z"
         },
         {
           "title": "Network and Computer Security, Lecture 02",
@@ -4464,9 +4464,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 214000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/resources/mit6_857s14_lec02",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-30T02:23:19.352Z"
         },
         {
           "title": "Network and Computer Security, Lecture 10",
@@ -4477,9 +4477,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 7000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/resources/mit6_857s14_lec10",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-30T02:23:19.352Z"
         },
         {
           "title": "Network and Computer Security, Lecture 11",
@@ -4490,9 +4490,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 8000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/resources/mit6_857s14_lec11",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-30T02:23:19.352Z"
         },
         {
           "title": "Network and Computer Security, Lecture 12",
