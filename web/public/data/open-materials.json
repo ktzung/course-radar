@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T02:23:19.352Z",
+  "generatedAt": "2026-12-31T02:06:32.384Z",
   "source": {
     "id": "mit-ocw",
     "name": "MIT OpenCourseWare",
@@ -32,7 +32,7 @@
     "pdf": 3319,
     "slides": 2,
     "bytes": 2203104000,
-    "verified": 395,
+    "verified": 426,
     "dropped": 0,
     "kinds": {
       "notes": 2421,
@@ -4439,8 +4439,8 @@
       },
       "totalDocuments": 33,
       "truncated": true,
-      "verifiedCount": 4,
-      "checkedCount": 4,
+      "verifiedCount": 24,
+      "checkedCount": 24,
       "documents": [
         {
           "title": "Network and Computer Security, Lecture 01",
@@ -4503,9 +4503,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 8000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/resources/mit6_857s14_lec12",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         },
         {
           "title": "Network and Computer Security, Lecture 13",
@@ -4516,9 +4516,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 8000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/resources/mit6_857s14_lec13",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         },
         {
           "title": "Network and Computer Security, Lecture 14",
@@ -4529,9 +4529,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 8000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/resources/mit6_857s14_lec14",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         },
         {
           "title": "Network and Computer Security, Lecture 15",
@@ -4542,9 +4542,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 8000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/resources/mit6_857s14_lec15",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         },
         {
           "title": "Network and Computer Security, Lecture 16",
@@ -4555,9 +4555,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 3000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/resources/mit6_857s14_lec16",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         },
         {
           "title": "Network and Computer Security, Lecture 17",
@@ -4568,9 +4568,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 5000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/resources/mit6_857s14_lec17",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         },
         {
           "title": "Network and Computer Security, Lecture 18",
@@ -4581,9 +4581,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 4000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/resources/mit6_857s14_lec18",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         },
         {
           "title": "Network and Computer Security, Lecture 3",
@@ -4594,9 +4594,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 2000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/resources/mit6_857s14_lec03",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         },
         {
           "title": "Network and Computer Security, Lecture 4",
@@ -4607,9 +4607,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 2000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/resources/mit6_857s14_lec04",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         },
         {
           "title": "Network and Computer Security, Lecture 5",
@@ -4620,9 +4620,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 2000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/resources/mit6_857s14_lec05",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         },
         {
           "title": "Network and Computer Security, Lecture 6",
@@ -4633,9 +4633,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 163000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/resources/mit6_857s14_lec06",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         },
         {
           "title": "Network and Computer Security, Lecture 7",
@@ -4646,9 +4646,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 2000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/resources/mit6_857s14_lec07",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         },
         {
           "title": "Network and Computer Security, Lecture 8",
@@ -4659,9 +4659,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 3000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/resources/mit6_857s14_lec08",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         },
         {
           "title": "Network and Computer Security, Lecture 9",
@@ -4672,9 +4672,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 5000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/resources/mit6_857s14_lec09",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         },
         {
           "title": "Network and Computer Security, Problem Set 1",
@@ -4685,9 +4685,9 @@
           "sectionLabel": "Problem Sets",
           "sizeBytes": 672000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/resources/mit6_857s14_1-3",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         },
         {
           "title": "Network and Computer Security, Problem Set 1",
@@ -4698,9 +4698,9 @@
           "sectionLabel": "Problem Sets",
           "sizeBytes": 268000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/resources/mit6_857s14_ps1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         },
         {
           "title": "Network and Computer Security, Problem Set 1.1",
@@ -4711,9 +4711,9 @@
           "sectionLabel": "Problem Sets",
           "sizeBytes": 624000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/resources/mit6_857s14_1-1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         },
         {
           "title": "Network and Computer Security, Problem Set 1.2",
@@ -4724,9 +4724,9 @@
           "sectionLabel": "Problem Sets",
           "sizeBytes": 612000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/resources/mit6_857s14_1-2",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         },
         {
           "title": "Network and Computer Security, Problem Set 1.3.2",
@@ -4737,9 +4737,9 @@
           "sectionLabel": "Problem Sets",
           "sizeBytes": 179000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/resources/mit6_857s14_1-3-2",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         },
         {
           "title": "Network and Computer Security, Problem Set 2",
@@ -4750,9 +4750,9 @@
           "sectionLabel": "Problem Sets",
           "sizeBytes": 268000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-857-network-and-computer-security-spring-2014/resources/mit6_857s14_ps2",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         }
       ]
     },
@@ -6445,8 +6445,8 @@
       },
       "totalDocuments": 21,
       "truncated": false,
-      "verifiedCount": 0,
-      "checkedCount": 0,
+      "verifiedCount": 11,
+      "checkedCount": 11,
       "documents": [
         {
           "title": "lecture_1.pdf",
@@ -6457,9 +6457,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 281000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-973-communication-system-design-spring-2006/resources/lecture_1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         },
         {
           "title": "lecture_10.pdf",
@@ -6470,9 +6470,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 3000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-973-communication-system-design-spring-2006/resources/lecture_10",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         },
         {
           "title": "lecture_11.pdf",
@@ -6483,9 +6483,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 485000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-973-communication-system-design-spring-2006/resources/lecture_11",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         },
         {
           "title": "lecture_12.pdf",
@@ -6496,9 +6496,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 690000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-973-communication-system-design-spring-2006/resources/lecture_12",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         },
         {
           "title": "lecture_14.pdf",
@@ -6509,9 +6509,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 355000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-973-communication-system-design-spring-2006/resources/lecture_14",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         },
         {
           "title": "lecture_15.pdf",
@@ -6522,9 +6522,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 437000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-973-communication-system-design-spring-2006/resources/lecture_15",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         },
         {
           "title": "lecture_16.pdf",
@@ -6535,9 +6535,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 350000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-973-communication-system-design-spring-2006/resources/lecture_16",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         },
         {
           "title": "lecture_2.pdf",
@@ -6548,9 +6548,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 297000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-973-communication-system-design-spring-2006/resources/lecture_2",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         },
         {
           "title": "lecture_3.pdf",
@@ -6561,9 +6561,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 935000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-973-communication-system-design-spring-2006/resources/lecture_3",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         },
         {
           "title": "lecture_4.pdf",
@@ -6574,9 +6574,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 914000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-973-communication-system-design-spring-2006/resources/lecture_4",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         },
         {
           "title": "lecture_5.pdf",
@@ -6587,9 +6587,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 3000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-973-communication-system-design-spring-2006/resources/lecture_5",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2026-12-31T02:06:32.384Z"
         },
         {
           "title": "lecture_6.pdf",
