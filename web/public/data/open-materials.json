@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T02:06:32.384Z",
+  "generatedAt": "2027-01-01T02:22:22.052Z",
   "source": {
     "id": "mit-ocw",
     "name": "MIT OpenCourseWare",
@@ -32,7 +32,7 @@
     "pdf": 3319,
     "slides": 2,
     "bytes": 2203104000,
-    "verified": 426,
+    "verified": 460,
     "dropped": 0,
     "kinds": {
       "notes": 2421,
@@ -3428,8 +3428,8 @@
       },
       "totalDocuments": 37,
       "truncated": true,
-      "verifiedCount": 0,
-      "checkedCount": 0,
+      "verifiedCount": 24,
+      "checkedCount": 24,
       "documents": [
         {
           "title": "grammarofenglish.pdf",
@@ -3440,9 +3440,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 171000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-863j-natural-language-and-the-computer-representation-of-knowledge-spring-2003/resources/grammarofenglish",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "kimmolex.pdf",
@@ -3453,9 +3453,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 53000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-863j-natural-language-and-the-computer-representation-of-knowledge-spring-2003/resources/kimmolex",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "lecture1.pdf",
@@ -3466,9 +3466,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 595000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-863j-natural-language-and-the-computer-representation-of-knowledge-spring-2003/resources/lecture1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "lecture10bw03.pdf",
@@ -3479,9 +3479,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 231000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-863j-natural-language-and-the-computer-representation-of-knowledge-spring-2003/resources/lecture10bw03",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "lecture1103.pdf",
@@ -3492,9 +3492,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 617000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-863j-natural-language-and-the-computer-representation-of-knowledge-spring-2003/resources/lecture1103",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "lecture12bw_03.pdf",
@@ -3505,9 +3505,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 3000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-863j-natural-language-and-the-computer-representation-of-knowledge-spring-2003/resources/lecture12bw_03",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "lecture1303a.pdf",
@@ -3518,9 +3518,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 548000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-863j-natural-language-and-the-computer-representation-of-knowledge-spring-2003/resources/lecture1303a",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "lecture1403updated3.pdf",
@@ -3531,9 +3531,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 454000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-863j-natural-language-and-the-computer-representation-of-knowledge-spring-2003/resources/lecture1403updated3",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "lecture16bw_03.pdf",
@@ -3544,9 +3544,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 2000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-863j-natural-language-and-the-computer-representation-of-knowledge-spring-2003/resources/lecture16bw_03",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "lecture17bw_03.pdf",
@@ -3557,9 +3557,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 1000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-863j-natural-language-and-the-computer-representation-of-knowledge-spring-2003/resources/lecture17bw_03",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "lecture19bw_03.pdf",
@@ -3570,9 +3570,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 1000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-863j-natural-language-and-the-computer-representation-of-knowledge-spring-2003/resources/lecture19bw_03",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "lecture2003.pdf",
@@ -3583,9 +3583,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 958000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-863j-natural-language-and-the-computer-representation-of-knowledge-spring-2003/resources/lecture2003",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "lecture203.pdf",
@@ -3596,9 +3596,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 2000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-863j-natural-language-and-the-computer-representation-of-knowledge-spring-2003/resources/lecture203",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "lecture2103a.pdf",
@@ -3609,9 +3609,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 673000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-863j-natural-language-and-the-computer-representation-of-knowledge-spring-2003/resources/lecture2103a",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "lecture2203.pdf",
@@ -3622,9 +3622,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 827000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-863j-natural-language-and-the-computer-representation-of-knowledge-spring-2003/resources/lecture2203",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "lecture303.pdf",
@@ -3635,9 +3635,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 482000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-863j-natural-language-and-the-computer-representation-of-knowledge-spring-2003/resources/lecture303",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "lecture4bw_03.pdf",
@@ -3648,9 +3648,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 4000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-863j-natural-language-and-the-computer-representation-of-knowledge-spring-2003/resources/lecture4bw_03",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "lecture503.pdf",
@@ -3661,9 +3661,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 2000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-863j-natural-language-and-the-computer-representation-of-knowledge-spring-2003/resources/lecture503",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "lecture603.pdf",
@@ -3674,9 +3674,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 2000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-863j-natural-language-and-the-computer-representation-of-knowledge-spring-2003/resources/lecture603",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "lecture7bw_03.pdf",
@@ -3687,9 +3687,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 3000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-863j-natural-language-and-the-computer-representation-of-knowledge-spring-2003/resources/lecture7bw_03",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "lecture8bw_03.pdf",
@@ -3700,9 +3700,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 2000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-863j-natural-language-and-the-computer-representation-of-knowledge-spring-2003/resources/lecture8bw_03",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "lecture903.pdf",
@@ -3713,9 +3713,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 731000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-863j-natural-language-and-the-computer-representation-of-knowledge-spring-2003/resources/lecture903",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "brill.pdf",
@@ -3726,9 +3726,9 @@
           "sectionLabel": "Laboratory Assignments",
           "sizeBytes": 90000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-863j-natural-language-and-the-computer-representation-of-knowledge-spring-2003/resources/brill",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "docnew.pdf",
@@ -3739,9 +3739,9 @@
           "sectionLabel": "Laboratory Assignments",
           "sizeBytes": 129000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-863j-natural-language-and-the-computer-representation-of-knowledge-spring-2003/resources/docnew",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         }
       ]
     },
@@ -6445,8 +6445,8 @@
       },
       "totalDocuments": 21,
       "truncated": false,
-      "verifiedCount": 11,
-      "checkedCount": 11,
+      "verifiedCount": 21,
+      "checkedCount": 21,
       "documents": [
         {
           "title": "lecture_1.pdf",
@@ -6600,9 +6600,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 1000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-973-communication-system-design-spring-2006/resources/lecture_6",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "lecture_7.pdf",
@@ -6613,9 +6613,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 297000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-973-communication-system-design-spring-2006/resources/lecture_7",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "lecture_8.pdf",
@@ -6626,9 +6626,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 523000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-973-communication-system-design-spring-2006/resources/lecture_8",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "lecture_9.pdf",
@@ -6639,9 +6639,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 666000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-973-communication-system-design-spring-2006/resources/lecture_9",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "hw1_soln.pdf",
@@ -6652,9 +6652,9 @@
           "sectionLabel": "Problem Sets",
           "sizeBytes": 357000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-973-communication-system-design-spring-2006/resources/hw1_soln",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "hw1.pdf",
@@ -6665,9 +6665,9 @@
           "sectionLabel": "Problem Sets",
           "sizeBytes": 58000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-973-communication-system-design-spring-2006/resources/hw1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "hw2_addendum.pdf",
@@ -6678,9 +6678,9 @@
           "sectionLabel": "Problem Sets",
           "sizeBytes": 96000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-973-communication-system-design-spring-2006/resources/hw2_addendum",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "hw2.pdf",
@@ -6691,9 +6691,9 @@
           "sectionLabel": "Problem Sets",
           "sizeBytes": 27000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-973-communication-system-design-spring-2006/resources/hw2",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "hw3.pdf",
@@ -6704,9 +6704,9 @@
           "sectionLabel": "Problem Sets",
           "sizeBytes": 113000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-973-communication-system-design-spring-2006/resources/hw3",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         },
         {
           "title": "exam1.pdf",
@@ -6717,9 +6717,9 @@
           "sectionLabel": "Exams",
           "sizeBytes": 32000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-973-communication-system-design-spring-2006/resources/exam1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-01T02:22:22.052Z"
         }
       ]
     },
