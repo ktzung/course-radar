@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T02:22:22.052Z",
+  "generatedAt": "2027-01-02T02:23:02.856Z",
   "source": {
     "id": "mit-ocw",
     "name": "MIT OpenCourseWare",
@@ -32,7 +32,7 @@
     "pdf": 3319,
     "slides": 2,
     "bytes": 2203104000,
-    "verified": 460,
+    "verified": 485,
     "dropped": 0,
     "kinds": {
       "notes": 2421,
@@ -5111,8 +5111,8 @@
       },
       "totalDocuments": 32,
       "truncated": true,
-      "verifiedCount": 0,
-      "checkedCount": 0,
+      "verifiedCount": 24,
+      "checkedCount": 24,
       "documents": [
         {
           "title": "1011.pdf",
@@ -5123,9 +5123,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 66000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-826-principles-of-computer-systems-spring-2002/resources/1011",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-02T02:23:02.856Z"
         },
         {
           "title": "1213.pdf",
@@ -5136,9 +5136,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 117000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-826-principles-of-computer-systems-spring-2002/resources/1213",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-02T02:23:02.856Z"
         },
         {
           "title": "1416.pdf",
@@ -5149,9 +5149,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 91000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-826-principles-of-computer-systems-spring-2002/resources/1416",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-02T02:23:02.856Z"
         },
         {
           "title": "16.pdf",
@@ -5162,9 +5162,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 456000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-826-principles-of-computer-systems-spring-2002/resources/16",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-02T02:23:02.856Z"
         },
         {
           "title": "17.pdf",
@@ -5175,9 +5175,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 489000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-826-principles-of-computer-systems-spring-2002/resources/17",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-02T02:23:02.856Z"
         },
         {
           "title": "18.pdf",
@@ -5188,9 +5188,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 233000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-826-principles-of-computer-systems-spring-2002/resources/18",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-02T02:23:02.856Z"
         },
         {
           "title": "19.pdf",
@@ -5201,9 +5201,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 297000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-826-principles-of-computer-systems-spring-2002/resources/19",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-02T02:23:02.856Z"
         },
         {
           "title": "20.pdf",
@@ -5214,9 +5214,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 233000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-826-principles-of-computer-systems-spring-2002/resources/20",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-02T02:23:02.856Z"
         },
         {
           "title": "20slides.pdf",
@@ -5227,9 +5227,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 37000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-826-principles-of-computer-systems-spring-2002/resources/20slides",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-02T02:23:02.856Z"
         },
         {
           "title": "2122.pdf",
@@ -5240,9 +5240,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 480000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-826-principles-of-computer-systems-spring-2002/resources/2122",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-02T02:23:02.856Z"
         },
         {
           "title": "23.pdf",
@@ -5253,9 +5253,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 324000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-826-principles-of-computer-systems-spring-2002/resources/23",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-02T02:23:02.856Z"
         },
         {
           "title": "24.pdf",
@@ -5266,9 +5266,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 241000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-826-principles-of-computer-systems-spring-2002/resources/24",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-02T02:23:02.856Z"
         },
         {
           "title": "25.pdf",
@@ -5279,9 +5279,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 535000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-826-principles-of-computer-systems-spring-2002/resources/25",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-02T02:23:02.856Z"
         },
         {
           "title": "26.pdf",
@@ -5292,9 +5292,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 1000000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-826-principles-of-computer-systems-spring-2002/resources/26",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-02T02:23:02.856Z"
         },
         {
           "title": "27.pdf",
@@ -5305,9 +5305,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 187000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-826-principles-of-computer-systems-spring-2002/resources/27",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-02T02:23:02.856Z"
         },
         {
           "title": "28.pdf",
@@ -5318,9 +5318,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 633000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-826-principles-of-computer-systems-spring-2002/resources/28",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-02T02:23:02.856Z"
         },
         {
           "title": "30.pdf",
@@ -5331,9 +5331,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 275000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-826-principles-of-computer-systems-spring-2002/resources/30",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-02T02:23:02.856Z"
         },
         {
           "title": "31security.pdf",
@@ -5344,9 +5344,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 275000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-826-principles-of-computer-systems-spring-2002/resources/31security",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-02T02:23:02.856Z"
         },
         {
           "title": "7.pdf",
@@ -5357,9 +5357,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 367000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-826-principles-of-computer-systems-spring-2002/resources/7",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-02T02:23:02.856Z"
         },
         {
           "title": "8.pdf",
@@ -5370,9 +5370,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 176000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-826-principles-of-computer-systems-spring-2002/resources/8",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-02T02:23:02.856Z"
         },
         {
           "title": "9.pdf",
@@ -5383,9 +5383,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 178000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-826-principles-of-computer-systems-spring-2002/resources/9",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-02T02:23:02.856Z"
         },
         {
           "title": "p1.pdf",
@@ -5396,9 +5396,9 @@
           "sectionLabel": "Assignments",
           "sizeBytes": 128000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-826-principles-of-computer-systems-spring-2002/resources/p1",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-02T02:23:02.856Z"
         },
         {
           "title": "p2.pdf",
@@ -5409,9 +5409,9 @@
           "sectionLabel": "Assignments",
           "sizeBytes": 120000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-826-principles-of-computer-systems-spring-2002/resources/p2",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-02T02:23:02.856Z"
         },
         {
           "title": "p3.pdf",
@@ -5422,9 +5422,9 @@
           "sectionLabel": "Assignments",
           "sizeBytes": 69000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-826-principles-of-computer-systems-spring-2002/resources/p3",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-02T02:23:02.856Z"
         }
       ]
     },
@@ -27836,8 +27836,8 @@
       },
       "totalDocuments": 32,
       "truncated": true,
-      "verifiedCount": 8,
-      "checkedCount": 8,
+      "verifiedCount": 9,
+      "checkedCount": 9,
       "documents": [
         {
           "title": "Lecture 1: Introduction",
@@ -27965,9 +27965,9 @@
           "sectionLabel": "Lecture Notes",
           "sizeBytes": 207000,
           "resourceUrl": "https://ocw.mit.edu/courses/6-7220j-nonlinear-optimization-spring-2025/resources/mit6_7220_s25_lec18_pdf",
-          "verified": null,
-          "httpStatus": null,
-          "checkedAt": null
+          "verified": true,
+          "httpStatus": 200,
+          "checkedAt": "2027-01-02T02:23:02.856Z"
         },
         {
           "title": "Lecture 19: Self-Concordant Functions",
